@@ -1,7 +1,7 @@
 {
  "dataset": "kingy-robotics-benchmarks",
- "checked_at": "2026-11-28",
- "method_version": "0.2",
+ "checked_at": "2026-11-29",
+ "method_version": "0.3",
  "licence": "CC-BY-4.0",
  "cite": "Kingy AI Robotics Benchmark Tracker, https://kingy.ai/robotics-benchmarks/",
  "benchmarks": {
@@ -26,6 +26,17 @@
    "rules_note": "Policies with fewer than 100 A/B evaluations appear only under All Policies, with higher uncertainty. Running live through Dec 2026, with possible extensions.",
    "listed_policies": 24,
    "listed_policies_note": "All Policies view, 2026-11-28; none is a general AI model"
+  },
+  "robotwin": {
+   "name": "RoboTwin 2.0 (XPolicyLab standard)",
+   "operator": "MMLab@HKU & Tsinghua (XPolicyLab, project lead Tianxing Chen); the same group runs RoboDojo",
+   "paper_url": "https://arxiv.org/abs/2608.09892",
+   "leaderboard_url": "https://robotwin-platform.github.io/leaderboard",
+   "what": "Simulated two-arm robot (Aloha-AgileX), 50 tasks. Every policy trains on the same 50 clean demonstrations per task (2,500 total), then is tested 100 times per task in clean scenes and in randomized scenes.",
+   "metrics": "Success rate, %. Clean → Clean (easy), Clean → Random (hard), and their average, which sets the ranking.",
+   "leaderboard_updated": "2026-11-26",
+   "rules_note": "Listing requires public code, public weights and a technical report, so closed general models (GPT, Claude, Gemini) cannot appear. Starred (*) entries have extra evaluation conditions noted on the leaderboard; they are still ranked.",
+   "listed_policies": 38
   }
  },
  "summary": {
@@ -78,6 +89,13 @@
    "elo": 1788,
    "source_url": "https://robo-arena.github.io/leaderboard"
   },
+  "best_robotwin_sr": {
+   "id": "robotwin-humanwam-goal",
+   "entry": "HumanWAM-Goal*",
+   "base_model": "HumanWAM-Goal",
+   "sr_pct": 89.58,
+   "source_url": "https://robotwin-platform.github.io/leaderboard"
+  },
   "general_models_on_roboarena": 0,
   "note": "Groups are kept apart on purpose: official, non-conforming, vendor-run and paper-only numbers are not comparable with each other."
  },
@@ -104,7 +122,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 1: DreamZero 1735 SD 42.6, 190 A/B evals, open source",
-   "notes": "Top of the Official board. World action model per secondary sources; type not stated on the leaderboard. added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "Top of the Official board. World action model per secondary sources; type not stated on the leaderboard. added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-pi05-droid",
@@ -128,7 +147,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 2: pi05_droid 1608 SD 30.7, 745 A/B evals",
-   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-pi0-fast-droid",
@@ -152,7 +172,8 @@
    "added_date": "2025-04-15",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 3: pi0_fast_droid 1582 SD 29.6, 941 A/B evals; first eval Apr 15, 2025",
-   "notes": "Original RoboArena baseline."
+   "notes": "Original RoboArena baseline.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-paligemma-vq-droid",
@@ -176,7 +197,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 4: paligemma_vq_droid 1546 SD 29.9, 952 A/B evals, open source",
-   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-pi0-droid",
@@ -200,7 +222,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 8: pi0_droid 1461 SD 29.8, 1,120 A/B evals",
-   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-paligemma-binning-droid",
@@ -224,7 +247,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "Official rank 9: paligemma_binning_droid 786 SD 50, 629 A/B evals, open source",
-   "notes": "Lowest on the Official board. added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "Lowest on the Official board. added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-spirit-v1-6",
@@ -248,7 +272,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "All Policies rank 1: Spirit v1.6 1788 SD 106, 25 A/B evals, open source",
-   "notes": "Highest rating overall but only 25 comparisons (SD 106), so not on the Official board. added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "Highest rating overall but only 25 comparisons (SD 106), so not on the Official board. added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-apricot",
@@ -272,7 +297,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "All Policies rank 3: Apricot 1661 SD 61, 63 A/B evals",
-   "notes": "Fewer than 100 comparisons. added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "Fewer than 100 comparisons. added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "roboarena-real-molmoact2-droid",
@@ -296,7 +322,8 @@
    "added_date": "2026-11-28",
    "source_url": "https://robo-arena.github.io/leaderboard",
    "evidence": "All Policies rank 7: allenai/MolmoAct2-DROID 1579 SD 194.9, 5 A/B evals, open source",
-   "notes": "Only 5 comparisons; rating is very uncertain. added_date is Kingy's first check; the leaderboard doesn't list entry dates."
+   "notes": "Only 5 comparisons; rating is very uncertain. added_date is Kingy's first check; the leaderboard doesn't list entry dates.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-real-sla-preview",
@@ -317,7 +344,8 @@
    "added_date": "2026-11-03",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "RealWorld rank 1: SLA-Preview VLA HKUST(GZ) & OLA 42.33/33.89%",
-   "notes": "Real robots. No general frontier model has a real-world RoboDojo entry yet."
+   "notes": "Real robots. No general frontier model has a real-world RoboDojo entry yet.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-real-mwa-phoenix",
@@ -338,7 +366,8 @@
    "added_date": "2026-10-26",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "RealWorld rank 2: MWA-Phoenix WAM Anyverse & OpenPhoenix 41.61/30.00%",
-   "notes": "News item said 35.28/26.11% when added on 2026-10-26; the table now shows 41.61/30.00%."
+   "notes": "News item said 35.28/26.11% when added on 2026-10-26; the table now shows 41.61/30.00%.",
+   "checked_at": "2026-11-28"
   },
   {
    "benchmark": "robodojo",
@@ -359,7 +388,8 @@
    "sr_pct": 31.7,
    "average_basis": "three-embodiments",
    "added_date": "2026-10-21",
-   "evidence": "RealWorld rank 3: InternW0-Δ WAM Shanghai AI Lab 38.90/31.70%"
+   "evidence": "RealWorld rank 3: InternW0-Δ WAM Shanghai AI Lab 38.90/31.70%",
+   "checked_at": "2026-11-28"
   },
   {
    "benchmark": "robodojo",
@@ -380,7 +410,8 @@
    "sr_pct": 24.4,
    "average_basis": "three-embodiments",
    "added_date": "2026-09-05",
-   "evidence": "RealWorld rank 4: OpenWAM-α WAM OpenWAM Team 37.60/24.40%"
+   "evidence": "RealWorld rank 4: OpenWAM-α WAM OpenWAM Team 37.60/24.40%",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-real-pi-05",
@@ -401,7 +432,8 @@
    "added_date": "2026-07-06",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "RealWorld rank 5: Pi-05 VLA RoboDojo Team 22.90/12.80%",
-   "notes": ""
+   "notes": "",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-wall-oss-1-0-lite",
@@ -424,7 +456,8 @@
    "added_date": "2026-10-28",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 1 (gold): WALL-OSS-1.0-lite VLA X Square Robot 42.59/34.97% 48.05/38.82%",
-   "notes": "Best robot-specific model on the main sim table."
+   "notes": "Best robot-specific model on the main sim table.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-motubrain-2-0",
@@ -447,7 +480,8 @@
    "added_date": "2026-11-22",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 2 (silver): Motubrain 2.0 WAM Motubrain 41.28/33.91% 49.95/40.91%",
-   "notes": ""
+   "notes": "",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-vpp2",
@@ -470,7 +504,8 @@
    "added_date": "2026-10-08",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 3 (bronze): VPP2 WAM RobotEra 39.26/32.26% 47.93/39.31%",
-   "notes": ""
+   "notes": "",
+   "checked_at": "2026-11-28"
   },
   {
    "benchmark": "robodojo",
@@ -493,7 +528,8 @@
    "sr_wo_open_pct": 39.05,
    "average_basis": "all-5-dimensions",
    "added_date": "2026-11-18",
-   "evidence": "Rank 4: Bagel-Robotics-1 WAM Bagel Labs 38.65/31.91% 47.33/39.05%"
+   "evidence": "Rank 4: Bagel-Robotics-1 WAM Bagel Labs 38.65/31.91% 47.33/39.05%",
+   "checked_at": "2026-11-28"
   },
   {
    "benchmark": "robodojo",
@@ -516,7 +552,8 @@
    "sr_wo_open_pct": 40.05,
    "average_basis": "all-5-dimensions",
    "added_date": "2026-11-15",
-   "evidence": "Rank 5: Era0-Preview VLA RobotEra 38.63/33.52% 46.23/40.05%"
+   "evidence": "Rank 5: Era0-Preview VLA RobotEra 38.63/33.52% 46.23/40.05%",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-sana-robot",
@@ -539,7 +576,8 @@
    "added_date": "2026-11-22",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 7: SANA-Robot WAM NVIDIA 34.31/27.09% 41.59/32.72%",
-   "notes": ""
+   "notes": "",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-gpt-6-astra-official",
@@ -562,7 +600,8 @@
    "added_date": "2026-09-16",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "GPT-6 Astra AGENT RoboDojo Team 28.97/22.48% 27.63/20.36%",
-   "notes": "Run by the benchmark team with its RoboProbe reference harness. Shown unranked (agent) on the main sim table."
+   "notes": "Run by the benchmark team with its RoboProbe reference harness. Shown unranked (agent) on the main sim table.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-pi-05",
@@ -585,7 +624,8 @@
    "added_date": "2026-07-06",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 28: Pi-05 VLA RoboDojo Team 11.44/6.93% 13.80/8.25%",
-   "notes": "Well-known open VLA baseline, run by the benchmark team."
+   "notes": "Well-known open VLA baseline, run by the benchmark team.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-groot-n1-7",
@@ -608,7 +648,8 @@
    "added_date": "2026-07-06",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Rank 47: GROOT-N1.7 VLA RoboDojo Team 2.85/1.31% 3.52/1.59%",
-   "notes": "Baseline run by the benchmark team, not by NVIDIA."
+   "notes": "Baseline run by the benchmark team, not by NVIDIA.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-fable-5-2-anthropic",
@@ -629,7 +670,8 @@
    "added_date": "2026-11-09",
    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "evidence": "RoboDojo Sim 64.9%; 'Scores are based on our internal runs for each model'; chart axis 'Average success rate (%)'; Max effort. Leaderboard lists 'Fable 5.2 AGENT Anthropic 64.90/—' unranked.",
-   "notes": "Run by Anthropic, not by RoboDojo. Anthropic's chart labels it success rate; the leaderboard shows it in the Score column. Harness not described. Anthropic says Fable 5.2 was not specifically trained for these tasks."
+   "notes": "Run by Anthropic, not by RoboDojo. Anthropic's chart labels it success rate; the leaderboard shows it in the Score column. Harness not described. Anthropic says Fable 5.2 was not specifically trained for these tasks.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-opus-5-5-anthropic",
@@ -650,7 +692,8 @@
    "added_date": "2026-11-09",
    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "evidence": "RoboDojo Sim 39.4% (Anthropic internal run, Max effort). Leaderboard lists 'Opus 5.5 AGENT Anthropic 39.40/—' unranked.",
-   "notes": "Run by Anthropic on the same harness as Fable 5.2."
+   "notes": "Run by Anthropic on the same harness as Fable 5.2.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-gemini-4-argon-anthropic-run",
@@ -671,7 +714,8 @@
    "added_date": "2026-11-09",
    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "evidence": "RoboDojo chart: 'Gemini 4 Argon (our run; High effort)' 34.2; chart accessible label 'Gemini 4 Argon: 34.2'. Benchmark table column 'Gemini 4 Carbon' shows '—' for RoboDojo Sim.",
-   "notes": "Name confirmed 2026-11-28: Gemini 4 Argon is Google's model announced 2026-09-30 (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/; Kingy launch record https://kingy.ai/ai-launch-tracker/gemini-4-argon-2026-09-30/). Anthropic's table compares against the newer Gemini 4 Carbon (2026-10-28, restricted rollout) but gives no RoboDojo value for it; the page doesn't say why. Gemini 4 Hydrogen (2026-11-12) and Neon (2026-11-18) are newer still, so this is not Google's latest model."
+   "notes": "Name confirmed 2026-11-28: Gemini 4 Argon is Google's model announced 2026-09-30 (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/; Kingy launch record https://kingy.ai/ai-launch-tracker/gemini-4-argon-2026-09-30/). Anthropic's table compares against the newer Gemini 4 Carbon (2026-10-28, restricted rollout) but gives no RoboDojo value for it; the page doesn't say why. Gemini 4 Hydrogen (2026-11-12) and Neon (2026-11-18) are newer still, so this is not Google's latest model.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-gpt-6-astra-anthropic-run",
@@ -692,7 +736,8 @@
    "added_date": "2026-11-09",
    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "evidence": "RoboDojo chart: GPT-6 Astra 29.8, label 'our run; Max effort'.",
-   "notes": "A competitor's model run by Anthropic. Not on the leaderboard as a separate entry."
+   "notes": "A competitor's model run by Anthropic. Not on the leaderboard as a separate entry.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-sim-fable-5-1-anthropic",
@@ -713,7 +758,8 @@
    "added_date": "2026-11-09",
    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "evidence": "RoboDojo Sim 27.6% (Anthropic internal run, Max effort). Leaderboard lists 'Fable 5.1 AGENT Anthropic 27.60/—' unranked.",
-   "notes": ""
+   "notes": "",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-worldscape-r2si",
@@ -736,7 +782,8 @@
    "added_date": "2026-10-17",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Agent leaderboard rank 1: WorldScape-R²SI AGENT + WAM Manifold AI GPT-6 Astra 45.93/37.31%",
-   "notes": "Highest-ranked entry that conforms to the 2026-11-14 agent rules."
+   "notes": "Highest-ranked entry that conforms to the 2026-11-14 agent rules.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-deepseek-v4-1-flash-official",
@@ -759,7 +806,8 @@
    "added_date": "2026-09-16",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Agent leaderboard: DeepSeek V4.1 Flash 2.12/0.84%; news item says 0.83%, 10 episodes / task",
-   "notes": "Only 10 episodes per task. The table and the news item differ by 0.01 on SR; the table is used."
+   "notes": "Only 10 episodes per task. The table and the news item differ by 0.01 on SR; the table is used.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-gpt-5-5-official",
@@ -782,7 +830,8 @@
    "added_date": "2026-09-16",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Agent leaderboard: GPT-5.5 AGENT RoboDojo Team 0.70/0.42%",
-   "notes": "Shows how fast general models moved: near zero one generation earlier."
+   "notes": "Shows how fast general models moved: near zero one generation earlier.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-mibot-rua",
@@ -805,7 +854,8 @@
    "added_date": "2026-11-26",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Non-conforming (*) unranked: Mibot-RUA * AGENT Xiaomi Robotics GPT-6 Astra 83.95/79.33%",
-   "notes": "Testing began before the new agent rules; starred and unranked. Highest number on the board."
+   "notes": "Testing began before the new agent rules; starred and unranked. Highest number on the board.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-solve",
@@ -828,7 +878,8 @@
    "added_date": "2026-11-14",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Non-conforming (*) unranked: SOLVE * AGENT NVIDIA GPT-6 Astra 79.50/74.96%",
-   "notes": "Tested before the new rules. Possibly the '74.8%' NVIDIA figure in press coverage of OpenAI's reorg; not confirmed."
+   "notes": "Tested before the new rules. Possibly the '74.8%' NVIDIA figure in press coverage of OpenAI's reorg; not confirmed.",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-q0-preview",
@@ -851,7 +902,8 @@
    "added_date": "2026-10-30",
    "source_url": "https://robodojo-benchmark.com/leaderboard",
    "evidence": "Non-conforming (*) unranked: Q0-Preview * AGENT Qoo Tech Claude Opus 5.5 73.20/67.34%",
-   "notes": "Best Claude-based third-party entry. Tested before the new rules."
+   "notes": "Best Claude-based third-party entry. Tested before the new rules.",
+   "checked_at": "2026-11-28"
   },
   {
    "benchmark": "robodojo",
@@ -874,7 +926,8 @@
    "sr_wo_open_pct": 56.71,
    "average_basis": "without-open",
    "added_date": "2026-10-27",
-   "evidence": "Non-conforming (*) unranked: GO-3 Nano Preview * AGENT + WAM AGIBOT Qwen 3.5-2B 61.95/56.71%"
+   "evidence": "Non-conforming (*) unranked: GO-3 Nano Preview * AGENT + WAM AGIBOT Qwen 3.5-2B 61.95/56.71%",
+   "checked_at": "2026-11-28"
   },
   {
    "id": "robodojo-agent-auriga-paper",
@@ -895,7 +948,200 @@
    "added_date": "2026-10-31",
    "source_url": "https://arxiv.org/abs/2611.01112",
    "evidence": "'Auriga with GPT-6 Astra reaches an average Score of 64.0 and SR of 57.7%.'",
-   "notes": "Paper claims first place, but Auriga does not appear on the leaderboard as read on 2026-11-28. Same model as the 28.97 reference run: the harness alone more than doubles the score."
+   "notes": "Paper claims first place, but Auriga does not appear on the leaderboard as read on 2026-11-28. Same model as the 28.97 reference run: the harness alone more than doubles the score.",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "id": "robotwin-humanwam-goal",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "HumanWAM-Goal*",
+   "entry_type": "unstated",
+   "model_class": "robot-specialist",
+   "base_model": "HumanWAM-Goal",
+   "maker": "Open-HumanWAM Team (DAGroup, PKU)",
+   "contributor": "Open-HumanWAM Team (DAGroup, PKU)",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 89.58,
+   "sr_easy_pct": 92.66,
+   "sr_hard_pct": 86.5,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-11-20",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 1: HumanWAM-Goal* Open-HumanWAM Team (DAGroup, PKU) 89.58% 86.50% 92.66% Co-train",
+   "notes": "Co-train track. Starred: extra visual-steering evaluation conditions noted on the leaderboard; still ranked #1.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-cloudrobo-wm",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "CloudRobo-WM",
+   "entry_type": "unstated",
+   "model_class": "robot-specialist",
+   "base_model": "CloudRobo-WM",
+   "maker": "CloudRobo Team",
+   "contributor": "CloudRobo Team",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 88.98,
+   "sr_easy_pct": 95.28,
+   "sr_hard_pct": 82.68,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-11-15",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 2: CloudRobo-WM CloudRobo Team 88.98% 82.68% 95.28% Co-train",
+   "notes": "Co-train track.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-motubrain-2-0",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "Motubrain 2.0",
+   "entry_type": "wam",
+   "model_class": "robot-specialist",
+   "base_model": "Motubrain 2.0",
+   "maker": "Motubrain",
+   "contributor": "Motubrain",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 87.29,
+   "sr_easy_pct": 91.42,
+   "sr_hard_pct": 83.16,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-11-26",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 3: Motubrain 2.0 Motubrain 87.29% 83.16% 91.42% Co-train",
+   "notes": "Co-train track. Uses depth input. Also #2 on the RoboDojo sim table.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-awomo-0-6",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "Awomo-0.6",
+   "entry_type": "unstated",
+   "model_class": "robot-specialist",
+   "base_model": "Awomo-0.6",
+   "maker": "Awomo",
+   "contributor": "Awomo",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 86.47,
+   "sr_easy_pct": 88.16,
+   "sr_hard_pct": 84.78,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-11-14",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 4: Awomo-0.6 Awomo 86.47% 84.78% 88.16% Co-train",
+   "notes": "Co-train track. Best on the hard randomized setting (84.78%).",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-go-3-nano-preview",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "GO-3 Nano Preview",
+   "entry_type": "unstated",
+   "model_class": "robot-specialist",
+   "base_model": "GO-3 Nano Preview",
+   "maker": "AGIBOT",
+   "contributor": "AGIBOT",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 85.01,
+   "sr_easy_pct": 88.54,
+   "sr_hard_pct": 81.48,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-10-25",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 5: GO-3 Nano Preview AGIBOT 85.01% 81.48% 88.54% Co-train",
+   "notes": "Co-train track. Here a trained policy; on RoboDojo's agent track AGIBOT lists it on Qwen 3.5-2B.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-pi05",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "π0.5",
+   "entry_type": "vla",
+   "model_class": "robot-specialist",
+   "base_model": "π0.5",
+   "maker": "Physical Intelligence",
+   "contributor": "RoboTwin Team",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 58.33,
+   "sr_easy_pct": 70.66,
+   "sr_hard_pct": 46.0,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2026-08-10",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 21: π0.5 Physical Intelligence 58.33% 46.00% 70.66% Co-train",
+   "notes": "Co-train track. Well-known open baseline, run by the RoboTwin team.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-pi0-single",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "π0",
+   "entry_type": "vla",
+   "model_class": "robot-specialist",
+   "base_model": "π0",
+   "maker": "Physical Intelligence",
+   "contributor": "RoboTwin Team",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 31.38,
+   "sr_easy_pct": 46.42,
+   "sr_hard_pct": 16.34,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2025-08-04",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 33: π0 Physical Intelligence 31.38% 16.34% 46.42% Single-task",
+   "notes": "Single-task track. Original 2025 baseline, run by the RoboTwin team.",
+   "checked_at": "2026-11-29"
+  },
+  {
+   "id": "robotwin-dp-single",
+   "benchmark": "robotwin",
+   "track": "sim-trained",
+   "entry": "DP (Diffusion Policy)",
+   "entry_type": "il",
+   "model_class": "robot-specialist",
+   "base_model": "Diffusion Policy",
+   "maker": "RoboTwin Team",
+   "contributor": "RoboTwin Team",
+   "source_kind": "official-leaderboard",
+   "status": "current",
+   "score": null,
+   "sr_pct": 14.34,
+   "sr_easy_pct": 28.04,
+   "sr_hard_pct": 0.64,
+   "average_basis": "c2c-c2r-mean",
+   "value_metric_unclear": null,
+   "added_date": "2025-08-04",
+   "source_url": "https://robotwin-platform.github.io/leaderboard",
+   "evidence": "Rank 38: DP (Diffusion Policy) RoboTwin Team 14.34% 0.64% 28.04% Single-task",
+   "notes": "Single-task track. Lowest on the board: a classic imitation-learning baseline.",
+   "checked_at": "2026-11-29"
   }
  ]
 }
