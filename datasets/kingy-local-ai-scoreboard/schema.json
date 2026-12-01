@@ -3,7 +3,7 @@
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, Kingy Local AI Scoreboard, https://kingy.ai/local-ai-scoreboard/",
  "tracker": "https://kingy.ai/local-ai-scoreboard/",
- "as_of": "2026-11-24",
+ "as_of": "2026-11-30",
  "version": "Scoreboard v2, job set 0.3",
  "fields": {
   "scores.csv": {
@@ -15,7 +15,7 @@
    "machine_id": "stable Kingy id for the machine",
    "chip": "processor or graphics card",
    "memory": "memory available to the model",
-   "rented": "yes when the card was rented by the hour (RunPod)",
+   "rented": "yes when the card was rented by the hour (RunPod); no for the Lucy AI Studio and the Mac mini",
    "llama_cpp_build": "llama.cpp build or release",
    "compression": "quantisation of the GGUF file",
    "file_size_gb": "file size in GB (1 GB = 1,000,000,000 bytes)",
@@ -24,7 +24,7 @@
    "reply_length_limit_tokens": "length limit per reply",
    "tested": "date range of the runs (UTC)",
    "score": "THE SCORE: average of the nine job scores, 0 to 100",
-   "lucy_group": "tie group on the Lucy AI Studio board; empty on rented cards",
+   "lucy_group": "tie group on the Lucy AI Studio board; empty on other machines",
    "job_<id>": "job score: share of hidden checks passed, averaged over three runs (job ids are in jobs.csv)",
    "writing_time_hours": "total model writing time for all 27 runs",
    "tokens_per_second": "all tokens written divided by total writing time, from llama.cpp timing",
