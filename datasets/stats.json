@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:45:56.149Z",
+  "generated_at": "2026-12-02T14:13:32+00:00",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -8,92 +8,92 @@
       "tracker": "https://kingy.ai/ai-price-index/",
       "figures": {
         "standard_median": {
-          "value": 20,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
-          "how": "Median list price of the Standard plan basket (6 constituents) in the November 2026 edition.",
+          "value": 20.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
+          "how": "Median list price of the Standard plan basket (6 constituents) in the December 2026 edition.",
           "unit": "USD per month"
         },
         "standard_index_level": {
-          "value": 100,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
+          "value": 100.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "frontier_median": {
-          "value": 4,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
-          "how": "Median list price of the Frontier models basket (6 constituents) in the November 2026 edition.",
+          "value": 4.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
+          "how": "Median list price of the Frontier models basket (7 constituents) in the December 2026 edition.",
           "unit": "USD per 1M tokens, 3:1 input:output blend"
         },
         "frontier_index_level": {
           "value": 88.89,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "small_median": {
           "value": 0.2625,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
-          "how": "Median list price of the Small models basket (5 constituents) in the November 2026 edition.",
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
+          "how": "Median list price of the Small models basket (5 constituents) in the December 2026 edition.",
           "unit": "USD per 1M tokens, 3:1 input:output blend"
         },
         "small_index_level": {
-          "value": 50,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
+          "value": 50.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "mid_median": {
-          "value": 4,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
-          "how": "Median list price of the Mid-range models basket (3 constituents) in the November 2026 edition.",
+          "value": 4.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
+          "how": "Median list price of the Mid-range models basket (3 constituents) in the December 2026 edition.",
           "unit": "USD per 1M tokens, 3:1 input:output blend"
         },
         "mid_index_level": {
-          "value": 100,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
+          "value": 100.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "top_median": {
-          "value": 200,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
-          "how": "Median list price of the Top plan basket (5 constituents) in the November 2026 edition.",
+          "value": 200.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
+          "how": "Median list price of the Top plan basket (5 constituents) in the December 2026 edition.",
           "unit": "USD per month"
         },
         "top_index_level": {
-          "value": 100,
-          "as_of": "2026-11-01",
-          "source_url": "https://kingy.ai/ai-price-index/2026-11/",
+          "value": 100.0,
+          "as_of": "2026-12-01",
+          "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "editions": {
-          "value": 35,
-          "as_of": "2026-11-04",
+          "value": 36,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-price-index/",
           "how": "Editions published or reconstructed (one per month).",
           "unit": "editions"
         },
         "prices_tracked": {
-          "value": 640,
-          "as_of": "2026-11-04",
+          "value": 666,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-price-index/data/kingy-ai-price-index-prices.csv",
           "how": "Rows in the all-prices file: one per model or plan per edition, each with its source and archive hash.",
           "unit": "rows"
         },
         "providers": {
           "value": 8,
-          "as_of": "2026-11-04",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-price-index/",
           "how": "Distinct providers in the all-prices file.",
           "unit": "providers"
@@ -105,18 +105,14 @@
       "tracker": "https://kingy.ai/ai-launches/",
       "figures": {
         "records": {
-          "value": 373,
-          "as_of": "2026-11-04",
+          "value": 395,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Launch records on the tracker.",
           "unit": "records"
         },
         "last_12_months": {
           "value": [
-            {
-              "month": "2025-12",
-              "launches": 3
-            },
             {
               "month": "2026-01",
               "launches": 1
@@ -139,11 +135,11 @@
             },
             {
               "month": "2026-06",
-              "launches": 87
+              "launches": 89
             },
             {
               "month": "2026-07",
-              "launches": 51
+              "launches": 52
             },
             {
               "month": "2026-08",
@@ -155,68 +151,72 @@
             },
             {
               "month": "2026-10",
-              "launches": 20
+              "launches": 28
             },
             {
               "month": "2026-11",
+              "launches": 11
+            },
+            {
+              "month": "2026-12",
               "launches": 0
             }
           ],
-          "as_of": "2026-11-04",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per month by launch_date (falling back to the record's publish date).",
           "unit": "records per month"
         },
         "last_30_days": {
-          "value": 9,
-          "as_of": "2026-11-04",
+          "value": 11,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records with a launch_date in the last 30 days.",
           "unit": "records"
         },
         "by_type": {
           "value": {
-            "Major Update": 116,
-            "New Product": 90,
-            "Model Release": 71,
+            "Major Update": 119,
+            "New Product": 92,
+            "Model Release": 85,
             "Open-Source Release": 31,
             "Funding": 9
           },
-          "as_of": "2026-11-04",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per launch type (a record can carry several).",
           "unit": "records"
         },
         "top_companies": {
           "value": {
-            "OpenAI": 66,
+            "OpenAI": 70,
+            "Google": 31,
+            "Anthropic": 31,
             "GitHub": 31,
-            "Anthropic": 30,
-            "Google": 28,
             "Microsoft": 12,
             "Mistral AI": 11,
+            "Replit": 8,
+            "Google DeepMind": 8,
             "Amazon Web Services": 8,
-            "Meta": 8,
-            "Replit": 6,
-            "Google DeepMind": 6
+            "Meta": 8
           },
-          "as_of": "2026-11-04",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Companies with the most tracked records.",
           "unit": "records"
         },
         "open_weight_share": {
-          "value": 16.6,
-          "as_of": "2026-11-04",
+          "value": 16.7,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Share of records whose open_source_or_open_weight field says yes.",
           "unit": "%"
         },
         "days_since_last_launch": {
-          "value": 6,
-          "as_of": "2026-11-04",
+          "value": 12,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/ai-launches/",
-          "how": "Days since the most recent launch_date (2026-10-29).",
+          "how": "Days since the most recent launch_date (2026-11-20).",
           "unit": "days"
         }
       }
@@ -252,7 +252,7 @@
           },
           "as_of": "2026-11-04",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/shutdowns",
-          "how": "Records per group (models, apps, plans…).",
+          "how": "Records per group (models, apps, plans\u2026).",
           "unit": "records"
         },
         "deadlines_tracked": {
@@ -350,33 +350,33 @@
       "tracker": "https://kingy.ai/mcp",
       "figures": {
         "prices_records": {
-          "value": 12,
-          "as_of": "2026-11-04T20:33:27+00:00",
+          "value": 158,
+          "as_of": "2026-12-02T14:13:32+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/prices",
           "how": "Records the Kingy Facts API returns for API prices; 'current' price rows are re-verified within six hours.",
           "unit": "records"
         },
         "prices_by_state": {
           "value": {
-            "current": 12,
-            "held": 0,
+            "current": 137,
+            "held": 21,
             "expired": 0
           },
-          "as_of": "2026-11-04T20:33:27+00:00",
+          "as_of": "2026-12-02T14:13:32+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/prices",
-          "how": "Rows per verification state (current / held / …).",
+          "how": "Rows per verification state (current / held / \u2026).",
           "unit": "rows"
         },
         "plans_records": {
           "value": 14,
-          "as_of": "2026-11-04T20:33:27+00:00",
+          "as_of": "2026-12-02T14:13:32+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/plans",
           "how": "Records the Kingy Facts API returns for subscription plans; 'current' price rows are re-verified within six hours.",
           "unit": "records"
         },
         "limits_records": {
           "value": 18,
-          "as_of": "2026-11-04T20:33:27+00:00",
+          "as_of": "2026-12-02T14:13:32+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/limits",
           "how": "Records the Kingy Facts API returns for usage limits; 'current' price rows are re-verified within six hours.",
           "unit": "records"

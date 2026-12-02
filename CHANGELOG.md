@@ -2,6 +2,13 @@
 
 One entry per monthly release. Counts come from the export of that run.
 
+## 2026-12 (2026-12-02)
+
+- Price Index: 36 editions, 666 price rows
+- Launch Tracker: 395 records
+- Shutdowns and Deadlines: synced separately from the AI Deadlines catalog (see AUTOMATION.md)
+- AI by the Numbers: 33 figures
+
 ## 2026-11-16 Local AI Scoreboard
 
 - New dataset `kingy-local-ai-scoreboard`: Scoreboard v1, job set 0.2, as published at https://kingy.ai/local-ai-scoreboard/ (page updated 2026-11-16).

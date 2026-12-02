@@ -2,17 +2,17 @@
 
 Part of **Kingy Open AI Data** — datasets Kingy AI already publishes, packaged for reuse.
 Source tracker: https://kingy.ai/ai-launches/
-As of: 2026-11-04 (export 2026-11-04T20:33:27+00:00). Licence: **CC BY 4.0**. Cite as: "Kingy AI, https://kingy.ai/ai-launches/" with a link.
+As of: 2026-12-02 (export 2026-12-02T14:13:32+00:00). Licence: **CC BY 4.0**. Cite as: "Kingy AI, https://kingy.ai/ai-launches/" with a link.
 
 ## What it measures
 Dated records of AI product, model and open-source launches, major updates and funding announcements that Kingy covered, each with the company, launch date, official announcement URL, sources and Kingy's own evidence label.
 
 ## Counts
-- records: 373
-- reported total: 373
-- companies: 150
+- records: 395
+- reported total: 395
+- companies: 153
 - earliest launch_date: 2021-10-05
-- latest launch_date: 2026-10-29
+- latest launch_date: 2026-11-20
 
 ## Fields
 - `id`: WordPress record id

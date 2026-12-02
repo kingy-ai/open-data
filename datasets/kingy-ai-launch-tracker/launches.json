@@ -1,10 +1,550 @@
 {
- "as_of": "2026-11-04",
- "exported_at": "2026-11-04T20:33:27+00:00",
+ "as_of": "2026-12-02",
+ "exported_at": "2026-12-02T14:13:32+00:00",
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, https://kingy.ai/ai-launches/",
- "count": 373,
+ "count": 395,
  "records": [
+  {
+   "id": 925941,
+   "slug": "gemini-2-5-pro-is-scheduled-to-shut-down-october-16",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gemini-2-5-pro-is-scheduled-to-shut-down-october-16/",
+   "title": "Gemini 2.5 Pro routes to Gemini 3.8 Flash on December 1, 2026",
+   "published_at": "2026-07-26T20:47:40Z",
+   "modified_at": "2026-09-12T19:37:27Z",
+   "company": "Google",
+   "launch_date": "2026-07-23",
+   "launch_type": [
+    "Major Update"
+   ],
+   "categories": [
+    "AI Developer Tools"
+   ],
+   "audiences": [
+    "AI Engineers",
+    "Developers"
+   ],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Developer-Friendly",
+    "Free Plan"
+   ],
+   "official_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "who_it_is_for": "Developers and platform teams with Gemini API applications pinned to gemini-2.5-pro.",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Google lists free-tier standard input and output tokens. Paid standard rates per million tokens are $1.25 input and $10 output for prompts up to 200,000 tokens, or $2.50 input and $15 output above that threshold. Output includes thinking tokens; caching, grounding and other service tiers have separate rates.",
+   "what_launched": "Google’s deprecation table now lists December 1, 2026 for gemini-2.5-pro. From that date, API requests to gemini-2.5-pro route automatically to gemini-3.8-flash and are billed at Gemini 3.8 Flash rates. The model is no longer selectable in Google AI Studio, and API access is limited to existing users. Kingy’s earlier no-date wording is historical.",
+   "sources": [
+    "https://ai.google.dev/gemini-api/docs/deprecations",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-03",
+   "source_count": 2,
+   "excerpt": "Google now lists December 1, 2026: requests to gemini-2.5-pro route to gemini-3.8-flash and are billed at its rates."
+  },
+  {
+   "id": 925933,
+   "slug": "older-openai-gpt-image-models-will-leave-the-api-december-1",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/older-openai-gpt-image-models-will-leave-the-api-december-1/",
+   "title": "Three GPT Image API models are scheduled to retire December 1, 2026",
+   "published_at": "2026-07-26T20:47:39Z",
+   "modified_at": "2026-10-02T05:35:36Z",
+   "company": "OpenAI",
+   "launch_date": "2026-06-02",
+   "launch_type": [],
+   "categories": [
+    "AI Developer Tools",
+    "AI Image Tools",
+    "AI Models"
+   ],
+   "audiences": [
+    "AI Artists",
+    "AI Platform Teams",
+    "Developers",
+    "Product Teams"
+   ],
+   "attributes": [],
+   "official_url": "https://developers.openai.com/api/docs/changelog",
+   "who_it_is_for": "Developers, creative-platform teams and product owners whose applications call the retiring GPT Image IDs for generation, editing, transparent assets, size or quality variants.",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Review the current price of the chosen replacement and measure representative jobs. This lifecycle record does not establish workload cost or promise a cost-neutral migration.",
+   "what_launched": "OpenAI schedules gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest for API removal on December 1, 2026. Its current deprecation table recommends gpt-image-2.5-sunburst or gpt-image-2.5-flare.",
+   "sources": [
+    "https://developers.openai.com/api/docs/changelog",
+    "https://developers.openai.com/api/docs/deprecations",
+    "https://developers.openai.com/api/docs/models/gpt-image-2"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
+   "last_verified": "2026-10-05",
+   "source_count": 5,
+   "excerpt": "OpenAI schedules gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest for API removal on December 1, 2026. Its current deprecation table recommends gpt-image-2.5-sunburst or gpt-image-2.5-flare."
+  },
+  {
+   "id": 932431,
+   "slug": "openai-reusable-prompts-api-shutdown-november-30-2026",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/openai-reusable-prompts-api-shutdown-november-30-2026/",
+   "title": "OpenAI reusable prompt objects and v1/prompts are scheduled to shut down November 30, 2026",
+   "published_at": "2026-10-06T16:53:56Z",
+   "modified_at": "2026-10-06T16:53:56Z",
+   "company": null,
+   "launch_date": null,
+   "launch_type": [],
+   "categories": [],
+   "audiences": [],
+   "attributes": [],
+   "official_url": "https://developers.openai.com/api/docs/deprecations",
+   "who_it_is_for": null,
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": null,
+   "what_launched": null,
+   "sources": [
+    "https://developers.openai.com/api/docs/deprecations",
+    "https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object",
+    "https://developers.openai.com/api/docs/guides/prompting",
+    "https://developers.openai.com/api/docs/assistants/migration",
+    "https://developers.openai.com/api/docs/changelog"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
+   "last_verified": "2026-10-06",
+   "source_count": 5,
+   "excerpt": "OpenAI announced reusable-prompt deprecation on June 3, 2026. The documented November 30 shutdown covers reusable prompt objects and v1/prompts. Move managed prompt content into application-owned code before that date."
+  },
+  {
+   "id": 925931,
+   "slug": "openai-agent-builder-is-scheduled-to-shut-down-november-30",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/openai-agent-builder-is-scheduled-to-shut-down-november-30/",
+   "title": "OpenAI Agent Builder shutdown deadline: November 30, 2026",
+   "published_at": "2026-07-26T20:47:39Z",
+   "modified_at": "2026-09-12T19:37:28Z",
+   "company": "OpenAI",
+   "launch_date": "2026-06-03",
+   "launch_type": [],
+   "categories": [
+    "AI Agents",
+    "AI Developer Tools",
+    "AI Infrastructure"
+   ],
+   "audiences": [
+    "AI Agent Developers",
+    "AI Platform Teams",
+    "Developers",
+    "Engineering Teams"
+   ],
+   "attributes": [],
+   "official_url": "https://developers.openai.com/api/docs/deprecations",
+   "who_it_is_for": "Developers, agent teams, platform owners and engineering leaders responsible for Agent Builder workflows, hosted workflow IDs, ChatKit integrations, tools, state, guardrails and production cutovers.",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Review replacement API costs or Workspace Agent plan requirements before migrating. This record does not estimate your workflow’s implementation or operating cost.",
+   "what_launched": "OpenAI announced the Agent Builder lifecycle deadline: the visual workflow builder is deprecated and scheduled to shut down on November 30, 2026. OpenAI documents two migration directions—rebuild equivalent behavior with the Agents SDK or move suitable use cases to ChatGPT Workspace Agents—while ChatKit remains available.",
+   "sources": [
+    "https://developers.openai.com/api/docs/deprecations",
+    "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
+   "last_verified": "2026-10-05",
+   "source_count": 3,
+   "excerpt": "OpenAI has scheduled Agent Builder to shut down on November 30, 2026. Export and test a migration to the Agents SDK or a suitable Workspace Agent; ChatKit remains available."
+  },
+  {
+   "id": 938814,
+   "slug": "replit-tunnels-2026-11-20",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/replit-tunnels-2026-11-20/",
+   "title": "Replit Tunnels",
+   "published_at": "2026-11-24T07:02:26Z",
+   "modified_at": "2026-11-24T07:02:26Z",
+   "company": "Replit",
+   "launch_date": "2026-11-20",
+   "launch_type": [
+    "Major Update"
+   ],
+   "categories": [
+    "AI Infrastructure"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case"
+   ],
+   "official_url": "https://replit.com/enterprise",
+   "who_it_is_for": "Developers, Enterprises",
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": "Contact Replit to request early access. Replit’s announcement and setup documentation give no standalone price for Tunnels.",
+   "what_launched": "Replit announced Tunnels on November 20, 2026, for enterprise teams to request early access. Tunnels connects supported Replit projects to selected services on an organization’s private network through a connector its IT team operates.",
+   "sources": [
+    "https://replit.com/blog/build-with-private-data-using-tunnels",
+    "https://replit.com/enterprise",
+    "https://docs.replit.com/features/security/tunnels"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-23",
+   "source_count": 3,
+   "excerpt": "Replit Tunnels gives approved workspaces a route to selected private databases and internal services."
+  },
+  {
+   "id": 938408,
+   "slug": "gemini-4-neon-2026-11-18",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gemini-4-neon-2026-11-18/",
+   "title": "Gemini 4 Neon",
+   "published_at": "2026-11-19T14:02:38Z",
+   "modified_at": "2026-11-19T14:02:38Z",
+   "company": "Google",
+   "launch_date": "2026-11-18",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "Foundation Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Paid Only"
+   ],
+   "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Reviewed Standard uncached Gemini API prices: USD 3 input and USD 15 output (including thinking tokens) per million tokens. Other processing modes, cache charges and subscription access have separate terms. No promotional end date is asserted here.",
+   "what_launched": "Google announced Gemini 4 Neon on November 18, 2026, with rollout through the paid Gemini API in AI Studio, Gemini for business, Antigravity and the Gemini app. Antigravity and Gemini app access is for Google AI Pro and Ultra subscribers; account and regional rollout were not tested for this record.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "https://aistudio.google.com/docs/pricing",
+    "https://aistudio.google.com/docs/models/gemini-4-neon"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-19",
+   "source_count": 3,
+   "excerpt": "Google introduces Gemini 4 Neon for software engineering, knowledge work and scientific workflows."
+  },
+  {
+   "id": 938397,
+   "slug": "gpt-6-2-astra-and-sol-2026-11-17",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gpt-6-2-astra-and-sol-2026-11-17/",
+   "title": "GPT-6.2 Astra and Sol",
+   "published_at": "2026-11-19T06:24:27Z",
+   "modified_at": "2026-11-19T06:24:27Z",
+   "company": "OpenAI",
+   "launch_date": "2026-11-17",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "Foundation Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Paid Only"
+   ],
+   "official_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Standard short-context API prices (up to 272,000 input tokens), per million tokens: Sol USD 2 input, USD 0.10 cached input and USD 10 output; Astra USD 8 input, USD 0.40 cached input and USD 40 output. Above 272,000 input tokens, input and cache rates double and output rates rise to 1.5 times these rates for the full request. Cache writes, optional processing modes and subscription access have separate rates.",
+   "what_launched": "OpenAI’s November 17 API changelog announces GPT-6.2 Astra and Sol for the Responses API and Chat Completions. The release also lists paid ChatGPT Work and Codex access, with workspace enablement where applicable.",
+   "sources": [
+    "https://developers.openai.com/api/docs/changelog",
+    "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "https://developers.openai.com/api/docs/pricing",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-18",
+   "source_count": 5,
+   "excerpt": "OpenAI releases GPT-6.2 Astra and Sol for professional work, coding and agent workflows."
+  },
+  {
+   "id": 937729,
+   "slug": "qwen4-max-2026-11-16",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/qwen4-max-2026-11-16/",
+   "title": "Qwen4-Max",
+   "published_at": "2026-11-16T07:04:20Z",
+   "modified_at": "2026-11-16T07:04:20Z",
+   "company": "Alibaba (Qwen)",
+   "launch_date": "2026-11-16",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "Alibaba’s standard Singapore / International API tariff lists US$1.50 per million input tokens and US$4.50 per million output tokens for Qwen4-Max, in both thinking and non-thinking modes, up to the 1-million-token context limit. Billed output includes reasoning tokens plus the answer. Other regions, caching and promotions may have different rates; account eligibility was not tested.",
+   "what_launched": "Alibaba lists the production Qwen4-Max release on November 16, 2026, with model ID qwen4-max in its Singapore / International deployment. It accepts text, image and video input and returns text. This release is distinct from the November 11 Qwen4-Max-Preview, which was limited to Token Plan access.",
+   "sources": [
+    "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+    "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "https://qwen.ai/blog?id=qwen4-max"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-16",
+   "source_count": 4,
+   "excerpt": "Alibaba’s Qwen4-Max production model accepts text, images and video, returns text, and has a documented 1-million-token context window."
+  },
+  {
+   "id": 937505,
+   "slug": "gemini-4-hydrogen-2026-11-12",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gemini-4-hydrogen-2026-11-12/",
+   "title": "Gemini 4 Hydrogen",
+   "published_at": "2026-11-13T08:30:48Z",
+   "modified_at": "2026-11-13T08:30:48Z",
+   "company": "Google",
+   "launch_date": "2026-11-12",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Free Plan"
+   ],
+   "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Standard paid Gemini API rates are US$1.50 per million input tokens and US$7.50 per million output tokens, including thinking. Implicit cached input is US$0.075 per million. Free access is rate limited; grounding and other tools can add charges. Review Google’s data-use terms before submitting sensitive code: unpaid-service prompts and responses may be used to improve Google products, with regional and account exceptions.",
+   "what_launched": "Google announced Gemini 4 Hydrogen on November 12, 2026. It is available through free and paid Gemini API and AI Studio tiers, with paid Google AI Pro and Ultra access in Antigravity. Google says free Gemini app access uses automatic model selection when appropriate; account rollout may vary. It is a hosted release; downloadable weights were not announced.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
+    "https://aistudio.google.com/docs/terms#data-use-unpaid",
+    "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
+    "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-13",
+   "source_count": 5,
+   "excerpt": "Google released Gemini 4 Hydrogen for everyday coding and agentic workflows across its hosted AI products."
+  },
+  {
+   "id": 938790,
+   "slug": "claude-fable-5-2-and-claude-mythos-5-2-2026-11-09",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/claude-fable-5-2-and-claude-mythos-5-2-2026-11-09/",
+   "title": "Claude Fable 5.2 and Claude Mythos 5.2",
+   "published_at": "2026-11-24T05:17:29Z",
+   "modified_at": "2026-11-24T05:17:29Z",
+   "company": "Anthropic",
+   "launch_date": "2026-11-09",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "Foundation Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Paid Only"
+   ],
+   "official_url": "https://www.anthropic.com/claude/fable",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "On the Claude Platform price list, each model costs USD 8 per million standard input tokens and USD 40 per million standard output tokens. Anthropic lists fast mode at USD 16 input and USD 80 output per million tokens where available. Caching and provider-specific terms can change the bill.",
+   "what_launched": "Anthropic announced both models on November 9, 2026. Fable 5.2 launched on the Claude Platform and through Amazon Web Services, Google Cloud and Microsoft Azure. Anthropic restricts access to Mythos 5.2 through its verification programs and certain enterprise offerings.",
+   "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "https://www.anthropic.com/claude/fable",
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
+    "https://www.anthropic.com/research/claude-electronics-design"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-23",
+   "source_count": 6,
+   "excerpt": "Anthropic released two versions of the same Claude model for demanding coding and research, with different access rules."
+  },
+  {
+   "id": 937507,
+   "slug": "cursor-voice-chat-with-agents-2026-11-06",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/cursor-voice-chat-with-agents-2026-11-06/",
+   "title": "Cursor Voice Chat with Agents",
+   "published_at": "2026-11-13T08:30:52Z",
+   "modified_at": "2026-11-13T08:30:52Z",
+   "company": "Cursor",
+   "launch_date": "2026-11-06",
+   "launch_type": [
+    "Major Update"
+   ],
+   "categories": [
+    "AI Developer Tools"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case"
+   ],
+   "official_url": "https://cursor.com/changelog/voice-chat",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": "A signed-in Cursor account is required. Sessions authenticated with an API key cannot start calls. Daily call limits exist; numeric allowances, free-plan eligibility and feature-specific pricing were not verified.",
+   "what_launched": "Cursor introduced Voice Chat with Agents on November 6, 2026: two-way spoken conversations in the Agents Window, IDE, web and Cursor for iOS. It is separate from speech-to-text dictation. Grok Voice handles speech while coding tasks retain the selected coding model.",
+   "sources": [
+    "https://cursor.com/changelog/voice-chat",
+    "https://cursor.com/docs/agent/voice-chat"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-13",
+   "source_count": 2,
+   "excerpt": "Two-way spoken conversations with coding agents across supported Cursor clients."
+  },
+  {
+   "id": 937074,
+   "slug": "gemini-omni-1-2-flash-2026-11-05",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gemini-omni-1-2-flash-2026-11-05/",
+   "title": "Gemini Omni 1.2 Flash",
+   "published_at": "2026-11-08T20:45:21Z",
+   "modified_at": "2026-11-08T20:45:21Z",
+   "company": "Google DeepMind",
+   "launch_date": "2026-11-05",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+   "who_it_is_for": "Developers, Creators",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "The announcement lists US$0.07 per second for 720p video. The API changelog separately lists US$12 per million video output tokens. These are different billing units; check the applicable settings and current terms.",
+   "what_launched": "Google launched Gemini Omni 1.2 Flash on November 5, 2026, with general availability through the Gemini API and Gemini for business.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-08",
+   "source_count": 2,
+   "excerpt": "A video model with 15-second generation and conversational editing."
+  },
+  {
+   "id": 937072,
+   "slug": "gpt-6-cyber-2026-11-05",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gpt-6-cyber-2026-11-05/",
+   "title": "GPT-6 Cyber",
+   "published_at": "2026-11-08T20:45:16Z",
+   "modified_at": "2026-11-08T20:45:16Z",
+   "company": "OpenAI",
+   "launch_date": "2026-11-05",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://openai.com/index/introducing-gpt-6-cyber/",
+   "who_it_is_for": "Enterprises",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "Standard API rates per million tokens are US$20 input, US$2 cached input and US$100 output. Cache writes are US$25 for 30 minutes or US$50 for 12 hours per million tokens. Context length and processing choices can change rates; confirm approved-access terms and the current pricing table.",
+   "what_launched": "OpenAI introduced GPT-6 Cyber on November 5, 2026, with initial API and Codex access for select approved Daybreak Red customers. Wider access is planned.",
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-cyber/",
+    "https://developers.openai.com/api/docs/pricing"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-08",
+   "source_count": 2,
+   "excerpt": "A restricted cybersecurity model for approved Daybreak Red customers."
+  },
+  {
+   "id": 937070,
+   "slug": "chatgpt-images-2-6-2026-11-04",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/chatgpt-images-2-6-2026-11-04/",
+   "title": "ChatGPT Images 2.6",
+   "published_at": "2026-11-08T20:45:12Z",
+   "modified_at": "2026-11-08T20:45:12Z",
+   "company": "OpenAI",
+   "launch_date": "2026-11-04",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://openai.com/index/introducing-images-2-6/",
+   "who_it_is_for": "Developers, Creators",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "API rates per million tokens for both variants: image input US$8, cached image input US$2 and image output US$30; text input US$5 and cached text input US$1.25. Subscription limits and API billing are separate.",
+   "what_launched": "OpenAI released Images 2.6 on November 4, 2026, in ChatGPT and Codex across all subscription tiers, plus Sunburst and Flare API variants.",
+   "sources": [
+    "https://openai.com/index/introducing-images-2-6/",
+    "https://developers.openai.com/api/docs/pricing"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-08",
+   "source_count": 2,
+   "excerpt": "Image generation and editing in ChatGPT, Codex and the API."
+  },
   {
    "id": 935839,
    "slug": "mistral-large-4-le-chonk-weights-2026-10-29",
@@ -39,8 +579,8 @@
     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-30",
    "source_count": 4,
    "excerpt": "Mistral released downloadable Large 4 weights under its Ecosystem Open-Weight License, with a separate commercial-license requirement for Model-as-a-Service…"
@@ -75,8 +615,8 @@
     "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-30",
    "source_count": 2,
    "excerpt": "GitHub made Copilot Fusion generally available as a model router and orchestrator across supported Copilot clients, with underlying model charges and plan…"
@@ -102,20 +642,57 @@
    ],
    "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
    "who_it_is_for": "Developers, Enterprises",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
-   "pricing": "Announced introductory API rates are US$2 per million input tokens and US$10 per million output tokens, with cached input 95% below the input rate. Google lists later rates of US$4 and US$20 after the introductory period, without a confirmed expiry here. These announced rates do not establish a generally callable public API.",
-   "what_launched": "Google announced Gemini 4 Carbon on October 28, 2026. Access starts with a subset of cyber defenders and is to expand gradually to trusted Fairwind partners. The announcement describes broader developer, business and consumer access as a future step.",
+   "pricing": "Standard paid Gemini API, effective December 1, 2026: US$4 per million input tokens and US$20 per million output tokens, including thinking. Implicit cached input costs US$0.20 per million tokens. The introductory Standard rates of US$2 input and US$10 output per million ended November 30.",
+   "what_launched": "Google announced Gemini 4 Carbon on October 28, 2026, with initial access for selected cyber defenders and plans to expand to trusted Fairwind partners.",
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-    "https://deepmind.google/fairwind-program/"
+    "https://deepmind.google/fairwind-program/",
+    "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+    "https://aistudio.google.com/docs/changelog#11-10-2026"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
+   "last_verified": "2026-10-29",
+   "source_count": 4,
+   "excerpt": "Google announced Gemini 4 Carbon with an initial rollout to selected cyber defenders; broad developer and consumer availability was not established."
+  },
+  {
+   "id": 936833,
+   "slug": "genie-4-2026-10-27",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/genie-4-2026-10-27/",
+   "title": "Genie 4",
+   "published_at": "2026-11-06T22:59:38Z",
+   "modified_at": "2026-11-06T22:59:38Z",
+   "company": "Google DeepMind",
+   "launch_date": "2026-10-27",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case"
+   ],
+   "official_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": "No event-specific numerical price was established.",
+   "what_launched": "Google DeepMind announced Genie 4 on October 27, 2026, alongside a trusted-tester research preview and a waitlist.",
+   "sources": [
+    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
    ],
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-10-29",
-   "source_count": 2,
-   "excerpt": "Google announced Gemini 4 Carbon with an initial rollout to selected cyber defenders; broad developer and consumer availability was not established."
+   "last_verified": "2026-11-05",
+   "source_count": 1,
+   "excerpt": "Google DeepMind announced Genie 4 with a restricted research preview for trusted testers."
   },
   {
    "id": 935843,
@@ -148,8 +725,8 @@
     "https://replit.com/pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-30",
    "source_count": 2,
    "excerpt": "Replit opened its company-codebase Cloud Agent workflow to Pro and Enterprise customers, with proposed changes routed to pull or merge requests for engineer…"
@@ -187,11 +764,92 @@
     "https://help.openai.com/en/articles/9624314-model-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-29",
    "source_count": 3,
    "excerpt": "OpenAI released GPT-6.1 Terra for visual reasoning, computer use and writing, with access through ChatGPT Work, Codex and the separately billed API."
+  },
+  {
+   "id": 936813,
+   "slug": "kimi-k3-1-pro-2026-10-24",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/kimi-k3-1-pro-2026-10-24/",
+   "title": "Kimi K3.1 Pro",
+   "published_at": "2026-11-05T23:06:30Z",
+   "modified_at": "2026-11-05T23:06:30Z",
+   "company": "Moonshot AI",
+   "launch_date": "2026-10-24",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Open Weight",
+    "Traction Signal"
+   ],
+   "official_url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "yes",
+   "pricing": "No numerical hosted price was verified in the reviewed source.",
+   "what_launched": "Kimi announced hosted K3.1 Pro and Highspeed access across Kimi, Work, Code and the API on October 24, 2026. That announcement promised full weights by November 4. On November 5, Kingy verified a public, ungated Kimi-K3.1-Pro repository containing weight shards and a license. Repository creation and commit dates do not establish the first public weight-availability date. Enterprise access was off by default at launch and required administrator enablement.",
+   "sources": [
+    "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/LICENSE",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
+    "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro",
+    "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/tree/main",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-05",
+   "source_count": 8,
+   "excerpt": "Kimi K3.1 Pro is available through hosted Kimi products and the API; Moonshot now also lists public downloadable weights under a custom license."
+  },
+  {
+   "id": 936817,
+   "slug": "replit-monitoring-agent-2026-10-22",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/replit-monitoring-agent-2026-10-22/",
+   "title": "Replit Monitoring Agent",
+   "published_at": "2026-11-05T23:06:40Z",
+   "modified_at": "2026-11-05T23:06:40Z",
+   "company": "Replit",
+   "launch_date": "2026-10-22",
+   "launch_type": [
+    "New Product"
+   ],
+   "categories": [
+    "AI Developer Tools"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case"
+   ],
+   "official_url": "https://replit.com/blog/replit-monitoring-agent",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": "No specific price was established in the reviewed announcement and documentation.",
+   "what_launched": "Replit introduced Monitoring Agent on October 22, 2026, for published apps. Monitoring alerts and auto-fix must be enabled.",
+   "sources": [
+    "https://replit.com/blog/replit-monitoring-agent",
+    "https://docs.replit.com/features/publishing/monitoring-agent"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-05",
+   "source_count": 2,
+   "excerpt": "Replit introduced Monitoring Agent for published apps, with optional automatic fixes and a separate auto-publish control."
   },
   {
    "id": 935784,
@@ -224,11 +882,84 @@
     "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-29",
    "source_count": 2,
    "excerpt": "Claude Duet entered a waitlisted US Pro/Max research preview as a proactive agent app that shares the subscriber’s Claude usage limits."
+  },
+  {
+   "id": 936831,
+   "slug": "voxtral-3-2026-10-20",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/voxtral-3-2026-10-20/",
+   "title": "Voxtral 3",
+   "published_at": "2026-11-06T22:59:33Z",
+   "modified_at": "2026-11-06T22:59:33Z",
+   "company": "Mistral",
+   "launch_date": null,
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://mistral.ai/news/voxtral-3/",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "Mistral lists different rates by service; confirm the currency and current billing terms before estimating cost.",
+   "what_launched": "Mistral’s official news index lists Voxtral 3 on October 20, 2026; the article’s publication metadata says October 22. These are distinct source clocks, and the first actual public availability date is not established. On November 5, the article still lists API access through European, US and global endpoints. Kingy did not test the API.",
+   "sources": [
+    "https://mistral.ai/news/voxtral-3/",
+    "https://mistral.ai/news/",
+    "https://mistral.ai/news"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-05",
+   "source_count": 2,
+   "excerpt": "Mistral introduced the Voxtral 3 speech family and a LiveKit-based voice SDK with API access."
+  },
+  {
+   "id": 936815,
+   "slug": "cursor-agent-sdk-2026-10-20",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/cursor-agent-sdk-2026-10-20/",
+   "title": "Cursor Agent SDK",
+   "published_at": "2026-11-05T23:06:35Z",
+   "modified_at": "2026-11-05T23:06:35Z",
+   "company": "Cursor",
+   "launch_date": "2026-10-20",
+   "launch_type": [
+    "New Product"
+   ],
+   "categories": [
+    "AI Developer Tools"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case"
+   ],
+   "official_url": "https://cursor.com/changelog/agent-sdk",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": "No SDK-specific numeric rate was verified; hosting and model calls may incur charges.",
+   "what_launched": "Cursor announced general availability of its Agent SDK on October 20, 2026.",
+   "sources": [
+    "https://cursor.com/changelog/agent-sdk"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-05",
+   "source_count": 1,
+   "excerpt": "Cursor made its Agent SDK generally available for building and deploying agents as code."
   },
   {
    "id": 935645,
@@ -270,8 +1001,8 @@
     "Official evidence 5: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/commit/1bae0e1088993b9b82de08f59de5be5a34e42170"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 5,
    "excerpt": "Multimodal reasoning, coding and agent workflows"
@@ -314,11 +1045,127 @@
     "Official evidence 4: https://huggingface.co/reflection/Beam-1.0-501B-A23B/commit/06641076793dad51b8907f7eb2a14f4e08fd3ec8"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 4,
    "excerpt": "Text generation, reasoning, coding and agentic tool use"
+  },
+  {
+   "id": 936690,
+   "slug": "nemotron-3-5-super-vl-2026-10-15",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/nemotron-3-5-super-vl-2026-10-15/",
+   "title": "Nemotron 3.5 Super VL",
+   "published_at": "2026-11-05T04:38:45Z",
+   "modified_at": "2026-11-05T04:38:45Z",
+   "company": "NVIDIA",
+   "launch_date": "2026-10-15",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case",
+    "Open Weight"
+   ],
+   "official_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": "yes",
+   "pricing": "Self-hosting compute and hosted-provider charges are separate; no numeric hosted rate was verified.",
+   "what_launched": "NVIDIA’s model card dates the downloadable NVFP4 checkpoint to October 15, 2026. The model has 120 billion total parameters and 12 billion active parameters.",
+   "sources": [
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+    "https://openmdw.ai/license/1-1/"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-04",
+   "source_count": 3,
+   "excerpt": "NVIDIA released a downloadable Nemotron 3.5 Super VL checkpoint for multimodal input and text output."
+  },
+  {
+   "id": 936688,
+   "slug": "flux-3-image-klein-2026-10-15",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/flux-3-image-klein-2026-10-15/",
+   "title": "FLUX 3 Image Klein",
+   "published_at": "2026-11-05T04:38:40Z",
+   "modified_at": "2026-11-05T04:38:40Z",
+   "company": "Black Forest Labs",
+   "launch_date": "2026-10-15",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Open Weight"
+   ],
+   "official_url": "https://bfl.ai/blog/flux-3-image-klein",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "yes",
+   "pricing": "The vendor lists API pricing starting at $0.009 per 1K image; confirm current terms for the selected endpoint.",
+   "what_launched": "Black Forest Labs announced FLUX 3 Image Klein on October 15, 2026, with base and distilled weights and a hosted API.",
+   "sources": [
+    "https://bfl.ai/blog/flux-3-image-klein",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein-base",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein-base/blob/main/LICENSE.md"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-04",
+   "source_count": 3,
+   "excerpt": "Black Forest Labs released FLUX 3 Image Klein for image generation and editing, with base and distilled weights and API access."
+  },
+  {
+   "id": 936686,
+   "slug": "timestral-2026-10-15",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/timestral-2026-10-15/",
+   "title": "Timestral",
+   "published_at": "2026-11-05T04:38:36Z",
+   "modified_at": "2026-11-05T04:38:36Z",
+   "company": "Mistral",
+   "launch_date": "2026-10-15",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "AI Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "Clear Use Case",
+    "Open Weight"
+   ],
+   "official_url": "https://mistral.ai/news/timestral/",
+   "who_it_is_for": "Developers",
+   "api_available": null,
+   "open_source_or_open_weight": "yes",
+   "pricing": "No hosted numeric price was verified. Self-hosting compute costs are separate.",
+   "what_launched": "Mistral announced Timestral on October 15, 2026, with 5M, 28M, 123M and 209M variants. Its repository links downloadable weights and standalone CPU or GPU inference.",
+   "sources": [
+    "https://mistral.ai/news/timestral/",
+    "https://github.com/mistralai/timestral",
+    "https://huggingface.co/mistralai/Timestral-209M/blob/main/LICENSE",
+    "https://huggingface.co/mistralai/Timestral-209M"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-11-04",
+   "source_count": 4,
+   "excerpt": "Mistral released Timestral time-series models with downloadable weights and standalone inference."
   },
   {
    "id": 932402,
@@ -345,8 +1192,8 @@
     "https://developers.openai.com/api/docs/guides/error-codes"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 3,
    "excerpt": "OpenAI documents configurable project-key expiration and maximum lifetimes on September 10, and new-key creation restrictions on September 15. Organization restrictions bound project settings. Existing keys are unaffected by creation controls; this is no guarantee against expiration or revocation."
@@ -474,8 +1321,8 @@
     "Official evidence 6: https://huggingface.co/Cloudflare/clef-flash/blob/f0b7d3cd65296abfe459e6c228b618f5d8b26d2f/LICENSE"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 6,
    "excerpt": "Cloudflare released Clef and Clef-flash, decision models that produce structured choices and probabilities. The family is hosted on Workers AI and distributed as Apache-2.0 weights for local experimentation. Access: Models hosted on Workers AI with Apache-2.0 weights for local use; RL fine-tuning initially partner-assisted; self-service fine-tuning not GA."
@@ -519,8 +1366,8 @@
     "Official evidence 5: https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v19/commit/bb282d786bc251fd4e3068de3ada9ddbb38127cd"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 5,
    "excerpt": "The Strands team released Decider 2B, a small decision model that chooses among defined outputs and assigns probabilities. The release includes model weights, code, data and resources for experimentation. Access: Public model weights, code and data for local experimentation on CPU or GPU; no hosted-service GA established."
@@ -565,8 +1412,8 @@
     "https://github.com/earendil-works/pi/blob/v1.4.0/LICENSE"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 7,
    "excerpt": "Earendil released Pi Durable as a new experimental package for long-running agent applications. It extends the Pi ecosystem with durable task and conversation execution rather than replacing the terminal coding agent. Access: Experimental MIT-licensed npm package for building durable agents; not production GA; model and infrastructure costs separate."
@@ -909,19 +1756,21 @@
    ],
    "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
    "who_it_is_for": "Users evaluating Gemini 4 Argon within the stated access limits.",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
-   "pricing": "Announced future introductory API prices: $2 input and $10 output per million tokens; cached input is 95% discounted. Later prices are $4/$20. Public API access remains future.",
-   "what_launched": "Gemini 4 Argon is rolling out to trusted cyber defenders in the Fairwind Program. Wider developer, enterprise and consumer access is still planned. Access: Trusted cyber-defender rollout; not public API GA.",
+   "pricing": "Standard paid Gemini API, effective December 1, 2026: US$4 per million input tokens and US$20 per million output tokens, including thinking. Implicit cached input costs US$0.20 per million tokens. The introductory Standard rates of US$2 input and US$10 output per million ended November 30.",
+   "what_launched": "Google announced Gemini 4 Argon on September 30, 2026, initially for trusted cyber defenders in its Fairwind Program.",
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-    "https://kingy.ai/blog/gemini-4-argon-specs-benchmarks-pricing/"
+    "https://kingy.ai/blog/gemini-4-argon-specs-benchmarks-pricing/",
+    "https://aistudio.google.com/docs/pricing#gemini-4-argon",
+    "https://aistudio.google.com/docs/changelog#10-13-2026"
    ],
    "trust_status": "verified",
    "trust_label": "Recheck due",
    "evidence_state": "recheck_due",
    "last_verified": "2026-10-01",
-   "source_count": 2,
+   "source_count": 4,
    "excerpt": "Gemini 4 Argon is rolling out to trusted cyber defenders in the Fairwind Program. Wider developer, enterprise and consumer access is still planned. Access: Trusted cyber-defender rollout; not public API GA."
   },
   {
@@ -2796,8 +3645,8 @@
     "https://ai.google.dev/gemini-api/docs/models"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 3,
    "excerpt": "Google’s Gemini Robotics ER 1.6 shutdown date passed August 31; current service state unconfirmed."
@@ -2836,8 +3685,8 @@
     "https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 4,
    "excerpt": "OpenAI says the Assistants API was officially sunset on August 26, 2026 and is no longer available. Remaining integrations must move to the Responses API; Conversations provide durable state where needed."
@@ -3083,8 +3932,8 @@
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 5,
    "excerpt": "Google’s current lifecycle table continues to list August 17, 2026 as the shutdown date for three Imagen 4 API model IDs."
@@ -3163,8 +4012,8 @@
     "https://developers.openai.com/api/docs/deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 1,
    "excerpt": "OpenAI lists gpt-5.2-chat-latest and gpt-5.3-chat-latest under past deprecations after their August 10, 2026 removal date and recommends gpt-5.6-sol."
@@ -3243,8 +4092,8 @@
     "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 4,
    "excerpt": "Anthropic confirms that claude-opus-4-1-20250805 retired on August 5, 2026 and Claude API requests return an error. Its retirement release note recommends Claude Opus 5, while its current deprecation table recommends claude-opus-4-8; the recommended replacement is inconsistent across official sources."
@@ -4108,8 +4957,8 @@
     "https://ai.google.dev/gemini-api/docs/latest-model"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 3,
    "excerpt": "Google’s July 21 announcement deprecated sampling parameters for the new models released then. The moving latest-model guide now covers Gemini 3.8 Flash and its migration checklist; it cannot independently re-verify historical Gemini 3.7-specific behavior."
@@ -7959,8 +8808,8 @@
     "https://github.com/github/gh-aw/blob/main/LICENSE"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-30",
    "source_count": 5,
    "excerpt": "GitHub Agentic Workflows entered public preview with Markdown-to-Actions compilation, read-only defaults, sandboxing, safe outputs and cost controls."
@@ -8540,6 +9389,47 @@
    "excerpt": "Apple unveiled the next generation of Apple Intelligence and introduced Siri AI across its 2026 software platform updates."
   },
   {
+   "id": 913477,
+   "slug": "codex-roles-tools-and-workflows-update-2026-06-02-major-update",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/codex-roles-tools-and-workflows-update-2026-06-02-major-update/",
+   "title": "OpenAI expands Codex for every role, tool, and workflow",
+   "published_at": "2026-06-08T08:50:43Z",
+   "modified_at": "2026-06-12T07:11:09Z",
+   "company": null,
+   "launch_date": null,
+   "launch_type": [
+    "Major Update"
+   ],
+   "categories": [
+    "AI Agents",
+    "AI Coding Tools",
+    "AI Productivity Tools"
+   ],
+   "audiences": [
+    "Data Analysts",
+    "Designers",
+    "Developers",
+    "Product Managers"
+   ],
+   "attributes": [
+    "Creator-Friendly",
+    "Developer-Friendly"
+   ],
+   "official_url": null,
+   "who_it_is_for": null,
+   "api_available": null,
+   "open_source_or_open_weight": null,
+   "pricing": null,
+   "what_launched": null,
+   "sources": [],
+   "trust_status": "needs_verification",
+   "trust_label": "Unknown",
+   "evidence_state": "unknown",
+   "last_verified": null,
+   "source_count": 0,
+   "excerpt": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks."
+  },
+  {
    "id": 922624,
    "slug": "datadog-pup-cli-and-agent-skills-2026-06-05",
    "kingy_url": "https://kingy.ai/ai-launch-tracker/datadog-pup-cli-and-agent-skills-2026-06-05/",
@@ -8921,53 +9811,6 @@
    "last_verified": "2026-06-08",
    "source_count": 2,
    "excerpt": "Microsoft introduced Scout, its first Autopilot agent, designed to stay active in the background, connect across Microsoft 365 apps, and help coordinate work under enterprise controls."
-  },
-  {
-   "id": 913477,
-   "slug": "codex-roles-tools-and-workflows-update-2026-06-02-major-update",
-   "kingy_url": "https://kingy.ai/ai-launch-tracker/codex-roles-tools-and-workflows-update-2026-06-02-major-update/",
-   "title": "OpenAI expands Codex for every role, tool, and workflow",
-   "published_at": "2026-06-08T08:50:43Z",
-   "modified_at": "2026-06-12T07:11:09Z",
-   "company": "OpenAI",
-   "launch_date": "2026-06-02",
-   "launch_type": [
-    "Major Update"
-   ],
-   "categories": [
-    "AI Agents",
-    "AI Coding Tools",
-    "AI Productivity Tools"
-   ],
-   "audiences": [
-    "Data Analysts",
-    "Designers",
-    "Developers",
-    "Product Managers"
-   ],
-   "attributes": [
-    "API Available",
-    "Clear Use Case",
-    "Creator-Friendly",
-    "Developer-Friendly",
-    "Paid Only"
-   ],
-   "official_url": "https://openai.com/index/codex-for-every-role-tool-workflow/",
-   "who_it_is_for": "Teams that want Codex to support coding, review, analysis, documentation, workflows, and role-specific work across tools.",
-   "api_available": "yes",
-   "open_source_or_open_weight": "no",
-   "pricing": "Available through eligible OpenAI/Codex plans and surfaces; usage depends on workspace, plan, and feature rollout.",
-   "what_launched": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks.",
-   "sources": [
-    "OpenAI announcement: https://openai.com/index/codex-for-every-role-tool-workflow/",
-    "OpenAI Codex product page: https://openai.com/codex/"
-   ],
-   "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
-   "excerpt": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks."
   },
   {
    "id": 911206,
@@ -9813,8 +10656,8 @@
     "https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-05",
    "source_count": 6,
    "excerpt": "Starting with the April 16, 2026 launch of Claude Opus 4.7, non-default temperature, top_p, and top_k values return HTTP 400; Anthropic recommends omitting them and using prompting."
@@ -13054,8 +13897,8 @@
     "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-10-28",
    "source_count": 3,
    "excerpt": "Anthropic added web search to Claude, enabling current web retrieval, source citations, and source-backed answers inside Claude conversations."

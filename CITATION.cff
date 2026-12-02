@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below and link the canonical tracker on kingy.ai."
 title: "Kingy Open AI Data"
 type: dataset
-version: "2026-11"
-date-released: "2026-11-04"
+version: "2026-12"
+date-released: "2026-12-02"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.23962530
 url: "https://kingy.ai/data/"

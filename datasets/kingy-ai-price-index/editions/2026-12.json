@@ -1,0 +1,1076 @@
+{
+    "name": "Kingy AI Price Index",
+    "licence": "CC BY 4.0",
+    "citation": "Kingy AI Price Index, December 2026 edition. Kingy AI. https://kingy.ai/ai-price-index/2026-12/",
+    "url": "https://kingy.ai/ai-price-index/2026-12/",
+    "method": {
+        "version": "1.0",
+        "url": "https://kingy.ai/ai-price-index/#method"
+    },
+    "edition": {
+        "edition": "2026-12",
+        "label": "December 2026",
+        "reconstructed": false,
+        "referenceDate": "2026-12-01",
+        "capturedAt": "2026-12-01T13:23:53+00:00",
+        "method": "1.0",
+        "previous": "2026-11",
+        "previousReferenceDate": "2026-11-01",
+        "intervalDays": 30,
+        "headline": "In December 2026, a million AI tokens cost a median $4.00 from frontier models (no change), $4.00 from mid-range models (no change) and $0.26 from small models (no change). A typical AI subscription cost $20.00 a month (no change), and top plans cost $200.00 (no change). Changes compare with November.",
+        "story": {
+            "title": "AI prices held steady in December",
+            "text": "No tier of the index moved by 1% or more from November.",
+            "tier": null
+        },
+        "changes": {
+            "likeForLike": [],
+            "unchanged": 21,
+            "basket": [
+                {
+                    "provider": "Anthropic",
+                    "tier": "frontier",
+                    "from": {
+                        "model": "Claude Fable 5.1",
+                        "value": "20.0000"
+                    },
+                    "to": {
+                        "model": "Claude Fable 5.2",
+                        "value": "16.0000"
+                    }
+                },
+                {
+                    "provider": "Google",
+                    "tier": "frontier",
+                    "from": {
+                        "model": "Gemini 4 Argon",
+                        "value": "4.0000"
+                    },
+                    "to": {
+                        "model": "Gemini 4 Carbon",
+                        "value": "8.0000"
+                    }
+                },
+                {
+                    "provider": "Mistral AI",
+                    "tier": "frontier",
+                    "from": null,
+                    "to": {
+                        "model": "Mistral Large 4",
+                        "value": "1.0500"
+                    }
+                },
+                {
+                    "provider": "OpenAI",
+                    "tier": "frontier",
+                    "from": {
+                        "model": "GPT-6 Astra",
+                        "value": "20.0000"
+                    },
+                    "to": {
+                        "model": "GPT-6.2 Astra",
+                        "value": "16.0000"
+                    }
+                },
+                {
+                    "provider": "OpenAI",
+                    "tier": "mid",
+                    "from": {
+                        "model": "GPT-6.1 Sol",
+                        "value": "4.0000"
+                    },
+                    "to": {
+                        "model": "GPT-6.2 Sol",
+                        "value": "4.0000"
+                    }
+                }
+            ]
+        },
+        "scheduled": [
+            {
+                "id": "google-gemini-3-8-flash",
+                "provider": "Google",
+                "model": "Gemini 3.8 Flash",
+                "field": "input",
+                "from": "2027-01-01",
+                "until": "2026-12-31",
+                "current": "0.75",
+                "next": "1.50"
+            },
+            {
+                "id": "google-gemini-3-8-flash",
+                "provider": "Google",
+                "model": "Gemini 3.8 Flash",
+                "field": "output",
+                "from": "2027-01-01",
+                "until": "2026-12-31",
+                "current": "3.75",
+                "next": "7.50"
+            }
+        ],
+        "outlook": [
+            {
+                "date": "2027-01-01",
+                "changes": [
+                    {
+                        "model": "Gemini 3.8 Flash",
+                        "field": "input",
+                        "next": "1.50"
+                    },
+                    {
+                        "model": "Gemini 3.8 Flash",
+                        "field": "output",
+                        "next": "7.50"
+                    }
+                ],
+                "tiers": []
+            }
+        ],
+        "withheld": [],
+        "corrections": [],
+        "tiers": [
+            {
+                "id": "frontier",
+                "label": "Frontier",
+                "kind": "api",
+                "summary": "Each lab's most capable model",
+                "unit": "USD per 1M tokens, 3:1 input:output blend",
+                "value": "4.0000",
+                "previousValue": "4.0000",
+                "changePct": 0,
+                "n": 7,
+                "min": "1.0500",
+                "max": "16.0000",
+                "constituents": [
+                    "mistral-large-4",
+                    "deepseek-v4-pro",
+                    "xai-grok-4-7",
+                    "moonshot-kimi-k3-1-pro",
+                    "google-gemini-4-carbon",
+                    "openai-gpt-6-2-astra",
+                    "anthropic-claude-fable-5-2"
+                ],
+                "published": true,
+                "indexLevel": "88.89"
+            },
+            {
+                "id": "mid",
+                "label": "Mid-range",
+                "kind": "api",
+                "summary": "Each lab's balanced workhorse model",
+                "unit": "USD per 1M tokens, 3:1 input:output blend",
+                "value": "4.0000",
+                "previousValue": "4.0000",
+                "changePct": 0,
+                "n": 3,
+                "min": "1.5000",
+                "max": "4.0000",
+                "constituents": [
+                    "google-gemini-3-8-flash",
+                    "openai-gpt-6-2-sol",
+                    "anthropic-claude-sonnet-5-5"
+                ],
+                "published": true,
+                "indexLevel": "100.00"
+            },
+            {
+                "id": "small",
+                "label": "Small",
+                "kind": "api",
+                "summary": "Each lab's low-cost, high-volume model",
+                "unit": "USD per 1M tokens, 3:1 input:output blend",
+                "value": "0.2625",
+                "previousValue": "0.2625",
+                "changePct": 0,
+                "n": 5,
+                "min": "0.2000",
+                "max": "0.8500",
+                "constituents": [
+                    "openai-gpt-6-luna",
+                    "anthropic-claude-haiku-5-5",
+                    "mistral-small-4",
+                    "deepseek-flash",
+                    "google-gemini-3-5-flash-lite"
+                ],
+                "published": true,
+                "indexLevel": "50.00"
+            },
+            {
+                "id": "standard",
+                "label": "Standard plan",
+                "kind": "subscription",
+                "summary": "Each provider's main paid individual plan",
+                "unit": "USD per month",
+                "value": "20.0000",
+                "previousValue": "20.0000",
+                "changePct": 0,
+                "n": 6,
+                "min": "14.99",
+                "max": "30.00",
+                "constituents": [
+                    "mistral-pro",
+                    "google-ai-pro",
+                    "openai-chatgpt-plus",
+                    "anthropic-claude-pro",
+                    "perplexity-pro",
+                    "xai-premium"
+                ],
+                "published": true,
+                "indexLevel": "100.00"
+            },
+            {
+                "id": "top",
+                "label": "Top plan",
+                "kind": "subscription",
+                "summary": "Each provider's highest-priced individual plan",
+                "unit": "USD per month",
+                "value": "200.0000",
+                "previousValue": "200.0000",
+                "changePct": 0,
+                "n": 5,
+                "min": "199.99",
+                "max": "500.00",
+                "constituents": [
+                    "google-ai-ultra",
+                    "anthropic-claude-ultra",
+                    "xai-ultra",
+                    "perplexity-max",
+                    "openai-chatgpt-pro"
+                ],
+                "published": true,
+                "indexLevel": "100.00"
+            }
+        ],
+        "observations": [
+            {
+                "id": "openai-gpt-6-2-astra",
+                "provider": "OpenAI",
+                "model": "GPT-6.2 Astra",
+                "modelId": "gpt-6.2-astra",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "8.00",
+                "output": "40.00",
+                "cachedInput": "0.40",
+                "blended": "16.0000",
+                "basketNote": "OpenAI presents GPT-6.2 Astra as its flagship model. GPT-6 Astra, the constituent until November 2026, remains on sale.",
+                "source": {
+                    "url": "https://developers.openai.com/api/docs/pricing.md",
+                    "page": "https://developers.openai.com/api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:23:54+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "432daad44eba4b9fab3ced8bd72d58c15bbb28080d4e4742dfa0a8644f87e00d",
+                    "excerpt": "| gpt-6.2-astra | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 | $16.00 | $60.00 | $0.80 | $20.00 | $40.00 |"
+                },
+                "positioning": {
+                    "url": "https://developers.openai.com/api/docs/models.md",
+                    "snapshotUrl": null,
+                    "quote": "use [GPT-6.2 Astra](/api/docs/models/gpt-6.2-astra), our flagship model for complex reasoning and coding",
+                    "rule": null
+                }
+            },
+            {
+                "id": "openai-gpt-6-2-sol",
+                "provider": "OpenAI",
+                "model": "GPT-6.2 Sol",
+                "modelId": "gpt-6.2-sol",
+                "tier": "mid",
+                "status": "verified",
+                "input": "2.00",
+                "output": "10.00",
+                "cachedInput": "0.10",
+                "blended": "4.0000",
+                "basketNote": "OpenAI presents GPT-6.2 Sol as the model that balances intelligence and cost. GPT-6.1 Sol, the constituent until November 2026, remains on sale.",
+                "source": {
+                    "url": "https://developers.openai.com/api/docs/pricing.md",
+                    "page": "https://developers.openai.com/api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:23:54+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "432daad44eba4b9fab3ced8bd72d58c15bbb28080d4e4742dfa0a8644f87e00d",
+                    "excerpt": "| gpt-6.2-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 | $4.00 | $15.00 | $0.20 | $5.00 | $10.00 |"
+                },
+                "positioning": {
+                    "url": "https://developers.openai.com/api/docs/models.md",
+                    "snapshotUrl": null,
+                    "quote": "Choose [GPT-6.2 Sol](/api/docs/models/gpt-6.2-sol) to balance intelligence and cost",
+                    "rule": null
+                }
+            },
+            {
+                "id": "openai-gpt-6-luna",
+                "provider": "OpenAI",
+                "model": "GPT-6 Luna",
+                "modelId": "gpt-6-luna",
+                "tier": "small",
+                "status": "verified",
+                "input": "0.10",
+                "output": "0.50",
+                "cachedInput": "0.01",
+                "blended": "0.2000",
+                "source": {
+                    "url": "https://developers.openai.com/api/docs/pricing.md",
+                    "page": "https://developers.openai.com/api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:23:54+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "432daad44eba4b9fab3ced8bd72d58c15bbb28080d4e4742dfa0a8644f87e00d",
+                    "excerpt": "| gpt-6-luna | $0.10 | $0.50 | $0.01 | $0.125 | $0.25 | $0.20 | $0.75 | $0.02 | $0.25 | $0.50 |"
+                },
+                "positioning": {
+                    "url": "https://developers.openai.com/api/docs/models.md",
+                    "snapshotUrl": null,
+                    "quote": "[GPT-6 Luna](/api/docs/models/gpt-6-luna) for cost-sensitive, high-volume workloads",
+                    "rule": null
+                }
+            },
+            {
+                "id": "anthropic-claude-fable-5-2",
+                "provider": "Anthropic",
+                "model": "Claude Fable 5.2",
+                "modelId": "claude-fable-5-2",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "8",
+                "output": "40",
+                "cachedInput": "0.20",
+                "blended": "16.0000",
+                "source": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+                    "page": "https://platform.claude.com/docs/en/about-claude/pricing",
+                    "fetchedAt": "2026-12-01T13:23:57+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "07b5df43b34efa361864324ca5366778060bd6eff36bb5540f3eb33ee856d566",
+                    "excerpt": "| Claude Fable 5.2 | $8 / MTok | $10 / MTok | $16 / MTok | $0.20 / MTok 1 | $40 / MTok |"
+                },
+                "positioning": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+                    "snapshotUrl": null,
+                    "quote": "for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.5 at higher effort still fall short",
+                    "rule": null
+                }
+            },
+            {
+                "id": "anthropic-claude-sonnet-5-5",
+                "provider": "Anthropic",
+                "model": "Claude Sonnet 5.5",
+                "modelId": "claude-sonnet-5-5",
+                "tier": "mid",
+                "status": "verified",
+                "input": "2",
+                "output": "10",
+                "cachedInput": "0.10",
+                "blended": "4.0000",
+                "basketNote": "Anthropic also sells Claude Opus 5.5 ($4 / $20), which sits between its frontier and mid-range models. The basket takes one model per tier, and Sonnet is the one Anthropic describes as balancing speed and intelligence.",
+                "source": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+                    "page": "https://platform.claude.com/docs/en/about-claude/pricing",
+                    "fetchedAt": "2026-12-01T13:23:57+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "07b5df43b34efa361864324ca5366778060bd6eff36bb5540f3eb33ee856d566",
+                    "excerpt": "| Claude Sonnet 5.5 | $2 / MTok | $2.50 / MTok | $4 / MTok | $0.10 / MTok 2 | $10 / MTok |"
+                },
+                "positioning": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+                    "snapshotUrl": null,
+                    "quote": "The best combination of speed and intelligence",
+                    "rule": null
+                }
+            },
+            {
+                "id": "anthropic-claude-haiku-5-5",
+                "provider": "Anthropic",
+                "model": "Claude Haiku 5.5",
+                "modelId": "claude-haiku-5-5",
+                "tier": "small",
+                "status": "verified",
+                "input": "0.10",
+                "output": "0.50",
+                "cachedInput": "0.01",
+                "blended": "0.2000",
+                "conditions": "Prompts up to 100,000 tokens; longer prompts cost $0.50 / $2.50.",
+                "source": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+                    "page": "https://platform.claude.com/docs/en/about-claude/pricing",
+                    "fetchedAt": "2026-12-01T13:23:57+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "07b5df43b34efa361864324ca5366778060bd6eff36bb5540f3eb33ee856d566",
+                    "excerpt": "| Claude Haiku 5.5 (for prompts up to 100,000 tokens) | $0.10 / MTok | $0.125 / MTok | $0.20 / MTok | $0.01 / MTok | $0.50 / MTok |"
+                },
+                "positioning": {
+                    "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+                    "snapshotUrl": null,
+                    "quote": "For high-volume, latency-sensitive tasks",
+                    "rule": null
+                }
+            },
+            {
+                "id": "google-gemini-4-carbon",
+                "provider": "Google",
+                "model": "Gemini 4 Carbon",
+                "modelId": "gemini-4-carbon",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "4.00",
+                "output": "20.00",
+                "blended": "8.0000",
+                "basketNote": "Google presents Gemini 4 Carbon as its most capable model. Gemini 4 Argon, the constituent until November 2026, is now described as its efficient Gemini 4 model.",
+                "source": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "page": "https://ai.google.dev/gemini-api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "25c38f04bee177640f35fa4dc8b88bdd5c140574bd500fd91110d18b476160db",
+                    "excerpt": "* Input price * Not available * $2.00 through November 30, 2026. $4.00 starting December 1, 2026. --- * Output price (including thinking tokens) * Not available * $10.00 through November 30, 2026. $20.00 starting December 1, 2026."
+                },
+                "positioning": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "snapshotUrl": null,
+                    "quote": "Our most capable reasoning model, built for complex software engineering",
+                    "rule": null
+                }
+            },
+            {
+                "id": "google-gemini-3-8-flash",
+                "provider": "Google",
+                "model": "Gemini 3.8 Flash",
+                "modelId": "gemini-3.8-flash",
+                "tier": "mid",
+                "status": "verified",
+                "input": "0.75",
+                "output": "3.75",
+                "blended": "1.5000",
+                "schedule": {
+                    "input": {
+                        "until": "2026-12-31",
+                        "from": "2027-01-01",
+                        "price": "1.50"
+                    },
+                    "output": {
+                        "until": "2026-12-31",
+                        "from": "2027-01-01",
+                        "price": "7.50"
+                    }
+                },
+                "source": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "page": "https://ai.google.dev/gemini-api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "25c38f04bee177640f35fa4dc8b88bdd5c140574bd500fd91110d18b476160db",
+                    "excerpt": "* Input price * Free of charge * $0.75 through December 31, 2026. $1.50 starting January 1, 2027. --- * Output price (including thinking tokens) * Free of charge * $3.75 through December 31, 2026. $7.50 starting January 1, 2027."
+                },
+                "positioning": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "snapshotUrl": null,
+                    "quote": "Our most intelligent Flash model, engineered for long-horizon software engineering",
+                    "rule": null
+                }
+            },
+            {
+                "id": "google-gemini-3-5-flash-lite",
+                "provider": "Google",
+                "model": "Gemini 3.5 Flash-Lite",
+                "modelId": "gemini-3.5-flash-lite",
+                "tier": "small",
+                "status": "verified",
+                "input": "0.30",
+                "output": "2.50",
+                "blended": "0.8500",
+                "source": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "page": "https://ai.google.dev/gemini-api/docs/pricing",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "25c38f04bee177640f35fa4dc8b88bdd5c140574bd500fd91110d18b476160db",
+                    "excerpt": "* Input price * Free of charge * $0.30 (text / image / video / audio) --- * Output price (including thinking tokens) * Free of charge * $2.50"
+                },
+                "positioning": {
+                    "url": "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
+                    "snapshotUrl": null,
+                    "quote": "A cost-efficient model, optimized for high-volume agentic tasks",
+                    "rule": null
+                }
+            },
+            {
+                "id": "xai-grok-4-7",
+                "provider": "xAI",
+                "model": "Grok 4.7",
+                "modelId": "grok-4.7",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "2.00",
+                "output": "6.00",
+                "cachedInput": "0.50",
+                "blended": "3.0000",
+                "conditions": "Prompts under 200K tokens.",
+                "source": {
+                    "url": "https://docs.x.ai/developers/models.md",
+                    "page": "https://docs.x.ai/developers/models",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "0f065665e44133c019c28eda875e6eb44dcee446f034bb42e6aea944af7fcf24",
+                    "excerpt": "| grok-4.7 (< 200k prompt tokens) | 500k | $2.00 | $0.50 | $6.00 |"
+                },
+                "positioning": {
+                    "url": "https://docs.x.ai/developers/models.md",
+                    "snapshotUrl": null,
+                    "quote": "use Grok 4.7. It is the most capable model we’ve built.",
+                    "rule": null
+                }
+            },
+            {
+                "id": "deepseek-v4-pro",
+                "provider": "DeepSeek",
+                "model": "DeepSeek V4 Pro",
+                "modelId": "deepseek-v4-pro",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "1.32",
+                "output": "3.96",
+                "cachedInput": "0.044",
+                "blended": "1.9800",
+                "conditions": "Peak rate; off-peak hours cost half.",
+                "offPeak": {
+                    "input": "0.66",
+                    "output": "1.98"
+                },
+                "source": {
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "page": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+                    "excerpt": "1M INPUT TOKENS (CACHE HIT) OFF-PEAK $0.003 $0.022 PEAK $0.006 $0.044 1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66 PEAK $0.3 $1.32 1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98 PEAK $1.2 $3.96"
+                },
+                "positioning": {
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "snapshotUrl": null,
+                    "quote": "MODEL deepseek-flash (1) deepseek-v4-pro",
+                    "rule": "DeepSeek sells exactly two general-purpose models; under the method, the higher-priced is its frontier model and the lower-priced its small model."
+                }
+            },
+            {
+                "id": "deepseek-flash",
+                "provider": "DeepSeek",
+                "model": "DeepSeek V4.1 Flash",
+                "modelId": "deepseek-flash",
+                "tier": "small",
+                "status": "verified",
+                "input": "0.3",
+                "output": "1.2",
+                "cachedInput": "0.006",
+                "blended": "0.5250",
+                "conditions": "Peak rate; off-peak hours cost half.",
+                "offPeak": {
+                    "input": "0.15",
+                    "output": "0.6"
+                },
+                "source": {
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "page": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "fetchedAt": "2026-12-01T13:24:01+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+                    "excerpt": "1M INPUT TOKENS (CACHE HIT) OFF-PEAK $0.003 $0.022 PEAK $0.006 $0.044 1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 $0.66 PEAK $0.3 $1.32 1M OUTPUT TOKENS OFF-PEAK $0.6 $1.98 PEAK $1.2 $3.96"
+                },
+                "positioning": {
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+                    "snapshotUrl": null,
+                    "quote": "MODEL deepseek-flash (1) deepseek-v4-pro",
+                    "rule": "DeepSeek sells exactly two general-purpose models; under the method, the higher-priced is its frontier model and the lower-priced its small model."
+                }
+            },
+            {
+                "id": "moonshot-kimi-k3-1-pro",
+                "provider": "Moonshot AI",
+                "model": "Kimi K3.1 Pro",
+                "modelId": "kimi-k3.1-pro",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "2.00",
+                "output": "10.00",
+                "cachedInput": "0.20",
+                "blended": "4.0000",
+                "source": {
+                    "url": "https://platform.kimi.ai/docs/pricing/chat",
+                    "page": "https://platform.kimi.ai/docs/pricing/chat",
+                    "fetchedAt": "2026-12-01T13:24:02+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "1a96b4f0b9c2ffd068dfa741bd4ba0eaeb6419fb28b0fcc143b07eaeed799f22",
+                    "excerpt": "[_jsx(_components.a,{href:`/guide/kimi-k3-1-pro-quickstart`,children:`kimi-k3.1-pro`}),`$2.00 / MTok`,`$10.00 / MTok`,`$0.20 / MTok`,`$2.00 / MTok`,`$4.00 / MTok`]"
+                },
+                "positioning": {
+                    "url": "https://platform.kimi.ai/docs/models.md",
+                    "snapshotUrl": null,
+                    "quote": "Kimi's most capable flagship to date",
+                    "rule": null
+                }
+            },
+            {
+                "id": "mistral-large-4",
+                "provider": "Mistral AI",
+                "model": "Mistral Large 4",
+                "modelId": "mistral-large-4-0",
+                "tier": "frontier",
+                "status": "verified",
+                "input": "0.7",
+                "output": "2.1",
+                "cachedInput": "0.07",
+                "blended": "1.0500",
+                "basketNote": "Mistral presents Large 4 as its most capable model. It launched as a paid public preview; its model page lists it as GA from the December 2026 capture. Pricing and model status are rechecked at each capture.",
+                "priceStatus": "GA",
+                "source": {
+                    "url": "https://docs.mistral.ai/models/mistral-large-4-0.md",
+                    "page": "https://docs.mistral.ai/models/mistral-large-4-0",
+                    "fetchedAt": "2026-12-01T13:24:08+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "6735d5d76e19f8bcb12453413bb325c87eceb8362aa0ff25f0569ed741c8e5ee",
+                    "excerpt": "\\\"pricing\\\":[{\\\"id\\\":\\\"6ae9ccc6d32c2d00c36657f4\\\",\\\"direction\\\":\\\"input\\\",\\\"priceUsd\\\":0.7,\\\"priceEur\\\":0.595,\\\"unit\\\":\\\"/M Tokens\\\",\\\"showTooltip\\\":false,\\\"label\\\":\\\"Input\\\",\\\"prefix\\\":null,\\\"tooltip\\\":null},{\\\"id\\\":\\\"6ae9ccc6d32c2d00c36657f5\\\",\\\"direction\\\":\\\"input\\\",\\\"priceUsd\\\":0.07,\\\"priceEur\\\":0.0595,\\\"unit\\\":\\\"/M Tokens\\\",\\\"showTooltip\\\":false,\\\"label\\\":\\\"Cached input\\\",\\\"prefix\\\":null,\\\"tooltip\\\":null},{\\\"id\\\":\\\"6ae9ccc6d32c2d00c36657f6\\\",\\\"direction\\\":\\\"output\\\",\\\"priceUsd\\\":2.1,\\\"priceEur\\\":1.785,\\\"unit\\\":\\\"/M Tokens\\\",\\\"showTooltip\\\":false,\\\"label\\\":\\\"Output\\\",\\\"prefix\\\":null,\\\"tooltip\\\":null}]"
+                },
+                "positioning": {
+                    "url": "https://mistral.ai/news/mistral-large-4/",
+                    "snapshotUrl": null,
+                    "quote": "It is our largest and most capable model to date",
+                    "rule": null
+                }
+            },
+            {
+                "id": "mistral-small-4",
+                "provider": "Mistral AI",
+                "model": "Mistral Small 4",
+                "modelId": "mistral-small-2603",
+                "tier": "small",
+                "status": "verified",
+                "input": "0.15",
+                "output": "0.6",
+                "blended": "0.2625",
+                "priceStatus": "GA",
+                "source": {
+                    "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+                    "page": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+                    "fetchedAt": "2026-12-01T13:24:14+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "88eeaae631d5934e7aa3fd6c8dfef93dd9c2b173929368c65fb8e63f70a3a218",
+                    "excerpt": "\\\"pricing\\\":[{\\\"id\\\":\\\"6ae9ccc5d32c2d00c36657e5\\\",\\\"direction\\\":\\\"input\\\",\\\"priceUsd\\\":0.15,\\\"priceEur\\\":0.1275,\\\"unit\\\":\\\"/M Tokens\\\",\\\"showTooltip\\\":false,\\\"label\\\":\\\"Input\\\",\\\"prefix\\\":null,\\\"tooltip\\\":null},{\\\"id\\\":\\\"6ae9ccc5d32c2d00c36657e6\\\",\\\"direction\\\":\\\"output\\\",\\\"priceUsd\\\":0.6,\\\"priceEur\\\":0.51,\\\"unit\\\":\\\"/M Tokens\\\",\\\"showTooltip\\\":false,\\\"label\\\":\\\"Output\\\",\\\"prefix\\\":null,\\\"tooltip\\\":null}]"
+                },
+                "positioning": {
+                    "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+                    "snapshotUrl": null,
+                    "quote": "Hybrid model unifying instruct, reasoning, and coding in a single efficient model.",
+                    "rule": null
+                }
+            },
+            {
+                "id": "openai-chatgpt-plus",
+                "provider": "OpenAI",
+                "product": "ChatGPT",
+                "model": "ChatGPT Plus",
+                "modelId": "openai-chatgpt-plus",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "20.00",
+                "basketNote": "ChatGPT's plans page loads its prices in the browser, so they cannot be verified from the page's own text. This official OpenAI page lists the same ChatGPT plans with their prices in its text.",
+                "source": {
+                    "url": "https://learn.chatgpt.com/codex/pricing",
+                    "page": "https://learn.chatgpt.com/codex/pricing",
+                    "fetchedAt": "2026-12-01T13:24:14+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "600434cf9b81ff6c9435cc4fbb732100f05b03135256f2c9ed621ae30bd6fd2b",
+                    "excerpt": "Plus Power a few focused coding sessions each week. $20 /month Get Plus"
+                }
+            },
+            {
+                "id": "openai-chatgpt-pro",
+                "provider": "OpenAI",
+                "product": "ChatGPT",
+                "model": "ChatGPT Pro ($500 tier)",
+                "modelId": "openai-chatgpt-pro@500.00",
+                "tier": "top",
+                "status": "verified",
+                "monthly": "500.00",
+                "basketNote": "ChatGPT Pro is sold at $100, $200 and $500 a month; the top plan is the $500 tier. ChatGPT's plans page loads its prices in the browser; this official OpenAI page lists the same plans with their prices in its text.",
+                "source": {
+                    "url": "https://learn.chatgpt.com/codex/pricing",
+                    "page": "https://learn.chatgpt.com/codex/pricing",
+                    "fetchedAt": "2026-12-01T13:24:14+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "600434cf9b81ff6c9435cc4fbb732100f05b03135256f2c9ed621ae30bd6fd2b",
+                    "excerpt": "Plans at $100, $200, or $500 USD per month"
+                }
+            },
+            {
+                "id": "anthropic-claude-pro",
+                "provider": "Anthropic",
+                "product": "Claude",
+                "model": "Claude Pro",
+                "modelId": "anthropic-claude-pro",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "20.00",
+                "source": {
+                    "url": "https://claude.com/pricing",
+                    "page": "https://claude.com/pricing",
+                    "fetchedAt": "2026-12-01T13:24:15+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "2b04658ed1a98c3c19faf0c3607c70a0c914d980f02abd9985c60f62201d1e26",
+                    "excerpt": "$20 if billed monthly"
+                }
+            },
+            {
+                "id": "anthropic-claude-ultra",
+                "provider": "Anthropic",
+                "product": "Claude",
+                "model": "Claude Ultra",
+                "modelId": "anthropic-claude-ultra",
+                "tier": "top",
+                "status": "verified",
+                "monthly": "200.00",
+                "source": {
+                    "url": "https://claude.com/pricing",
+                    "page": "https://claude.com/pricing",
+                    "fetchedAt": "2026-12-01T13:24:15+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "2b04658ed1a98c3c19faf0c3607c70a0c914d980f02abd9985c60f62201d1e26",
+                    "excerpt": "$200 Per month"
+                }
+            },
+            {
+                "id": "google-ai-pro",
+                "provider": "Google",
+                "product": "Google AI",
+                "model": "Google AI Pro",
+                "modelId": "google-ai-pro",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "19.99",
+                "source": {
+                    "url": "https://one.google.com/intl/ALL_us/about/feeds/pricing_2026_11_16.json",
+                    "page": "https://one.google.com/about/plans",
+                    "fetchedAt": "2026-12-01T13:24:16+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "4546b561f5ca33b270fd22d61b3011d0fdbc9942b30bfa6b0740e83cc805052d",
+                    "excerpt": "\"COUNTRY_CODE\": \"US\", \"CURRENCY_CODE\": \"USD\", \"PRICE_30_MONTHLY\": null, \"PRICE_100_MONTHLY\": 1.99, \"PRICE_200_MONTHLY\": 2.99, \"PRICE_2048_MONTHLY\": 9.99, \"PRICE_5120_MONTHLY\": 24.99, \"PRICE_GEN_AI_PRO_MONTHLY\": 19.99"
+                }
+            },
+            {
+                "id": "google-ai-ultra",
+                "provider": "Google",
+                "product": "Google AI",
+                "model": "Google AI Ultra",
+                "modelId": "google-ai-ultra@199.99",
+                "tier": "top",
+                "status": "verified",
+                "monthly": "199.99",
+                "basketNote": "Google sells Ultra at two usage levels ($99.99 and $199.99); the top plan is the higher one.",
+                "source": {
+                    "url": "https://one.google.com/intl/ALL_us/about/feeds/pricing_2026_11_16.json",
+                    "page": "https://one.google.com/about/plans",
+                    "fetchedAt": "2026-12-01T13:24:16+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "4546b561f5ca33b270fd22d61b3011d0fdbc9942b30bfa6b0740e83cc805052d",
+                    "excerpt": "\"COUNTRY_CODE\": \"US\", \"CURRENCY_CODE\": \"USD\", \"PRICE_30_MONTHLY\": null, \"PRICE_100_MONTHLY\": 1.99, \"PRICE_200_MONTHLY\": 2.99, \"PRICE_2048_MONTHLY\": 9.99, \"PRICE_5120_MONTHLY\": 24.99, \"PRICE_GEN_AI_PRO_MONTHLY\": 19.99, \"PRICE_GEN_AI_ULTRA_200_MONTHLY\": 199.99"
+                }
+            },
+            {
+                "id": "xai-premium",
+                "provider": "xAI",
+                "product": "The X Subscription",
+                "model": "X Subscription Premium",
+                "modelId": "xai-premium",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "30.00",
+                "basketNote": "xAI replaced SuperGrok for new customers with The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200). Premium is the core Grok plan at SuperGrok's $30 price; Plus excludes Grok Bot.",
+                "source": {
+                    "url": "https://docs.x.ai/x-subscription/pricing.md",
+                    "page": "https://docs.x.ai/x-subscription/pricing",
+                    "fetchedAt": "2026-12-01T13:24:16+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "1c317f26e6820635b393c4ff3bf4da97d066d441dfaeb26c2ad2f4a0f00763d5",
+                    "excerpt": "| Premium | $30/mo |"
+                }
+            },
+            {
+                "id": "xai-ultra",
+                "provider": "xAI",
+                "product": "The X Subscription",
+                "model": "X Subscription Ultra",
+                "modelId": "xai-ultra@200.00",
+                "tier": "top",
+                "status": "verified",
+                "monthly": "200.00",
+                "source": {
+                    "url": "https://docs.x.ai/x-subscription/pricing.md",
+                    "page": "https://docs.x.ai/x-subscription/pricing",
+                    "fetchedAt": "2026-12-01T13:24:16+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "1c317f26e6820635b393c4ff3bf4da97d066d441dfaeb26c2ad2f4a0f00763d5",
+                    "excerpt": "| Ultra | $200/mo |"
+                }
+            },
+            {
+                "id": "perplexity-pro",
+                "provider": "Perplexity",
+                "product": "Perplexity",
+                "model": "Perplexity Pro",
+                "modelId": "perplexity-pro",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "20.00",
+                "basketNote": "Perplexity's pricing page loads its prices in the browser, so they cannot be verified from the page's own text. This official help-centre article states the Pro price in words.",
+                "source": {
+                    "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
+                    "page": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
+                    "fetchedAt": "2026-12-01T13:24:16+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "a97199f61356dc720bf91a02d5ae07f6fa60e18bae5732ab4b22cce872f2e435",
+                    "excerpt": "Perplexity Pro : $20/month"
+                }
+            },
+            {
+                "id": "perplexity-max",
+                "provider": "Perplexity",
+                "product": "Perplexity",
+                "model": "Perplexity Max",
+                "modelId": "perplexity-max",
+                "tier": "top",
+                "status": "verified",
+                "monthly": "200.00",
+                "source": {
+                    "url": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+                    "page": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+                    "fetchedAt": "2026-12-01T13:24:19+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "444f7150c56a6aa9829ff925d1a1d52ab515c855568885297a699bbe11821d8f",
+                    "excerpt": "Perplexity Max costs $200/monthly"
+                }
+            },
+            {
+                "id": "mistral-pro",
+                "provider": "Mistral AI",
+                "product": "Vibe (formerly Le Chat)",
+                "model": "Mistral Pro",
+                "modelId": "mistral-pro",
+                "tier": "standard",
+                "status": "verified",
+                "monthly": "14.99",
+                "basketNote": "Mistral sells one paid individual plan, so it appears only under Standard.",
+                "source": {
+                    "url": "https://mistral.ai/pricing",
+                    "page": "https://mistral.ai/pricing",
+                    "fetchedAt": "2026-12-01T13:24:19+00:00",
+                    "snapshotUrl": null,
+                    "snapshotAt": null,
+                    "sha256": "278057e2801c1ea6edd780d106e21afd64e1b44884589e59a54240d01f20a124",
+                    "excerpt": "Verified students can get Mistral Pro for $5.99 / month (normally $14.99)"
+                }
+            }
+        ]
+    },
+    "editions": [
+        {
+            "edition": "2024-01",
+            "label": "January 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-01.json"
+        },
+        {
+            "edition": "2024-02",
+            "label": "February 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-02.json"
+        },
+        {
+            "edition": "2024-03",
+            "label": "March 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-03.json"
+        },
+        {
+            "edition": "2024-04",
+            "label": "April 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-04.json"
+        },
+        {
+            "edition": "2024-05",
+            "label": "May 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-05.json"
+        },
+        {
+            "edition": "2024-06",
+            "label": "June 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-06.json"
+        },
+        {
+            "edition": "2024-07",
+            "label": "July 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-07.json"
+        },
+        {
+            "edition": "2024-08",
+            "label": "August 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-08.json"
+        },
+        {
+            "edition": "2024-09",
+            "label": "September 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-09.json"
+        },
+        {
+            "edition": "2024-10",
+            "label": "October 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-10.json"
+        },
+        {
+            "edition": "2024-11",
+            "label": "November 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-11.json"
+        },
+        {
+            "edition": "2024-12",
+            "label": "December 2024",
+            "url": "https://kingy.ai/ai-price-index/data/2024-12.json"
+        },
+        {
+            "edition": "2025-01",
+            "label": "January 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-01.json"
+        },
+        {
+            "edition": "2025-02",
+            "label": "February 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-02.json"
+        },
+        {
+            "edition": "2025-03",
+            "label": "March 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-03.json"
+        },
+        {
+            "edition": "2025-04",
+            "label": "April 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-04.json"
+        },
+        {
+            "edition": "2025-05",
+            "label": "May 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-05.json"
+        },
+        {
+            "edition": "2025-06",
+            "label": "June 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-06.json"
+        },
+        {
+            "edition": "2025-07",
+            "label": "July 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-07.json"
+        },
+        {
+            "edition": "2025-08",
+            "label": "August 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-08.json"
+        },
+        {
+            "edition": "2025-09",
+            "label": "September 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-09.json"
+        },
+        {
+            "edition": "2025-10",
+            "label": "October 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-10.json"
+        },
+        {
+            "edition": "2025-11",
+            "label": "November 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-11.json"
+        },
+        {
+            "edition": "2025-12",
+            "label": "December 2025",
+            "url": "https://kingy.ai/ai-price-index/data/2025-12.json"
+        },
+        {
+            "edition": "2026-01",
+            "label": "January 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-01.json"
+        },
+        {
+            "edition": "2026-02",
+            "label": "February 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-02.json"
+        },
+        {
+            "edition": "2026-03",
+            "label": "March 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-03.json"
+        },
+        {
+            "edition": "2026-04",
+            "label": "April 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-04.json"
+        },
+        {
+            "edition": "2026-05",
+            "label": "May 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-05.json"
+        },
+        {
+            "edition": "2026-06",
+            "label": "June 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-06.json"
+        },
+        {
+            "edition": "2026-07",
+            "label": "July 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-07.json"
+        },
+        {
+            "edition": "2026-08",
+            "label": "August 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-08.json"
+        },
+        {
+            "edition": "2026-09",
+            "label": "September 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-09.json"
+        },
+        {
+            "edition": "2026-10",
+            "label": "October 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-10.json"
+        },
+        {
+            "edition": "2026-11",
+            "label": "November 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-11.json"
+        },
+        {
+            "edition": "2026-12",
+            "label": "December 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-12.json"
+        }
+    ]
+}

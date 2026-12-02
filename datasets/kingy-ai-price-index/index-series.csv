@@ -174,3 +174,8 @@ edition,label,reference_date,reconstructed,tier,tier_label,kind,unit,median_usd,
 2026-11,"November 2026",2026-11-01,no,small,"Small models",api,"USD per 1M tokens, 3:1 input:output blend",0.2625,50.00,0,5,0.2000,0.8500,1.0,https://kingy.ai/ai-price-index/2026-11/
 2026-11,"November 2026",2026-11-01,no,standard,"Standard plan",subscription,"USD per month",20.0000,100.00,0,6,14.99,30.00,1.0,https://kingy.ai/ai-price-index/2026-11/
 2026-11,"November 2026",2026-11-01,no,top,"Top plan",subscription,"USD per month",200.0000,100.00,0,5,199.99,500.00,1.0,https://kingy.ai/ai-price-index/2026-11/
+2026-12,"December 2026",2026-12-01,no,frontier,"Frontier models",api,"USD per 1M tokens, 3:1 input:output blend",4.0000,88.89,0,7,1.0500,16.0000,1.0,https://kingy.ai/ai-price-index/2026-12/
+2026-12,"December 2026",2026-12-01,no,mid,"Mid-range models",api,"USD per 1M tokens, 3:1 input:output blend",4.0000,100.00,0,3,1.5000,4.0000,1.0,https://kingy.ai/ai-price-index/2026-12/
+2026-12,"December 2026",2026-12-01,no,small,"Small models",api,"USD per 1M tokens, 3:1 input:output blend",0.2625,50.00,0,5,0.2000,0.8500,1.0,https://kingy.ai/ai-price-index/2026-12/
+2026-12,"December 2026",2026-12-01,no,standard,"Standard plan",subscription,"USD per month",20.0000,100.00,0,6,14.99,30.00,1.0,https://kingy.ai/ai-price-index/2026-12/
+2026-12,"December 2026",2026-12-01,no,top,"Top plan",subscription,"USD per month",200.0000,100.00,0,5,199.99,500.00,1.0,https://kingy.ai/ai-price-index/2026-12/
