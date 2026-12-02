@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:57:23.112Z",
+  "generated_at": "2026-12-02T10:45:56.149Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -257,41 +257,34 @@
         },
         "deadlines_tracked": {
           "value": 399,
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 167,
-          "as_of": "2026-12-01",
+          "value": 166,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 208,
-          "as_of": "2026-12-01",
+          "value": 209,
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 24,
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
         },
         "next_deadlines": {
           "value": [
-            {
-              "date": "2026-12-01",
-              "name": "Three GPT Image API models are scheduled to retire December 1, 2026",
-              "provider": "OpenAI",
-              "route": "gpt-image-1-mini, gpt-image-1.5, chatgpt-image-latest",
-              "url": "https://kingy.ai/ai-launch-tracker/older-openai-gpt-image-models-will-leave-the-api-december-1/"
-            },
             {
               "date": "2026-12-11",
               "name": "GPT-5 mini",
@@ -319,9 +312,16 @@
               "provider": "Google",
               "route": "Gemini API: gemini-2.5-flash-image",
               "url": "https://kingy.ai/ai-launch-tracker/gemini-2-5-flash-image-retirement-october-2-2026/"
+            },
+            {
+              "date": "2027-04-01",
+              "name": "GPT-5.3 Codex, GPT-5.1 and GPT-5.4 Nano",
+              "provider": "OpenAI",
+              "route": "OpenAI API: gpt-5.3-codex, gpt-5.1, gpt-5.4-nano",
+              "url": "https://developers.openai.com/api/docs/deprecations"
             }
           ],
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 62,
             "Google Vertex AI": 56
           },
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
