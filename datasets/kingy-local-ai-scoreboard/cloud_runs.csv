@@ -1,0 +1,676 @@
+job_set,model,openrouter_id,job,job_id,job_version,run,checks_passed,checks_total,run_score
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Landing page,landing,0.2,1,17,17,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Landing page,landing,0.2,2,17,17,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Landing page,landing,0.2,3,17,17,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Find facts in 37 files,tools,0.5,1,18,18,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Find facts in 37 files,tools,0.5,3,18,18,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Animated title,motion,0.3,1,19,19,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Animated title,motion,0.3,2,19,19,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Animated title,motion,0.3,3,19,19,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Claude Opus 5.5,anthropic/claude-opus-5.5,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Landing page,landing,0.2,2,17,17,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Landing page,landing,0.2,3,17,17,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Find facts in 37 files,tools,0.5,1,18,18,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Find facts in 37 files,tools,0.5,3,18,18,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Animated title,motion,0.3,3,18,19,94.74
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-6.1 Sol,openai/gpt-6.1-sol,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Landing page,landing,0.2,1,17,17,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Landing page,landing,0.2,2,17,17,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Landing page,landing,0.2,3,17,17,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Animated title,motion,0.3,1,19,19,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Animated title,motion,0.3,2,19,19,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Animated title,motion,0.3,3,19,19,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Landing page,landing,0.2,2,17,17,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Landing page,landing,0.2,3,16,17,94.12
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Find facts in 37 files,tools,0.5,3,18,18,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Animated title,motion,0.3,3,19,19,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-6.2 Astra,openai/gpt-6.2-astra,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Landing page,landing,0.2,2,16,17,94.12
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Landing page,landing,0.2,3,16,17,94.12
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Find facts in 37 files,tools,0.5,1,18,18,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Find facts in 37 files,tools,0.5,3,18,18,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Animated title,motion,0.3,3,19,19,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-6.2 Sol,openai/gpt-6.2-sol,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Landing page,landing,0.2,1,17,17,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Landing page,landing,0.2,2,17,17,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Landing page,landing,0.2,3,17,17,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Find facts in 37 files,tools,0.5,2,18,18,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Animated title,motion,0.3,1,19,19,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Animated title,motion,0.3,2,19,19,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Animated title,motion,0.3,3,19,19,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Landing page,landing,0.2,1,17,17,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Landing page,landing,0.2,2,17,17,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Landing page,landing,0.2,3,17,17,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Animated title,motion,0.3,1,19,19,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Animated title,motion,0.3,2,19,19,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Animated title,motion,0.3,3,19,19,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Claude Fable 5.1,anthropic/claude-fable-5.1,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Landing page,landing,0.2,2,17,17,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Landing page,landing,0.2,3,17,17,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,GPT-6 Luna,openai/gpt-6-luna,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,GPT-6 Luna,openai/gpt-6-luna,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,GPT-6 Luna,openai/gpt-6-luna,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Animated title,motion,0.3,3,19,19,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-6 Luna,openai/gpt-6-luna,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Landing page,landing,0.2,1,17,17,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Landing page,landing,0.2,2,17,17,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Landing page,landing,0.2,3,17,17,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Animated title,motion,0.3,1,19,19,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Animated title,motion,0.3,2,18,19,94.74
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Animated title,motion,0.3,3,19,19,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Gemini 3.8 Flash,google/gemini-3.8-flash,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Landing page,landing,0.2,1,17,17,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Landing page,landing,0.2,2,17,17,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Landing page,landing,0.2,3,17,17,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Gemini 4 Argon,google/gemini-4-argon,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Gemini 4 Argon,google/gemini-4-argon,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Gemini 4 Argon,google/gemini-4-argon,Animated title,motion,0.3,1,19,19,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Animated title,motion,0.3,2,19,19,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Animated title,motion,0.3,3,18,19,94.74
+0.3,Gemini 4 Argon,google/gemini-4-argon,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Gemini 4 Argon,google/gemini-4-argon,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Landing page,landing,0.2,1,17,17,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Landing page,landing,0.2,2,17,17,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Landing page,landing,0.2,3,17,17,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Animated title,motion,0.3,1,19,19,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Animated title,motion,0.3,2,19,19,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Animated title,motion,0.3,3,19,19,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Landing page,landing,0.2,1,17,17,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Landing page,landing,0.2,2,17,17,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Landing page,landing,0.2,3,17,17,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Gemini 4 Neon,google/gemini-4-neon,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Gemini 4 Neon,google/gemini-4-neon,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Gemini 4 Neon,google/gemini-4-neon,Animated title,motion,0.3,1,19,19,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Animated title,motion,0.3,2,19,19,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Animated title,motion,0.3,3,19,19,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Gemini 4 Neon,google/gemini-4-neon,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Landing page,landing,0.2,1,17,17,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Landing page,landing,0.2,2,17,17,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Landing page,landing,0.2,3,17,17,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Animated title,motion,0.3,1,19,19,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Animated title,motion,0.3,2,19,19,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Animated title,motion,0.3,3,18,19,94.74
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Gemini 4 Carbon,google/gemini-4-carbon,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Landing page,landing,0.2,2,17,17,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Landing page,landing,0.2,3,17,17,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bean Catch game,game,0.2,1,27,28,96.43
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Animated title,motion,0.3,3,19,19,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-5.4 mini,openai/gpt-5.4-mini,Video cut,videocut,0.2,3,15,15,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Landing page,landing,0.2,1,17,17,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Landing page,landing,0.2,2,17,17,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Landing page,landing,0.2,3,17,17,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Animated title,motion,0.3,1,19,19,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Animated title,motion,0.3,2,19,19,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Animated title,motion,0.3,3,18,19,94.74
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Video cut,videocut,0.2,1,15,15,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Video cut,videocut,0.2,2,15,15,100.00
+0.3,DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Landing page,landing,0.2,1,17,17,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Landing page,landing,0.2,2,17,17,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Landing page,landing,0.2,3,17,17,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Bean Catch game,game,0.2,1,27,28,96.43
+0.3,Grok 4.7,x-ai/grok-4.7,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Grok 4.7,x-ai/grok-4.7,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Grok 4.7,x-ai/grok-4.7,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Grok 4.7,x-ai/grok-4.7,Animated title,motion,0.3,1,19,19,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Animated title,motion,0.3,2,19,19,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Animated title,motion,0.3,3,19,19,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Grok 4.7,x-ai/grok-4.7,Video cut,videocut,0.2,3,15,15,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Landing page,landing,0.2,1,17,17,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Landing page,landing,0.2,2,17,17,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Landing page,landing,0.2,3,17,17,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Animated title,motion,0.3,1,19,19,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Animated title,motion,0.3,2,19,19,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Animated title,motion,0.3,3,17,19,89.47
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Video cut,videocut,0.2,1,15,15,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Video cut,videocut,0.2,2,15,15,100.00
+0.3,GPT-6.1 Terra,openai/gpt-6.1-terra,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Landing page,landing,0.2,1,17,17,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Landing page,landing,0.2,2,17,17,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Landing page,landing,0.2,3,17,17,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Qwen4-Max,qwen/qwen4-max,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Qwen4-Max,qwen/qwen4-max,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Qwen4-Max,qwen/qwen4-max,Animated title,motion,0.3,1,18,19,94.74
+0.3,Qwen4-Max,qwen/qwen4-max,Animated title,motion,0.3,2,19,19,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Animated title,motion,0.3,3,19,19,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Qwen4-Max,qwen/qwen4-max,Video cut,videocut,0.2,2,14,15,93.33
+0.3,Qwen4-Max,qwen/qwen4-max,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Landing page,landing,0.2,1,17,17,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Landing page,landing,0.2,2,17,17,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Landing page,landing,0.2,3,17,17,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Budget tracker,tracker,0.3,2,44,47,93.62
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Find facts in 37 files,tools,0.5,1,13,18,72.22
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Animated title,motion,0.3,1,19,19,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Animated title,motion,0.3,2,19,19,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Animated title,motion,0.3,3,19,19,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Claude Haiku 5.5,anthropic/claude-haiku-5.5,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Landing page,landing,0.2,1,17,17,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Landing page,landing,0.2,2,17,17,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Landing page,landing,0.2,3,17,17,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Find facts in 37 files,tools,0.5,1,5,18,27.78
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Animated title,motion,0.3,1,19,19,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Animated title,motion,0.3,2,18,19,94.74
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Animated title,motion,0.3,3,19,19,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Muse Spark 1.3,meta/muse-spark-1.3,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Landing page,landing,0.2,1,17,17,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Landing page,landing,0.2,2,17,17,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Landing page,landing,0.2,3,17,17,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bean Catch game,game,0.2,3,4,28,14.29
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Find facts in 37 files,tools,0.5,1,17,18,94.44
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Animated title,motion,0.3,1,19,19,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Animated title,motion,0.3,2,19,19,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Animated title,motion,0.3,3,19,19,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Claude Fable 5.2,anthropic/claude-fable-5.2,Video cut,videocut,0.2,3,15,15,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Landing page,landing,0.2,1,17,17,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Landing page,landing,0.2,2,17,17,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Landing page,landing,0.2,3,16,17,94.12
+0.3,MiniMax M3,minimax/minimax-m3,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Bean Catch game,game,0.2,2,13,28,46.43
+0.3,MiniMax M3,minimax/minimax-m3,Bean Catch game,game,0.2,3,4,28,14.29
+0.3,MiniMax M3,minimax/minimax-m3,Bug fix,bugfix,0.2,1,14,16,87.50
+0.3,MiniMax M3,minimax/minimax-m3,Bug fix,bugfix,0.2,2,14,16,87.50
+0.3,MiniMax M3,minimax/minimax-m3,Bug fix,bugfix,0.2,3,14,16,87.50
+0.3,MiniMax M3,minimax/minimax-m3,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,MiniMax M3,minimax/minimax-m3,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,MiniMax M3,minimax/minimax-m3,Find facts in 37 files,tools,0.5,3,17,18,94.44
+0.3,MiniMax M3,minimax/minimax-m3,Animated title,motion,0.3,1,19,19,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Animated title,motion,0.3,2,16,19,84.21
+0.3,MiniMax M3,minimax/minimax-m3,Animated title,motion,0.3,3,19,19,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Video cut,videocut,0.2,1,15,15,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Video cut,videocut,0.2,2,15,15,100.00
+0.3,MiniMax M3,minimax/minimax-m3,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Landing page,landing,0.2,1,16,17,94.12
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Landing page,landing,0.2,2,16,17,94.12
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Landing page,landing,0.2,3,17,17,100.00
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Budget tracker,tracker,0.3,1,46,47,97.87
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Budget tracker,tracker,0.3,2,45,47,95.74
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Budget tracker,tracker,0.3,3,38,47,80.85
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bean Catch game,game,0.2,1,27,28,96.43
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bean Catch game,game,0.2,2,24,28,85.71
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bean Catch game,game,0.2,3,25,28,89.29
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bug fix,bugfix,0.2,1,14,16,87.50
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bug fix,bugfix,0.2,2,14,16,87.50
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Bug fix,bugfix,0.2,3,14,16,87.50
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Messy spreadsheet to chart,chart,0.3,1,28,29,96.55
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Messy spreadsheet to chart,chart,0.3,2,28,29,96.55
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Messy spreadsheet to chart,chart,0.3,3,28,29,96.55
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Find facts in 37 files,tools,0.5,1,14,18,77.78
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Find facts in 37 files,tools,0.5,2,15,18,83.33
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Find facts in 37 files,tools,0.5,3,14,18,77.78
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Animated title,motion,0.3,1,17,19,89.47
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Animated title,motion,0.3,2,18,19,94.74
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Animated title,motion,0.3,3,18,19,94.74
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Video cut,videocut,0.2,1,14,15,93.33
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Video cut,videocut,0.2,2,2,15,13.33
+0.3,Mistral Small 4,mistralai/mistral-small-2603,Video cut,videocut,0.2,3,12,15,80.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Landing page,landing,0.2,1,17,17,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Landing page,landing,0.2,2,17,17,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Landing page,landing,0.2,3,17,17,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bean Catch game,game,0.2,2,4,28,14.29
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bean Catch game,game,0.2,3,4,28,14.29
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Messy spreadsheet to chart,chart,0.3,1,27,29,93.10
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Animated title,motion,0.3,1,18,19,94.74
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Animated title,motion,0.3,2,18,19,94.74
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Animated title,motion,0.3,3,18,19,94.74
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Video cut,videocut,0.2,1,0,15,0.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Video cut,videocut,0.2,2,0,15,0.00
+0.3,Qwen3.8-Max,qwen/qwen3.8-max-0902,Video cut,videocut,0.2,3,0,15,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Landing page,landing,0.2,1,17,17,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Landing page,landing,0.2,2,17,17,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Landing page,landing,0.2,3,17,17,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Bean Catch game,game,0.2,1,0,28,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Bean Catch game,game,0.2,2,0,28,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Bean Catch game,game,0.2,3,4,28,14.29
+0.3,GLM-5.3,z-ai/glm-5.3,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,GLM-5.3,z-ai/glm-5.3,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,GLM-5.3,z-ai/glm-5.3,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,GLM-5.3,z-ai/glm-5.3,Animated title,motion,0.3,1,0,19,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Animated title,motion,0.3,2,19,19,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Animated title,motion,0.3,3,19,19,100.00
+0.3,GLM-5.3,z-ai/glm-5.3,Video cut,videocut,0.2,1,0,15,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Video cut,videocut,0.2,2,0,15,0.00
+0.3,GLM-5.3,z-ai/glm-5.3,Video cut,videocut,0.2,3,0,15,0.00
