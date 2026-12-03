@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:13:32+00:00",
+  "generated_at": "2026-12-03T12:58:12.775Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -8,21 +8,21 @@
       "tracker": "https://kingy.ai/ai-price-index/",
       "figures": {
         "standard_median": {
-          "value": 20.0,
+          "value": 20,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Median list price of the Standard plan basket (6 constituents) in the December 2026 edition.",
           "unit": "USD per month"
         },
         "standard_index_level": {
-          "value": 100.0,
+          "value": 100,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "frontier_median": {
-          "value": 4.0,
+          "value": 4,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Median list price of the Frontier models basket (7 constituents) in the December 2026 edition.",
@@ -43,35 +43,35 @@
           "unit": "USD per 1M tokens, 3:1 input:output blend"
         },
         "small_index_level": {
-          "value": 50.0,
+          "value": 50,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "mid_median": {
-          "value": 4.0,
+          "value": 4,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Median list price of the Mid-range models basket (3 constituents) in the December 2026 edition.",
           "unit": "USD per 1M tokens, 3:1 input:output blend"
         },
         "mid_index_level": {
-          "value": 100.0,
+          "value": 100,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
           "unit": "index"
         },
         "top_median": {
-          "value": 200.0,
+          "value": 200,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Median list price of the Top plan basket (5 constituents) in the December 2026 edition.",
           "unit": "USD per month"
         },
         "top_index_level": {
-          "value": 100.0,
+          "value": 100,
           "as_of": "2026-12-01",
           "source_url": "https://kingy.ai/ai-price-index/2026-12/",
           "how": "Index level, September 2026 = 100.",
@@ -252,33 +252,33 @@
           },
           "as_of": "2026-11-04",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/shutdowns",
-          "how": "Records per group (models, apps, plans\u2026).",
+          "how": "Records per group (models, apps, plans…).",
           "unit": "records"
         },
         "deadlines_tracked": {
           "value": 399,
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
           "value": 166,
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
           "value": 209,
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 24,
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
@@ -321,7 +321,7 @@
               "url": "https://developers.openai.com/api/docs/deprecations"
             }
           ],
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 62,
             "Google Vertex AI": 56
           },
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
@@ -364,7 +364,7 @@
           },
           "as_of": "2026-12-02T14:13:32+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/prices",
-          "how": "Rows per verification state (current / held / \u2026).",
+          "how": "Rows per verification state (current / held / …).",
           "unit": "rows"
         },
         "plans_records": {
