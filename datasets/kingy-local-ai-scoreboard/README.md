@@ -100,8 +100,8 @@ Quote a score with its job set: job set 0.3 scores cannot be compared with the j
 - `score`: THE SCORE: average of the nine job scores, 0 to 100
 - `lucy_group`: tie group on the Lucy AI Studio board; empty on other machines
 - `job_<id>`: job score: share of hidden checks passed, averaged over three runs (job ids are in jobs.csv)
-- `writing_time_hours`: total model writing time for all 27 runs
-- `tokens_per_second`: all tokens written divided by total writing time, from llama.cpp timing
+- `writing_time_hours`: total time of the model requests that got a reply in the 27 runs, timed by our test program from sending each request to getting the full reply (includes reading the prompt and, for models running on a different machine from the test program, the connection)
+- `tokens_per_second`: tokens written divided by the time spent writing them, from llama.cpp timing (reading the prompt left out); not tokens divided by writing_time_hours; job set 0.2 rows also count replies from set-aside attempts that were run again, job set 0.3 rows do not
 - `replies`: model replies in the 27 runs
 - `replies_cut_off`: replies that hit the length limit before finishing
 - `card_memory_peak_gib / card_memory_total_gib`: rented RTX 5080 and RTX 4070 Ti only: peak graphics memory used (nvidia-smi) and the card's total

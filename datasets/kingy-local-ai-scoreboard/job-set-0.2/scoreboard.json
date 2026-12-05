@@ -476,10 +476,10 @@
    "job_motion": "91.7",
    "writing_time_hours": "0.4",
    "tokens_per_second": "46.6",
-   "replies": 67,
+   "replies": 66,
    "replies_cut_off": 0,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -513,10 +513,10 @@
    "job_motion": "83.3",
    "writing_time_hours": "3.3",
    "tokens_per_second": "22.6",
-   "replies": 56,
+   "replies": 51,
    "replies_cut_off": 0,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "Speed includes replies from runs that lost their connection and were run again; those runs were never scored.",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -587,10 +587,10 @@
    "job_motion": "93.8",
    "writing_time_hours": "2.1",
    "tokens_per_second": "36.1",
-   "replies": 59,
+   "replies": 54,
    "replies_cut_off": 2,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "Speed includes replies from runs that lost their connection and were run again; those runs were never scored.",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -735,10 +735,10 @@
    "job_motion": "100.0",
    "writing_time_hours": "2.8",
    "tokens_per_second": "71.2",
-   "replies": 51,
+   "replies": 49,
    "replies_cut_off": 8,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -846,10 +846,10 @@
    "job_motion": "93.8",
    "writing_time_hours": "0.5",
    "tokens_per_second": "133.8",
-   "replies": 62,
+   "replies": 59,
    "replies_cut_off": 0,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "Speed includes replies from runs that lost their connection and were run again; those runs were never scored.",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -883,10 +883,10 @@
    "job_motion": "81.3",
    "writing_time_hours": "0.7",
    "tokens_per_second": "176.8",
-   "replies": 76,
+   "replies": 52,
    "replies_cut_off": 6,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -1031,7 +1031,7 @@
    "job_motion": "89.6",
    "writing_time_hours": "2.2",
    "tokens_per_second": "11.2",
-   "replies": 66,
+   "replies": 65,
    "replies_cut_off": 0,
    "chip_energy_kwh": "",
    "speed_note": "Model file is larger than the card's graphics memory, so part of it ran from the rented machine's main memory. This speed measures that split setup, not the card alone, and is not comparable with other rows. The score is comparable.",
@@ -1142,10 +1142,10 @@
    "job_motion": "91.7",
    "writing_time_hours": "0.4",
    "tokens_per_second": "205.2",
-   "replies": 88,
+   "replies": 61,
    "replies_cut_off": 0,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   },
   {
@@ -1179,10 +1179,10 @@
    "job_motion": "91.7",
    "writing_time_hours": "0.3",
    "tokens_per_second": "270.0",
-   "replies": 89,
+   "replies": 48,
    "replies_cut_off": 2,
    "chip_energy_kwh": "",
-   "speed_note": "Speed, reply and cut-off counts include replies from runs that lost their connection and were run again; those runs were never scored.",
+   "speed_note": "Speed includes replies from runs that lost their connection and were run again; those runs were never scored.",
    "source_url": "https://kingy.ai/local-ai-scoreboard/"
   }
  ],
