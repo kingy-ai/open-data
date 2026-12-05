@@ -1,18 +1,29 @@
 # Community Evals definition for the Kingy Local AI Scoreboard.
+# 2026-12-05: job set 0.3 tasks added (current); job set 0.2 kept as an archive; config now points at the jobs tables.
+# Previous version: eval.before-set03-20261205.yaml (and eval.before-v03.yaml before that).
 #
-# Task ids carry the job set ("set02") because scores from different
-# job sets cannot be compared. A new job set gets new task ids.
-# Since Nov 28 2026 the job set 0.2 rows live in job-set-0.2/ (config
-# scores_job_set_0_2); the main files hold job set 0.3.
+#
+# Task ids carry the job set ("set03", "set02") because scores from
+# different job sets cannot be compared. A new job set gets new task ids.
+# Job set 0.3 (Scoreboard v2) is current and lives in the main files.
+# Job set 0.2 (Scoreboard v1) is kept below as an archive; its rows live
+# in job-set-0.2/.
+#
+# config/split point at the jobs each model is given (the jobs tables),
+# not at the results. Results reach a leaderboard through .eval_results/
+# files in each model repo, one score per exact GGUF file, from the
+# 128 GB Lucy AI Studio rows only.
 
 name: Kingy Local AI Scoreboard
 description: >-
-  Open-weight models run as GGUF files in llama.cpp on a 128 GB mini PC,
-  each given the same practical jobs (build a browser app, fix a bug,
-  answer questions about a long report, cut a video). Hidden automatic
-  checks mark the result. Every job runs three times per model. Scores
-  are 0 to 100: the share of hidden checks passed. Scores closer than
-  14.7 points are a tie. Scoreboard v1, job set 0.2, measured by Kingy AI.
+  Open-weight models run as GGUF files in llama.cpp on a 128 GB mini PC
+  (the Lucy AI Studio), each given the same nine practical jobs (build a
+  browser app, fix a bug, answer questions about a long report, cut a
+  video). Hidden automatic checks mark the result. Every job runs three
+  times per model. Scores are 0 to 100: the share of hidden checks
+  passed. Scores closer than 11.5 points are a tie. Each score belongs to
+  one exact GGUF file, named in the result's notes. Scoreboard v2, job
+  set 0.3, measured by Kingy AI.
   Method and limits: https://kingy.ai/local-ai-scoreboard/
 
 # Kingy uses its own harness, so no evaluation_framework is set.
@@ -23,30 +34,64 @@ leaderboard:
   base_models_only: false
 
 tasks:
-  # Headline score: the average of the seven counted jobs below.
-  - id: set02_score_7_jobs
-    config: scores_job_set_0_2
+  # ---- Job set 0.3 (current) ----
+  # Headline score: the average of the nine counted jobs below.
+  - id: set03_score_9_jobs
+    config: jobs
     split: train
 
-  # The seven counted jobs, one score each.
+  # The nine counted jobs, one score each.
+  - id: set03_landing      # Landing page, 17 hidden checks
+    config: jobs
+    split: train
+  - id: set03_tracker      # Budget tracker, 47 hidden checks
+    config: jobs
+    split: train
+  - id: set03_game         # Bean Catch game, 28 hidden checks
+    config: jobs
+    split: train
+  - id: set03_bugfix       # Bug fix, 16 hidden checks
+    config: jobs
+    split: train
+  - id: set03_chart        # Messy spreadsheet to chart, 29 hidden checks
+    config: jobs
+    split: train
+  - id: set03_longdoc      # Long report questions, 16 hidden checks
+    config: jobs
+    split: train
+  - id: set03_tools        # Find facts in 37 files, 18 hidden checks
+    config: jobs
+    split: train
+  - id: set03_motion       # Animated title, 19 hidden checks
+    config: jobs
+    split: train
+  - id: set03_videocut     # Video cut, 15 hidden checks
+    config: jobs
+    split: train
+
+  # ---- Job set 0.2 (archive, Scoreboard v1) ----
+  # Kept so earlier results stay valid. Seven counted jobs.
+  - id: set02_score_7_jobs
+    config: jobs_job_set_0_2
+    split: train
   - id: set02_tracker      # Budget tracker, 29 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_game         # Bean Catch game, 28 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_bugfix       # Bug fix, 16 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_chart        # Messy spreadsheet to chart, 23 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_longdoc      # Long report questions, 16 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_tools        # Find facts in 37 files, 14 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train
   - id: set02_videocut     # Video cut, 15 hidden checks
-    config: scores_job_set_0_2
+    config: jobs_job_set_0_2
     split: train

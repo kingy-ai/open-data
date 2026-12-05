@@ -204,7 +204,10 @@
    "replies_cut_off": 4,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Inkling-2-Mini-GGUF",
+   "hf_file": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+   "hf_revision": "8078d149286eec7193795413b9e0643da6d11fa1"
   },
   {
    "job_set": "0.3",
@@ -240,7 +243,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/gpt-oss-120b-GGUF",
+   "hf_file": "gpt-oss-120b-F16.gguf",
+   "hf_revision": "ff1a82da6ad466e32284fa3d2b86694db3204789"
   },
   {
    "job_set": "0.3",
@@ -276,7 +282,10 @@
    "replies_cut_off": 16,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -312,7 +321,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "ggml-org/Flint-GGUF",
+   "hf_file": "Flint-Q4_K_M.gguf",
+   "hf_revision": "b6763353f6f47bb4ae94f9f57d2d36906d2e4543"
   },
   {
    "job_set": "0.3",
@@ -348,7 +360,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "lmstudio-community/gemma-4-31B-it-GGUF",
+   "hf_file": "gemma-4-31B-it-Q4_K_M.gguf",
+   "hf_revision": "67a72ce462184ca84e9531dfe657ee73b4ecc89d"
   },
   {
    "job_set": "0.3",
@@ -384,7 +399,10 @@
    "replies_cut_off": 15,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q3_K_XL.gguf",
+   "hf_revision": "ce331efc48d5722b4b8041f72793e530eae18d9b"
   },
   {
    "job_set": "0.3",
@@ -420,7 +438,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "ggml-org/gpt-oss-20b-GGUF",
+   "hf_file": "gpt-oss-20b-MXFP4.gguf",
+   "hf_revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
   },
   {
    "job_set": "0.3",
@@ -456,7 +477,10 @@
    "replies_cut_off": 2,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "lmstudio-community/gemma-4-26B-A4B-it-GGUF",
+   "hf_file": "gemma-4-26B-A4B-it-Q4_K_M.gguf",
+   "hf_revision": "f6e6747823b2912661935db7e0009287c4838073"
   },
   {
    "job_set": "0.3",
@@ -492,7 +516,10 @@
    "replies_cut_off": 24,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -528,7 +555,10 @@
    "replies_cut_off": 21,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q5_K_M.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -564,7 +594,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -600,7 +633,10 @@
    "replies_cut_off": 10,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+   "hf_file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+   "hf_revision": "d790f111166905bfb36a81e12a403701ac23a1ca"
   },
   {
    "job_set": "0.3",
@@ -636,7 +672,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -672,7 +711,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-8B-GGUF",
+   "hf_file": "Qwen3-8B-Q4_K_M.gguf",
+   "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974"
   },
   {
    "job_set": "0.3",
@@ -708,7 +750,10 @@
    "replies_cut_off": 2,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-4B-GGUF",
+   "hf_file": "Qwen3-4B-Q4_K_M.gguf",
+   "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b"
   },
   {
    "job_set": "0.3",
@@ -744,7 +789,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "12.3",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "ggml-org/gpt-oss-20b-GGUF",
+   "hf_file": "gpt-oss-20b-MXFP4.gguf",
+   "hf_revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
   },
   {
    "job_set": "0.3",
@@ -780,7 +828,10 @@
    "replies_cut_off": 18,
    "card_memory_peak_gib": "15.1",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q3_K_XL.gguf",
+   "hf_revision": "ce331efc48d5722b4b8041f72793e530eae18d9b"
   },
   {
    "job_set": "0.3",
@@ -816,7 +867,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "4.3",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -852,7 +906,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "9.3",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-8B-GGUF",
+   "hf_file": "Qwen3-8B-Q4_K_M.gguf",
+   "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974"
   },
   {
    "job_set": "0.3",
@@ -888,7 +945,10 @@
    "replies_cut_off": 14,
    "card_memory_peak_gib": "14.9",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+   "hf_file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+   "hf_revision": "d790f111166905bfb36a81e12a403701ac23a1ca"
   },
   {
    "job_set": "0.3",
@@ -924,7 +984,10 @@
    "replies_cut_off": 6,
    "card_memory_peak_gib": "7.2",
    "card_memory_total_gib": "15.9",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-4B-GGUF",
+   "hf_file": "Qwen3-4B-Q4_K_M.gguf",
+   "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b"
   },
   {
    "job_set": "0.3",
@@ -960,7 +1023,10 @@
    "replies_cut_off": 9,
    "card_memory_peak_gib": "11.2",
    "card_memory_total_gib": "12.0",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -996,7 +1062,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "4.2",
    "card_memory_total_gib": "12.0",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -1032,7 +1101,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "9.2",
    "card_memory_total_gib": "12.0",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-8B-GGUF",
+   "hf_file": "Qwen3-8B-Q4_K_M.gguf",
+   "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974"
   },
   {
    "job_set": "0.3",
@@ -1068,7 +1140,10 @@
    "replies_cut_off": 8,
    "card_memory_peak_gib": "7.2",
    "card_memory_total_gib": "12.0",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-4B-GGUF",
+   "hf_file": "Qwen3-4B-Q4_K_M.gguf",
+   "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b"
   },
   {
    "job_set": "0.3",
@@ -1104,7 +1179,10 @@
    "replies_cut_off": 7,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Inkling-2-Mini-GGUF",
+   "hf_file": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+   "hf_revision": "8078d149286eec7193795413b9e0643da6d11fa1"
   },
   {
    "job_set": "0.3",
@@ -1140,7 +1218,10 @@
    "replies_cut_off": 23,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-Q8_0.gguf",
+   "hf_revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9"
   },
   {
    "job_set": "0.3",
@@ -1176,7 +1257,10 @@
    "replies_cut_off": 5,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Inkling-2-Mini-GGUF",
+   "hf_file": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+   "hf_revision": "8078d149286eec7193795413b9e0643da6d11fa1"
   },
   {
    "job_set": "0.3",
@@ -1212,7 +1296,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "ggml-org/gpt-oss-20b-GGUF",
+   "hf_file": "gpt-oss-20b-MXFP4.gguf",
+   "hf_revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
   },
   {
    "job_set": "0.3",
@@ -1248,7 +1335,10 @@
    "replies_cut_off": 23,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -1284,7 +1374,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -1320,7 +1413,10 @@
    "replies_cut_off": 14,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -1356,7 +1452,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-8B-GGUF",
+   "hf_file": "Qwen3-8B-Q4_K_M.gguf",
+   "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974"
   },
   {
    "job_set": "0.3",
@@ -1392,7 +1491,10 @@
    "replies_cut_off": 7,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-4B-GGUF",
+   "hf_file": "Qwen3-4B-Q4_K_M.gguf",
+   "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b"
   },
   {
    "job_set": "0.3",
@@ -1428,7 +1530,10 @@
    "replies_cut_off": 17,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-Q3_K_XL.gguf",
+   "hf_revision": "ce331efc48d5722b4b8041f72793e530eae18d9b"
   },
   {
    "job_set": "0.3",
@@ -1464,7 +1569,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "ggml-org/gpt-oss-20b-GGUF",
+   "hf_file": "gpt-oss-20b-MXFP4.gguf",
+   "hf_revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
   },
   {
    "job_set": "0.3",
@@ -1500,7 +1608,10 @@
    "replies_cut_off": 15,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "unsloth/Qwen3.8-27B-GGUF",
+   "hf_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+   "hf_revision": "43f522df59109a037f64f1e29ab1eff5c00e8e1e"
   },
   {
    "job_set": "0.3",
@@ -1536,7 +1647,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "",
+   "hf_file": "",
+   "hf_revision": ""
   },
   {
    "job_set": "0.3",
@@ -1572,7 +1686,10 @@
    "replies_cut_off": 0,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-8B-GGUF",
+   "hf_file": "Qwen3-8B-Q4_K_M.gguf",
+   "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974"
   },
   {
    "job_set": "0.3",
@@ -1608,7 +1725,10 @@
    "replies_cut_off": 13,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+   "hf_file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+   "hf_revision": "d790f111166905bfb36a81e12a403701ac23a1ca"
   },
   {
    "job_set": "0.3",
@@ -1644,7 +1764,10 @@
    "replies_cut_off": 1,
    "card_memory_peak_gib": "",
    "card_memory_total_gib": "",
-   "source_url": "https://kingy.ai/local-ai-scoreboard/"
+   "source_url": "https://kingy.ai/local-ai-scoreboard/",
+   "hf_repo": "Qwen/Qwen3-4B-GGUF",
+   "hf_file": "Qwen3-4B-Q4_K_M.gguf",
+   "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b"
   }
  ],
  "runs": [

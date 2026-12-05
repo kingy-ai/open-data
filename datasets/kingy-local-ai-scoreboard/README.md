@@ -106,6 +106,9 @@ Quote a score with its job set: job set 0.3 scores cannot be compared with the j
 - `replies_cut_off`: replies that hit the length limit before finishing
 - `card_memory_peak_gib / card_memory_total_gib`: rented RTX 5080 and RTX 4070 Ti only: peak graphics memory used (nvidia-smi) and the card's total
 - `source_url`: the page to cite
+- `hf_repo`: Hugging Face repo the exact file came from; empty when the file is not on Hugging Face (an Ollama download) or its repo could not be confirmed
+- `hf_file`: path of the file in that repo
+- `hf_revision`: full commit id of a repo revision that holds this exact file (matched by SHA-256); the file may since have been replaced on the repo's main branch
 
 ### `runs.csv`
 - `job_set / model / model_id / machine / machine_id`: as in scores.csv
