@@ -32,5 +32,7 @@ snapshot_date,provider,gpu,sku,pricing_type,previous_usd_per_gpu_hour,previous_s
 2026-12-04,Vast.ai,H200,H200 (marketplace median),marketplace,4.8037,2026-12-03,4.8048,0.02,https://vast.ai/pricing
 2026-12-04,Vast.ai,B200,B200 (marketplace median),marketplace,8.7504,2026-12-03,8.1276,-7.12,https://vast.ai/pricing
 2026-12-04,Vast.ai,B300,B300 (marketplace median),marketplace,11.876,2026-12-03,11.2514,-5.26,https://vast.ai/pricing
+2026-12-05,CoreWeave,B200,NVIDIA HGX B200 (8 GPU),on-demand,8.6,2026-11-30,14.38,67.21,https://www.coreweave.com/pricing
+2026-12-05,Hyperstack,B300,NVIDIA B300,on-demand,7.4,2026-11-30,10.0,35.14,https://www.hyperstack.cloud/gpu-pricing
 2026-12-05,Vast.ai,H200,H200 (marketplace median),marketplace,4.8048,2026-12-04,4.8363,0.66,https://vast.ai/pricing
 2026-12-05,Vast.ai,B200,B200 (marketplace median),marketplace,8.1276,2026-12-04,8.7503,7.66,https://vast.ai/pricing
