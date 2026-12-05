@@ -3,7 +3,7 @@
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, Kingy Local AI Scoreboard, https://kingy.ai/local-ai-scoreboard/",
  "tracker": "https://kingy.ai/local-ai-scoreboard/",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-05",
  "version": "Scoreboard v2, job set 0.3",
  "fields": {
   "cloud.csv": {

@@ -242,6 +242,33 @@ job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_pass
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,1,15,15,100.00
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,2,15,15,100.00
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,1,6,17,35.29
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,2,17,17,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,3,17,17,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,1,44,47,93.62
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,2,26,47,55.32
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,3,44,47,93.62
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Find facts in 37 files,tools,0.5,1,15,18,83.33
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,1,15,19,78.95
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,2,19,19,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,3,19,19,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,1,15,15,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,2,0,15,0.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,3,0,15,0.00
 0.3,Qwen3.8 27B (5-bit),qwen3.8-27b-q5km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,1,6,17,35.29
 0.3,Qwen3.8 27B (5-bit),qwen3.8-27b-q5km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,2,6,17,35.29
 0.3,Qwen3.8 27B (5-bit),qwen3.8-27b-q5km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,3,17,17,100.00
@@ -809,6 +836,33 @@ job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_pass
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,1,0,15,0.00
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,2,15,15,100.00
 0.3,Qwen3.8 27B (4-bit),qwen3.8-27b-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,1,12,17,70.59
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,2,9,17,52.94
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,3,17,17,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Budget tracker,tracker,0.3,1,43,47,91.49
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Budget tracker,tracker,0.3,2,44,47,93.62
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Messy spreadsheet to chart,chart,0.3,2,27,29,93.10
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Messy spreadsheet to chart,chart,0.3,3,22,29,75.86
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Long report questions,longdoc,0.2,3,15,16,93.75
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Animated title,motion,0.3,1,18,19,94.74
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Animated title,motion,0.3,2,19,19,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Animated title,motion,0.3,3,19,19,100.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Video cut,videocut,0.2,1,0,15,0.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Video cut,videocut,0.2,2,0,15,0.00
+0.3,Ternary Bonsai 2.5 27B,bonsai2.5-27b-q2_0,Mac mini (16 GB),mac-mini-16gb,Video cut,videocut,0.2,3,3,15,20.00
 0.3,Nemotron 3.5 Bolt E4B,nemotron3.5-bolt-e4b-q4km,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,1,17,17,100.00
 0.3,Nemotron 3.5 Bolt E4B,nemotron3.5-bolt-e4b-q4km,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,2,17,17,100.00
 0.3,Nemotron 3.5 Bolt E4B,nemotron3.5-bolt-e4b-q4km,Mac mini (16 GB),mac-mini-16gb,Landing page,landing,0.2,3,15,17,88.24
