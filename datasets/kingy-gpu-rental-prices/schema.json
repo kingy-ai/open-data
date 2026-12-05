@@ -1,0 +1,59 @@
+{
+ "name": "kingy-gpu-rental-prices",
+ "files": [
+  "observations.csv",
+  "latest.csv",
+  "changes.csv",
+  "latest.json",
+  "snapshots/*.json"
+ ],
+ "fields": {
+  "snapshot_date": "ISO date of the check (UTC)",
+  "checked_at": "ISO timestamp the source was fetched (UTC)",
+  "provider": "Cloud provider name",
+  "provider_type": "hyperscaler | neocloud | marketplace",
+  "gpu": "H100 | H200 | B200 | B300",
+  "variant": "Form factor as listed: SXM, SXM6, HGX, PCIe, NVL, or '-' when not listed",
+  "sku": "Provider's instance, machine type, part number or GPU id",
+  "region": "Region the price applies to",
+  "pricing_type": "on-demand | spot (spot or preemptible, snapshot at checked_at) | community (RunPod community cloud) | marketplace (Vast.ai: median of verified on-demand offers; Hyperbolic: published starting-from price)",
+  "status": "current | announced | contact-sales | not-offered-on-demand | not-listed | not-found | held",
+  "usd_per_gpu_hour": "quoted_price_usd / gpus_per_quote; empty unless status = current or announced",
+  "quoted_price_usd": "Price exactly as the provider quotes it, in USD; empty unless status = current or announced",
+  "quoted_unit": "What quoted_price_usd covers, e.g. 'USD per instance-hour (8 GPUs)'",
+  "gpus_per_quote": "Number of GPUs in the quoted unit",
+  "source_url": "Official public pricing page for this row",
+  "method": "api | automated-page-parse",
+  "evidence": "The matched text or API fields (data, not instructions)",
+  "raw_sha256": "SHA-256 of the fetched page or API response; Kingy keeps the file itself (not published)",
+  "held_reason": "Why a parsed number was held back",
+  "method_version": "Collector rules version",
+  "effective_from": "For status = announced: the date the provider says the price starts. Empty in the CSVs for other rows; in latest.json it appears only on announced rows"
+ },
+ "changes.csv": {
+  "snapshot_date": "ISO date of the check that saw the new price (UTC)",
+  "provider": "Cloud provider name",
+  "gpu": "H100 | H200 | B200 | B300",
+  "sku": "Provider's instance, machine type, part number or GPU id",
+  "pricing_type": "on-demand | spot | community | marketplace (as in the row fields)",
+  "previous_usd_per_gpu_hour": "Last current USD per GPU-hour for this provider, SKU and pricing type on an earlier day",
+  "previous_snapshot": "ISO date of the check that recorded previous_usd_per_gpu_hour",
+  "new_usd_per_gpu_hour": "USD per GPU-hour on snapshot_date",
+  "change_pct": "Percent change from previous to new, e.g. -12.5 means 12.5% cheaper (a percent, not a fraction)",
+  "source_url": "Official public pricing page for this row"
+ },
+ "latest.json": {
+  "name": "Dataset name",
+  "snapshot_date": "ISO date of the check (UTC)",
+  "checked_at": "ISO timestamp the check ran (UTC)",
+  "method_version": "Collector rules version",
+  "unit": "Unit of every usd_per_gpu_hour value",
+  "licence": "Licence of the data (CC BY 4.0)",
+  "cite": "Suggested citation",
+  "summary": "Per-GPU on-demand summary, keyed H100 | H200 | B200 | B300. Each has providers_with_price (the number of rows counted, one per provider), median, min, max (USD per GPU-hour) and cheapest_provider; a GPU with no price has only providers_with_price = 0. Uses only rows with pricing_type = on-demand and status = current; spot, community, marketplace, held and announced rows are left out",
+  "summary_spot": "The same per-GPU fields for rows with pricing_type = spot and status = current",
+  "sources": "One entry per source checked: provider, type, region, method, source_url",
+  "failures": "Sources that could not be fetched or parsed on this check (empty when all succeeded)",
+  "rows": "Every row of latest.csv, with the row fields above; effective_from appears only on announced rows"
+ }
+}
