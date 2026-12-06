@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:15:48.134Z",
+  "generated_at": "2026-12-06T20:44:46.088Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -256,14 +256,14 @@
           "unit": "records"
         },
         "deadlines_tracked": {
-          "value": 437,
+          "value": 438,
           "as_of": "2026-12-06",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 206,
+          "value": 207,
           "as_of": "2026-12-06",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
@@ -329,7 +329,7 @@
           "value": {
             "OpenAI": 14,
             "Anthropic": 22,
-            "Google": 8,
+            "Google": 9,
             "xAI": 9,
             "Mistral": 50,
             "DeepSeek": 5,
