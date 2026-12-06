@@ -21,7 +21,7 @@ description: >-
   browser app, fix a bug, answer questions about a long report, cut a
   video). Hidden automatic checks mark the result. Every job runs three
   times per model. Scores are 0 to 100: the share of hidden checks
-  passed. Scores closer than 11.2 points are a tie. Each score belongs to
+  passed. Scores closer than 11.1 points are a tie. Each score belongs to
   one exact GGUF file, named in the result's notes. Scoreboard v2, job
   set 0.3, measured by Kingy AI.
   Method and limits: https://kingy.ai/local-ai-scoreboard/

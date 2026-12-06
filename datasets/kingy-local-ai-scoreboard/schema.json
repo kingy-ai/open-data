@@ -3,7 +3,7 @@
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, Kingy Local AI Scoreboard, https://kingy.ai/local-ai-scoreboard/",
  "tracker": "https://kingy.ai/local-ai-scoreboard/",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "version": "Scoreboard v2, job set 0.3",
  "fields": {
   "cloud.csv": {
@@ -31,10 +31,10 @@
    "chip": "processor or graphics card",
    "memory": "memory available to the model",
    "rented": "yes when the card was rented by the hour (RunPod); no for the Lucy AI Studio and the Mac mini",
-   "llama_cpp_build": "llama.cpp build or release",
+   "llama_cpp_build": "llama.cpp build, release or commit",
    "compression": "quantisation of the GGUF file",
-   "file_size_gb": "file size in GB (1 GB = 1,000,000,000 bytes)",
-   "file_sha256_first12": "first 12 characters of the file SHA-256",
+   "file_size_gb": "file size in GB (1 GB = 1,000,000,000 bytes; all parts together for a model split into parts)",
+   "file_sha256_first12": "first 12 characters of the file SHA-256 (for a model split into parts, the first part)",
    "thinking": "thinking setting (the maker default)",
    "reply_length_limit_tokens": "length limit per reply",
    "tested": "date range of the runs (UTC)",
@@ -48,7 +48,7 @@
    "card_memory_peak_gib / card_memory_total_gib": "rented RTX 5080 and RTX 4070 Ti only: peak graphics memory used (nvidia-smi) and the card's total",
    "source_url": "the page to cite",
    "hf_repo": "Hugging Face repo the exact file came from; empty when the file is not on Hugging Face (an Ollama download) or its repo could not be confirmed",
-   "hf_file": "path of the file in that repo",
+   "hf_file": "path of the file in that repo (for a model split into parts, the first part; the other parts sit next to it in the same folder)",
    "hf_revision": "full commit id of a repo revision that holds this exact file (matched by SHA-256); the file may since have been replaced on the repo's main branch"
   },
   "runs.csv": {
