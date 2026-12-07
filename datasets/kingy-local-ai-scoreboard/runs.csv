@@ -755,6 +755,33 @@ job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_pass
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,1,15,15,100.00
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,2,15,15,100.00
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,1,17,17,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,2,17,17,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,3,17,17,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Messy spreadsheet to chart,chart,0.3,3,28,29,96.55
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Animated title,motion,0.3,1,19,19,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Animated title,motion,0.3,2,19,19,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Animated title,motion,0.3,3,19,19,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,1,0,15,0.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Qwen4 35B A3B (6-bit),qwen4-35b-a3b-ud-q6-k,Rented RTX 5090,rented-rtx-5090,Video cut,videocut,0.2,3,15,15,100.00
 0.3,Qwen3.8 27B (8-bit),qwen3.8-27b-q80,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,1,9,17,52.94
 0.3,Qwen3.8 27B (8-bit),qwen3.8-27b-q80,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,2,9,17,52.94
 0.3,Qwen3.8 27B (8-bit),qwen3.8-27b-q80,Rented RTX 5090,rented-rtx-5090,Landing page,landing,0.2,3,14,17,82.35
@@ -809,6 +836,60 @@ job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_pass
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,1,15,15,100.00
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,2,15,15,100.00
 0.3,Inkling 2 Mini,inkling2-mini-q4km,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,3,15,15,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,1,17,17,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,2,17,17,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,3,17,17,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,1,43,47,91.49
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,2,46,47,97.87
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,3,46,47,97.87
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,3,27,29,93.10
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,2,16,18,88.89
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,1,19,19,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,2,19,19,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,3,18,19,94.74
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,1,2,15,13.33
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,2,15,15,100.00
+0.3,Qwen4 35B A3B (2-bit),qwen4-35b-a3b-ud-iq2-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,3,14,15,93.33
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,1,17,17,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,2,17,17,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,3,17,17,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,1,47,47,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,2,47,47,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Budget tracker,tracker,0.3,3,47,47,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,1,28,28,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,2,28,28,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bean Catch game,game,0.2,3,28,28,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,1,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,2,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Bug fix,bugfix,0.2,3,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,1,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,2,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Long report questions,longdoc,0.2,3,16,16,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,1,16,18,88.89
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,2,17,18,94.44
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Find facts in 37 files,tools,0.5,3,16,18,88.89
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,1,19,19,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,2,19,19,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Animated title,motion,0.3,3,19,19,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,1,2,15,13.33
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,2,15,15,100.00
+0.3,"Qwen4 35B A3B (4-bit, IQ4_XS)",qwen4-35b-a3b-ud-iq4-xs,Rented RTX 4090,rented-rtx-4090,Video cut,videocut,0.2,3,2,15,13.33
 0.3,gpt-oss-20b,gpt-oss-20b-mxfp4,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,1,15,17,88.24
 0.3,gpt-oss-20b,gpt-oss-20b-mxfp4,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,2,16,17,94.12
 0.3,gpt-oss-20b,gpt-oss-20b-mxfp4,Rented RTX 4090,rented-rtx-4090,Landing page,landing,0.2,3,16,17,94.12
