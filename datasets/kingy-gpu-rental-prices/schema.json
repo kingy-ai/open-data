@@ -16,7 +16,7 @@
   "variant": "Form factor as listed: SXM, SXM6, HGX, PCIe, NVL, or '-' when not listed",
   "sku": "Provider's instance, machine type, part number or GPU id",
   "region": "Region the price applies to",
-  "pricing_type": "on-demand | spot (spot or preemptible, snapshot at checked_at) | community (RunPod community cloud) | marketplace (Vast.ai: median of verified on-demand offers; Hyperbolic: published starting-from price)",
+  "pricing_type": "on-demand | spot (spot or preemptible, snapshot at checked_at) | community (RunPod community cloud) | marketplace (Vast.ai: median across hosts of verified on-demand offers, each host once (method 0.5; 0.4 rows: median of offers); Hyperbolic: published starting-from price)",
   "status": "current | announced | contact-sales | not-offered-on-demand | not-listed | not-found | held",
   "usd_per_gpu_hour": "quoted_price_usd / gpus_per_quote; empty unless status = current or announced",
   "quoted_price_usd": "Price exactly as the provider quotes it, in USD; empty unless status = current or announced",

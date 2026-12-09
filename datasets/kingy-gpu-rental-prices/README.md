@@ -29,9 +29,12 @@ Kingy keeps a copy of every fetched page or API response on its own systems; the
 stores the copy's SHA-256 in `raw_sha256`, so a row can be matched to the exact file it was read from. Per-instance prices (8 GPUs on AWS, Azure,
 GCP and CoreWeave) are divided by `gpus_per_quote` to give `usd_per_gpu_hour`.
 
-Vast.ai has no list price. Its row is the median per-GPU `dph_total` (which includes default storage) of verified,
-rentable, unrented on-demand offers at check time, with `pricing_type = marketplace`. `evidence` gives the offer count, min
-and max. With fewer than 3 offers the row is `held`. Hyperbolic
+Vast.ai has no list price. Its row is the median across hosts of each host's cheapest per-GPU `dph_total` (which includes
+default storage) among verified, rentable, unrented on-demand offers at check time, with `pricing_type = marketplace`. Each host
+counts once, so one host listing many offers cannot set the median. `evidence` gives the host count, offer count, min and max.
+With fewer than 3 hosts the row is `held`. Supply is thin (often 3–8 hosts for H100), so the median can move a lot from day to
+day; that is the market, not an error. (Method 0.5, from 2026-12-08. Rows before that, method 0.4, used the median of all
+offers and held the row with fewer than 3 offers.) Hyperbolic
 is also `marketplace`: its row is the "starting from" price on its marketplace page, which Hyperbolic says is the best
 supplier rate, refreshed weekly. Vultr counts only when its plans API marks the plan `deploy_ondemand` with at least one
 location; on 2026-11-28 its H100 and B200 plans were preemptible-only, so they are `not-offered-on-demand`. Marketplace and RunPod `community` rows are not in the summary medians.
@@ -56,7 +59,8 @@ its pay-as-you-go price, and AWS p5 spot in us-east-1 was above on-demand; both 
 - `announced`: a future price the provider has published, with its start date in `effective_from`. It is
   described but never counted as current or in any median until the provider's page shows it as the price.
 - `held`: a number was parsed but failed a check: it was outside 0.50–40 USD/GPU-hr, or it moved more than 35% from
-  the last current value on an earlier day. No number is shown until a person checks the page.
+  the last current value on an earlier day. No number is shown until a person checks the page. Vast.ai marketplace
+  medians skip the 35% check (from method 0.5): they are held only when out of bounds or with fewer than 3 hosts.
 
 ## Files
 - `latest.csv` and `latest.json`: the newest check (the JSON adds per-GPU summaries for on-demand and spot: median,
