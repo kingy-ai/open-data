@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:30:22.456Z",
+  "generated_at": "2026-12-10T10:32:13.594Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -256,29 +256,29 @@
           "unit": "records"
         },
         "deadlines_tracked": {
-          "value": 438,
-          "as_of": "2026-12-08",
+          "value": 444,
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 208,
-          "as_of": "2026-12-08",
+          "value": 210,
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 201,
-          "as_of": "2026-12-08",
+          "value": 204,
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
-          "value": 29,
-          "as_of": "2026-12-08",
+          "value": 30,
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
@@ -286,25 +286,11 @@
         "next_deadlines": {
           "value": [
             {
-              "date": "2026-12-08",
-              "name": "gpt-chat-latest (version 2026-05-28)",
-              "provider": "Azure OpenAI",
-              "route": "Azure OpenAI, public cloud; deployment type not specified by the retirement schedule",
-              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-            },
-            {
-              "date": "2026-12-09",
-              "name": "Ministral-3B (version 1)",
-              "provider": "Azure AI Foundry",
-              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
-              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-            },
-            {
-              "date": "2026-12-09",
-              "name": "mistral-medium-2505 (version 1)",
-              "provider": "Azure AI Foundry",
-              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
-              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+              "date": "2026-12-11",
+              "name": "GPT-5",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
             },
             {
               "date": "2026-12-11",
@@ -314,20 +300,34 @@
               "url": "https://developers.openai.com/api/docs/deprecations"
             },
             {
-              "date": "2026-12-13",
-              "name": "gemini-live-2.5-flash-native-audio",
-              "provider": "Google Vertex AI",
-              "route": "Google Vertex AI / Gemini Enterprise Agent Platform, Google-managed model API",
-              "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions?hl=en"
+              "date": "2026-12-11",
+              "name": "GPT-5 nano",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-11",
+              "name": "GPT-5 pro",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-11",
+              "name": "o3",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
             }
           ],
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
         "deadline_providers": {
           "value": {
-            "OpenAI": 14,
+            "OpenAI": 19,
             "Anthropic": 22,
             "Google": 9,
             "xAI": 9,
@@ -336,9 +336,9 @@
             "Azure OpenAI": 94,
             "Azure AI Foundry": 110,
             "Amazon Bedrock": 63,
-            "Google Vertex AI": 62
+            "Google Vertex AI": 63
           },
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-10",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
