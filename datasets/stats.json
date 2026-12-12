@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:13:44.186Z",
+  "generated_at": "2026-12-12T10:37:47.013Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -257,28 +257,28 @@
         },
         "deadlines_tracked": {
           "value": 444,
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 210,
-          "as_of": "2026-12-11",
+          "value": 204,
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 204,
-          "as_of": "2026-12-11",
+          "value": 210,
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 30,
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
@@ -286,42 +286,42 @@
         "next_deadlines": {
           "value": [
             {
-              "date": "2026-12-11",
-              "name": "GPT-5",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
+              "date": "2026-12-13",
+              "name": "gemini-live-2.5-flash-native-audio",
+              "provider": "Google Vertex AI",
+              "route": "Google Vertex AI / Gemini Enterprise Agent Platform, Google-managed model API",
+              "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions?hl=en"
             },
             {
-              "date": "2026-12-11",
-              "name": "GPT-5 mini",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
+              "date": "2026-12-15",
+              "name": "DeepSeek-V4-Pro-0813 (version 2026-08-13)",
+              "provider": "Azure AI Foundry",
+              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
+              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
             },
             {
-              "date": "2026-12-11",
-              "name": "GPT-5 nano",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
+              "date": "2026-12-15",
+              "name": "Gemini 4 Argon redirects to Gemini 4 Carbon on December 15",
+              "provider": "Google",
+              "route": "Gemini Developer API and Google AI Studio",
+              "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models"
             },
             {
-              "date": "2026-12-11",
-              "name": "GPT-5 pro",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
+              "date": "2026-12-18",
+              "name": "Gemini 3.1 Flash TTS Preview",
+              "provider": "Google",
+              "route": "Gemini API: gemini-3.1-flash-tts-preview",
+              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
             },
             {
-              "date": "2026-12-11",
-              "name": "o3",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
+              "date": "2026-12-31",
+              "name": "Codestral",
+              "provider": "Mistral",
+              "route": "Mistral Serverless API",
+              "url": "https://docs.mistral.ai/models#deprecated"
             }
           ],
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 63,
             "Google Vertex AI": 63
           },
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-12",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
