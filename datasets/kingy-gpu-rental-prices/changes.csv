@@ -54,3 +54,6 @@ snapshot_date,provider,gpu,sku,pricing_type,previous_usd_per_gpu_hour,previous_s
 2026-12-11,Vast.ai,H200,H200 (marketplace median),marketplace,5.2776,2026-12-10,6.5805,24.69,https://vast.ai/pricing
 2026-12-11,Vast.ai,B200,B200 (marketplace median),marketplace,8.4383,2026-12-10,8.1263,-3.7,https://vast.ai/pricing
 2026-12-11,Vast.ai,B300,B300 (marketplace median),marketplace,10.4032,2026-12-10,11.5005,10.55,https://vast.ai/pricing
+2026-12-12,Vast.ai,H100,H100 SXM (marketplace median),marketplace,2.1611,2026-12-11,2.4022,11.16,https://vast.ai/pricing
+2026-12-12,Vast.ai,H200,H200 (marketplace median),marketplace,6.5805,2026-12-11,4.8048,-26.98,https://vast.ai/pricing
+2026-12-12,Vast.ai,B300,B300 (marketplace median),marketplace,11.5005,2026-12-11,11.501,0.0,https://vast.ai/pricing
