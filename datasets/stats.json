@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:38:12.306Z",
+  "generated_at": "2026-12-15T22:08:37.475Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -256,14 +256,14 @@
           "unit": "records"
         },
         "deadlines_tracked": {
-          "value": 461,
+          "value": 488,
           "as_of": "2026-12-15",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 220,
+          "value": 246,
           "as_of": "2026-12-15",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
@@ -277,7 +277,7 @@
           "unit": "records"
         },
         "deadlines_undated": {
-          "value": 30,
+          "value": 31,
           "as_of": "2026-12-15",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
@@ -294,10 +294,24 @@
             },
             {
               "date": "2026-12-15",
+              "name": "Lyria RealTime (experimental)",
+              "provider": "Google",
+              "route": "Gemini API: lyria-realtime-exp",
+              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-15",
               "name": "Gemini 4 Argon redirects to Gemini 4 Carbon on December 15",
               "provider": "Google",
               "route": "Gemini Developer API and Google AI Studio",
               "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models"
+            },
+            {
+              "date": "2026-12-15",
+              "name": "OpenAI self-serve fine-tuning API and dashboard",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
             },
             {
               "date": "2026-12-18",
@@ -305,20 +319,6 @@
               "provider": "Google",
               "route": "Gemini API: gemini-3.1-flash-tts-preview",
               "url": "https://ai.google.dev/gemini-api/docs/deprecations"
-            },
-            {
-              "date": "2026-12-31",
-              "name": "Codestral",
-              "provider": "Mistral",
-              "route": "Mistral Serverless API",
-              "url": "https://docs.mistral.ai/models#deprecated"
-            },
-            {
-              "date": "2027-01-05",
-              "name": "FLUX-1.1-pro (version 1)",
-              "provider": "Azure AI Foundry",
-              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
-              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
             }
           ],
           "as_of": "2026-12-15",
@@ -327,16 +327,16 @@
         },
         "deadline_providers": {
           "value": {
-            "OpenAI": 36,
-            "Anthropic": 22,
-            "Google": 9,
+            "OpenAI": 39,
+            "Anthropic": 23,
+            "Google": 15,
             "xAI": 9,
             "Mistral": 50,
             "DeepSeek": 5,
             "Azure OpenAI": 94,
             "Azure AI Foundry": 110,
-            "Amazon Bedrock": 63,
-            "Google Vertex AI": 63
+            "Amazon Bedrock": 79,
+            "Google Vertex AI": 64
           },
           "as_of": "2026-12-15",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
