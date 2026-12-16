@@ -2,6 +2,10 @@
 
 One entry per monthly release. Counts come from the export of that run.
 
+## Scoreboard correction · v2-js0.3-2026-12-16-r1
+
+[Release notes](datasets/kingy-local-ai-scoreboard/RELEASE.md) cover the December 11 grading change and nine added configurations. The December 7 edition is archived.
+
 ## 2026-12 (2026-12-02)
 
 - Price Index: 36 editions, 666 price rows

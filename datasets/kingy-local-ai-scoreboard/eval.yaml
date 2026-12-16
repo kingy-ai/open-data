@@ -1,3 +1,4 @@
+# December 11 grading correction applies to the Lucy results. December 4 laptop comparisons are separate.
 # Community Evals definition for the Kingy Local AI Scoreboard.
 # 2026-12-05: job set 0.3 tasks added (current); job set 0.2 kept as an archive; config now points at the jobs tables.
 # Previous version: eval.before-set03-20261205.yaml (and eval.before-v03.yaml before that).
@@ -41,7 +42,7 @@ tasks:
     split: train
 
   # The nine counted jobs, one score each.
-  - id: set03_landing      # Landing page, 17 hidden checks
+  - id: set03_landing      # Landing page, 16 hidden checks
     config: jobs
     split: train
   - id: set03_tracker      # Budget tracker, 47 hidden checks
@@ -59,7 +60,7 @@ tasks:
   - id: set03_longdoc      # Long report questions, 16 hidden checks
     config: jobs
     split: train
-  - id: set03_tools        # Find facts in 37 files, 18 hidden checks
+  - id: set03_tools        # Find facts in 37 files, 17 hidden checks
     config: jobs
     split: train
   - id: set03_motion       # Animated title, 19 hidden checks

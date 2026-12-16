@@ -3,7 +3,7 @@
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, Kingy Local AI Scoreboard, https://kingy.ai/local-ai-scoreboard/",
  "tracker": "https://kingy.ai/local-ai-scoreboard/",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-14",
  "version": "Scoreboard v2, job set 0.3",
  "fields": {
   "cloud.csv": {
@@ -13,13 +13,17 @@
    "score": "average of the nine job scores, as for the home rows",
    "job_<id>": "job score: share of hidden checks passed, averaged over three runs",
    "cost_all_27_runs_usd": "OpenRouter's own charge for all 27 runs, tool steps included",
-   "runs_no_file_reply_limit": "runs where the model used the whole 32,768-token reply limit thinking and returned no file (they count, as for every model)"
+   "runs_no_file_reply_limit": "runs where the model used the whole 32,768-token reply limit thinking and returned no file (they count, as for every model)",
+   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
+   "job_set / source_url": "Job set 0.3 and source Scoreboard URL."
   },
   "cloud_runs.csv": {
    "model / openrouter_id": "as in cloud.csv",
    "job / job_id / job_version": "as in jobs.csv",
    "run": "1 to 3",
-   "checks_passed / checks_total / run_score": "as in runs.csv"
+   "checks_passed / checks_total / run_score": "as in runs.csv",
+   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
+   "job_set": "Job set 0.3."
   },
   "scores.csv": {
    "job_set": "always 0.3 in this file (job set 0.2 is in job-set-0.2/)",
@@ -30,12 +34,12 @@
    "machine_id": "stable Kingy id for the machine",
    "chip": "processor or graphics card",
    "memory": "memory available to the model",
-   "rented": "yes when the card was rented by the hour (RunPod); no for the Lucy AI Studio and the Mac mini",
+   "rented": "yes for rented cards, no for owned or supplied machines",
    "llama_cpp_build": "llama.cpp build, release or commit",
    "compression": "quantisation of the GGUF file",
    "file_size_gb": "file size in GB (1 GB = 1,000,000,000 bytes; all parts together for a model split into parts)",
    "file_sha256_first12": "first 12 characters of the file SHA-256 (for a model split into parts, the first part)",
-   "thinking": "thinking setting (the maker default)",
+   "thinking": "Thinking or reasoning setting for the specified configuration.",
    "reply_length_limit_tokens": "length limit per reply",
    "tested": "date range of the runs (UTC)",
    "score": "THE SCORE: average of the nine job scores, 0 to 100",
@@ -49,26 +53,36 @@
    "source_url": "the page to cite",
    "hf_repo": "Hugging Face repo the exact file came from; empty when the file is not on Hugging Face (an Ollama download) or its repo could not be confirmed",
    "hf_file": "path of the file in that repo (for a model split into parts, the first part; the other parts sit next to it in the same folder)",
-   "hf_revision": "full commit id of a repo revision that holds this exact file (matched by SHA-256); the file may since have been replaced on the repo's main branch"
+   "hf_revision": "full commit id of a repo revision that holds this exact file (matched by SHA-256); the file may since have been replaced on the repo's main branch",
+   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
+   "second_file_sha256_first12": "Second GGUF part SHA-256 prefix where applicable.",
+   "total_run_seconds": "December 4 pair only. Total elapsed seconds over 27 trials including tools, repairs and grading. writing_time_hours is blank on these two rows."
   },
   "runs.csv": {
    "job_set / model / model_id / machine / machine_id": "as in scores.csv",
    "job / job_id / job_version": "as in jobs.csv",
    "run": "1 to 3",
    "checks_passed": "hidden checks passed in that run",
-   "checks_total": "hidden checks in that job version",
-   "run_score": "checks_passed / checks_total x 100"
+   "checks_total": "Checks for that job and grading edition. Use this denominator for this run.",
+   "run_score": "checks_passed / checks_total x 100",
+   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date."
   },
   "jobs.csv": {
    "job_set / job_id / job / group": "job id, name and kind (Build, Think, Create)",
-   "job_version": "version of the job and its checks",
+   "job_version": "Version of the task. Use grading_edition to identify the checks.",
    "what_the_model_does": "the brief, in short",
-   "hidden_checks": "number of automatic checks",
+   "hidden_checks": "Checks for the December 11 grading rules.",
    "counted_in_score": "all nine count on job set 0.3",
-   "best_to_worst_gap / normal_swing_between_runs / tells_the_lucy_files_apart": "whether the gap across the Lucy files is at least 10 points and at least twice the normal swing between a model's own runs"
+   "best_to_worst_gap / normal_swing_between_runs / tells_the_lucy_files_apart": "whether the gap across the Lucy files is at least 10 points and at least twice the normal swing between a model's own runs",
+   "dec4_laptop_hidden_checks": "Checks for the December 4 head-to-head only."
   },
   "blender.csv": {
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
+ },
+ "edition": "v2-js0.3-2026-12-16-r1",
+ "grading_editions": {
+  "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
+  "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks."
  }
 }
