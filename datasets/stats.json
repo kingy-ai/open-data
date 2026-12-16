@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:08:37.475Z",
+  "generated_at": "2026-12-16T19:41:26.716Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -257,28 +257,28 @@
         },
         "deadlines_tracked": {
           "value": 488,
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 246,
-          "as_of": "2026-12-15",
+          "value": 242,
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 211,
-          "as_of": "2026-12-15",
+          "value": 215,
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 31,
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
@@ -286,42 +286,42 @@
         "next_deadlines": {
           "value": [
             {
-              "date": "2026-12-15",
-              "name": "DeepSeek-V4-Pro-0813 (version 2026-08-13)",
-              "provider": "Azure AI Foundry",
-              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
-              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-            },
-            {
-              "date": "2026-12-15",
-              "name": "Lyria RealTime (experimental)",
-              "provider": "Google",
-              "route": "Gemini API: lyria-realtime-exp",
-              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
-            },
-            {
-              "date": "2026-12-15",
-              "name": "Gemini 4 Argon redirects to Gemini 4 Carbon on December 15",
-              "provider": "Google",
-              "route": "Gemini Developer API and Google AI Studio",
-              "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models"
-            },
-            {
-              "date": "2026-12-15",
-              "name": "OpenAI self-serve fine-tuning API and dashboard",
-              "provider": "OpenAI",
-              "route": "OpenAI direct API",
-              "url": "https://developers.openai.com/api/docs/deprecations"
-            },
-            {
               "date": "2026-12-18",
               "name": "Gemini 3.1 Flash TTS Preview",
               "provider": "Google",
               "route": "Gemini API: gemini-3.1-flash-tts-preview",
               "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-18",
+              "name": "Gemini 2.5 Flash Preview TTS",
+              "provider": "Google",
+              "route": "Gemini API: gemini-2.5-flash-preview-tts",
+              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-18",
+              "name": "Gemini 2.5 Pro Preview TTS",
+              "provider": "Google",
+              "route": "Gemini API: gemini-2.5-pro-preview-tts",
+              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+            },
+            {
+              "date": "2026-12-31",
+              "name": "Codestral",
+              "provider": "Mistral",
+              "route": "Mistral Serverless API",
+              "url": "https://docs.mistral.ai/models#deprecated"
+            },
+            {
+              "date": "2027-01-05",
+              "name": "FLUX-1.1-pro (version 1)",
+              "provider": "Azure AI Foundry",
+              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
+              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
             }
           ],
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 79,
             "Google Vertex AI": 64
           },
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
