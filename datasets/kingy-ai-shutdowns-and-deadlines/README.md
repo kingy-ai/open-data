@@ -4,11 +4,11 @@ Part of [Kingy Open AI Data](https://kingy.ai/data/).
 
 ## Current lifecycle snapshot
 
-Exported 2026-12-16T19:41:26.716Z. Catalog **2026-12-15.review.v1**; records changed 2026-12-15T05:02:03.000Z.
+Exported 2026-12-17T14:29:25.036Z. Catalog **2026-12-15.review.v1**; records changed 2026-12-15T05:02:03.000Z.
 
 - Shutdowns: 25 retained product/model/plan facts (separate Facts API catalog; original snapshot unchanged).
 - Deadlines: **488 notices: 457 dated and 31 undated**, across 10 provider/route choices.
-- Source: [AI Deadlines catalog](https://kingy.ai/wp-json/kingy-deadlines/v1/catalog); response SHA-256: `d0ae89a30fa4e69a53075d0b6db37512dca2b052b389234546aac94c3a4674e3`.
+- Source: [AI Deadlines catalog](https://kingy.ai/wp-json/kingy-deadlines/v1/catalog); response SHA-256: `5a6e92d525df80825e7558b3becfbf388ad9cd494ac8d256b4b1e5ce51b15f15`.
 
 ## Scope and dates
 
