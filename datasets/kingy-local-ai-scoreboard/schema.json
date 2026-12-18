@@ -35,7 +35,7 @@
    "chip": "processor or graphics card",
    "memory": "memory available to the model",
    "rented": "yes for rented cards, no for owned or supplied machines",
-   "llama_cpp_build": "llama.cpp build, release or commit",
+   "llama_cpp_build": "Original llama.cpp identifier for compatibility. Blank for other engines.",
    "compression": "quantisation of the GGUF file",
    "file_size_gb": "file size in GB (1 GB = 1,000,000,000 bytes; all parts together for a model split into parts)",
    "file_sha256_first12": "first 12 characters of the file SHA-256 (for a model split into parts, the first part)",
@@ -56,7 +56,10 @@
    "hf_revision": "full commit id of a repo revision that holds this exact file (matched by SHA-256); the file may since have been replaced on the repo's main branch",
    "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
    "second_file_sha256_first12": "Second GGUF part SHA-256 prefix where applicable.",
-   "total_run_seconds": "December 4 pair only. Total elapsed seconds over 27 trials including tools, repairs and grading. writing_time_hours is blank on these two rows."
+   "total_run_seconds": "December 4 pair only. Total elapsed seconds over 27 trials including tools, repairs and grading. writing_time_hours is blank on these two rows.",
+   "engine_name": "Software running the model. Independent of the model file distributor.",
+   "engine_version": "Exact recorded version, build number, release tag or commit. Read as text.",
+   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources."
   },
   "runs.csv": {
    "job_set / model / model_id / machine / machine_id": "as in scores.csv",
@@ -65,7 +68,10 @@
    "checks_passed": "hidden checks passed in that run",
    "checks_total": "Checks for that job and grading edition. Use this denominator for this run.",
    "run_score": "checks_passed / checks_total x 100",
-   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date."
+   "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
+   "engine_name": "Software running the model. Independent of the model file distributor.",
+   "engine_version": "Exact recorded version, build number, release tag or commit. Read as text.",
+   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources."
   },
   "jobs.csv": {
    "job_set / job_id / job / group": "job id, name and kind (Build, Think, Create)",
@@ -80,9 +86,17 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-16-r1",
+ "edition": "v2-js0.3-2026-12-18-r1",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks."
+ },
+ "engine_sources": {
+  "server_record": "Saved server configuration or versioned executable path",
+  "server_path_audit": "Server path matched to the historical build audit",
+  "version_log": "Version log matched to the model test",
+  "launch_script": "Version in the launch script only",
+  "test_receipt": "Recorded runner in the December 4 laptop test",
+  "server_capture": "Matching server versions before and after the run batch"
  }
 }

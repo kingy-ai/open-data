@@ -1,10 +1,24 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-16-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-18-r1` · CC BY 4.0
 
 Kingy measured these results from November 14 to December 7, 2026 UTC. This edition matches the Scoreboard updated December 14. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
-## What changed
+## Engine versions
+
+The `scores.csv` and `runs.csv` files and their JSON equivalents now include `engine_name`, `engine_version` and `engine_source`. Scores, grading rules and measurements are unchanged from the December 16 edition.
+
+Each historical run inherits the version recorded for its test setup. Five gaming laptop setups rely on launch scripts. A versioned path identifies the intended build but cannot prove which binary ran on every trial. Compare the engine name and version alongside the model file and hardware. If versions differ, hardware alone may not explain a gap.
+
+| Source | How Kingy identified the version |
+|---|---|
+|`server_record`|Saved server configuration or versioned executable path|
+|`server_path_audit`|Server path matched to the historical build audit|
+|`version_log`|Version log matched to the model test|
+|`launch_script`|Version in the launch script only|
+|`test_receipt`|Recorded runner in the December 4 laptop test|
+
+## Earlier grading correction
 
 The [December 11 correction](https://kingy.ai/corrections/#local-ai-scoreboard-rescore-2026-12-11) removed two checks that the instructions did not ask for. The landing page now has 16 checks instead of 17. File search has 17 instead of 18. Kingy used the saved work and made no new model calls for this correction.
 
@@ -24,25 +38,25 @@ Keep the December 4 pair separate. Both used the original 17 landing page and 18
 
 Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop and the two Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Curtis Pyke picks the best creative results without knowing which model made them.
 
-| Model | Score | Group | Model file | Writing time | Tokens a second |
-|---|---:|---|---|---:|---:|
-| Inkling 2 Mini | 98.7 | Top group (tied) | UD-Q4_K_M (4-bit), 16.6 GB | 8.1 h | 19.2 |
-| gpt-oss-120b | 97.4 | Top group (tied) | MXFP4 experts (file named F16), 65.4 GB | 1.0 h | 33.8 |
-| Qwen3.8 27B (2-bit) | 96.3 | Top group (tied) | UD-IQ2_S (2-bit), 8.4 GB | 13.8 h | 18.8 |
-| Qwen4 35B A3B | 95.3 | Top group (tied) | UD-Q4_K_M (4-bit), 35.2 GB | 3.2 h | 45.4 |
-| Flint 40B A2.5B | 93.7 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.4 h | 53.6 |
-| Gemma 4 31B | 92.5 | Top group (tied) | Q4_K_M (4-bit), 18.7 GB | 1.3 h | 10.5 |
-| Qwen3.8 27B (3-bit) | 91.7 | Top group (tied) | UD-Q3_K_XL (3-bit), 13.1 GB | 18.2 h | 14.2 |
-| gpt-oss-20b | 88.1 | Top group (tied) | MXFP4, 12.1 GB | 0.7 h | 60.1 |
-| Gemma 4 26B A4B | 87.4 | Group 2 | Q4_K_M (4-bit), 16.8 GB | 0.7 h | 51.8 |
-| Qwen3.8 27B (4-bit) | 87.2 | Group 2 | UD-Q4_K_M (4-bit), 16.5 GB | 25.7 h | 12.1 |
-| Ternary Bonsai 2.5 27B | 86.7 | Group 2 | Q2_0 (ternary), 7.7 GB | 11.8 h | 20.9 |
-| Qwen3.8 27B (5-bit) | 86.2 | Group 2 | UD-Q5_K_M (5-bit), 19.8 GB | 27.8 h | 10.3 |
-| Qwen3.6 35B A3B | 85.7 | Group 2 | Q4_K_M (4-bit, Ollama file), 21.7 GB | 1.4 h | 62.0 |
-| LFM2.5 24B A2B | 76.0 | Group 3 | Q4_K_M (4-bit), 14.5 GB | 1.4 h | 96.7 |
-| Nemotron 3.5 Bolt E4B | 72.7 | Group 3 | Q4_K_M (4-bit), 6.2 GB | 1.1 h | 51.3 |
-| Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 |
-| Qwen3 4B | 51.9 | Group 4 | Q4_K_M (4-bit), 2.5 GB | 1.8 h | 52.9 |
+| Model | Score | Group | Model file | Writing time | Tokens a second | Engine version |
+|---|---:|---|---|---:|---:|---|
+| Inkling 2 Mini | 98.7 | Top group (tied) | UD-Q4_K_M (4-bit), 16.6 GB | 8.1 h | 19.2 | llama.cpp b12611 |
+| gpt-oss-120b | 97.4 | Top group (tied) | MXFP4 experts (file named F16), 65.4 GB | 1.0 h | 33.8 | llama.cpp build 11538 |
+| Qwen3.8 27B (2-bit) | 96.3 | Top group (tied) | UD-IQ2_S (2-bit), 8.4 GB | 13.8 h | 18.8 | llama.cpp build 11538 |
+| Qwen4 35B A3B | 95.3 | Top group (tied) | UD-Q4_K_M (4-bit), 35.2 GB | 3.2 h | 45.4 | llama.cpp commit 74e7f44 |
+| Flint 40B A2.5B | 93.7 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.4 h | 53.6 | llama.cpp build 12458 |
+| Gemma 4 31B | 92.5 | Top group (tied) | Q4_K_M (4-bit), 18.7 GB | 1.3 h | 10.5 | llama.cpp build 11538 |
+| Qwen3.8 27B (3-bit) | 91.7 | Top group (tied) | UD-Q3_K_XL (3-bit), 13.1 GB | 18.2 h | 14.2 | llama.cpp build 11538 |
+| gpt-oss-20b | 88.1 | Top group (tied) | MXFP4, 12.1 GB | 0.7 h | 60.1 | llama.cpp build 11538 |
+| Gemma 4 26B A4B | 87.4 | Group 2 | Q4_K_M (4-bit), 16.8 GB | 0.7 h | 51.8 | llama.cpp build 11538 |
+| Qwen3.8 27B (4-bit) | 87.2 | Group 2 | UD-Q4_K_M (4-bit), 16.5 GB | 25.7 h | 12.1 | llama.cpp build 11538 |
+| Ternary Bonsai 2.5 27B | 86.7 | Group 2 | Q2_0 (ternary), 7.7 GB | 11.8 h | 20.9 | llama.cpp b12611 |
+| Qwen3.8 27B (5-bit) | 86.2 | Group 2 | UD-Q5_K_M (5-bit), 19.8 GB | 27.8 h | 10.3 | llama.cpp build 11538 |
+| Qwen3.6 35B A3B | 85.7 | Group 2 | Q4_K_M (4-bit, Ollama file), 21.7 GB | 1.4 h | 62.0 | llama.cpp build 11538 |
+| LFM2.5 24B A2B | 76.0 | Group 3 | Q4_K_M (4-bit), 14.5 GB | 1.4 h | 96.7 | llama.cpp build 11538 |
+| Nemotron 3.5 Bolt E4B | 72.7 | Group 3 | Q4_K_M (4-bit), 6.2 GB | 1.1 h | 51.3 | llama.cpp build 11538 |
+| Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
+| Qwen3 4B | 51.9 | Group 4 | Q4_K_M (4-bit), 2.5 GB | 1.8 h | 52.9 | llama.cpp build 11538 |
 
 The top eight are tied. The tie line is 11.1 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
 
@@ -79,7 +93,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - No single winner. The top eight are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458; Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the main gaming laptop runs used b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458; Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all four main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 on the Lucy, and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).
@@ -119,7 +133,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `chip` — processor or graphics card
 - `memory` — memory available to the model
 - `rented` — yes for rented cards, no for owned or supplied machines
-- `llama_cpp_build` — llama.cpp build, release or commit
+- `llama_cpp_build` — Original llama.cpp identifier for compatibility. Blank for other engines.
 - `compression` — quantisation of the GGUF file
 - `file_size_gb` — file size in GB (1 GB = 1,000,000,000 bytes; all parts together for a model split into parts)
 - `file_sha256_first12` — first 12 characters of the file SHA-256 (for a model split into parts, the first part)
@@ -141,6 +155,9 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `grading_edition` — Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.
 - `second_file_sha256_first12` — Second GGUF part SHA-256 prefix where applicable.
 - `total_run_seconds` — December 4 pair only. Total elapsed seconds over 27 trials including tools, repairs and grading. writing_time_hours is blank on these two rows.
+- `engine_name` — Software running the model. Independent of the model file distributor.
+- `engine_version` — Exact recorded version, build number, release tag or commit. Read as text.
+- `engine_source` — Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.
 
 ### runs.csv
 
@@ -151,6 +168,9 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `checks_total` — Checks for that job and grading edition. Use this denominator for this run.
 - `run_score` — checks_passed / checks_total x 100
 - `grading_edition` — Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.
+- `engine_name` — Software running the model. Independent of the model file distributor.
+- `engine_version` — Exact recorded version, build number, release tag or commit. Read as text.
+- `engine_source` — Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.
 
 ### jobs.csv
 
