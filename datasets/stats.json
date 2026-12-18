@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:29:25.036Z",
+  "generated_at": "2026-12-18T14:24:01.547Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
   "sections": {
@@ -257,55 +257,34 @@
         },
         "deadlines_tracked": {
           "value": 488,
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
           "value": 242,
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
           "value": 215,
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 31,
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
         },
         "next_deadlines": {
           "value": [
-            {
-              "date": "2026-12-18",
-              "name": "Gemini 3.1 Flash TTS Preview",
-              "provider": "Google",
-              "route": "Gemini API: gemini-3.1-flash-tts-preview",
-              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
-            },
-            {
-              "date": "2026-12-18",
-              "name": "Gemini 2.5 Flash Preview TTS",
-              "provider": "Google",
-              "route": "Gemini API: gemini-2.5-flash-preview-tts",
-              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
-            },
-            {
-              "date": "2026-12-18",
-              "name": "Gemini 2.5 Pro Preview TTS",
-              "provider": "Google",
-              "route": "Gemini API: gemini-2.5-pro-preview-tts",
-              "url": "https://ai.google.dev/gemini-api/docs/deprecations"
-            },
             {
               "date": "2026-12-31",
               "name": "Codestral",
@@ -319,9 +298,30 @@
               "provider": "Azure AI Foundry",
               "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
               "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+            },
+            {
+              "date": "2027-01-05",
+              "name": "FLUX.1-Kontext-pro (version 1)",
+              "provider": "Azure AI Foundry",
+              "route": "Azure AI Foundry, public cloud; deployment type not specified by the retirement schedule",
+              "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+            },
+            {
+              "date": "2027-01-06",
+              "name": "OpenAI text-to-speech models",
+              "provider": "OpenAI",
+              "route": "API: tts-1, tts-1-hd, gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "date": "2027-01-08",
+              "name": "Claude Opus 4.1",
+              "provider": "Amazon Bedrock",
+              "route": "Amazon Bedrock, regions: us-east-1, us-east-2, us-west-2",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
             }
           ],
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 79,
             "Google Vertex AI": 64
           },
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
