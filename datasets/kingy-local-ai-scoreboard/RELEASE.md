@@ -1,8 +1,14 @@
-# v2-js0.3-2026-12-18-r1
+# v2-js0.3-2026-12-20-r1
 
-## Engine metadata
+## December 20 file-search correction
 
-Compared with the December 16 edition, this release adds `engine_name`, `engine_version` and `engine_source` to 56 local and rented results and their 1,512 runs in CSV and JSON. Existing columns stay in order, including `llama_cpp_build`. Historical versions come from the test setup. The data dictionary identifies the evidence for each setup. All scores, timings, cloud data and archived files are unchanged.
+The grader now accepts a labelled service total following the week range and a zero-padded opening time with the correct effective date. The search task still has 17 counted checks. We checked the saved results of all 240 file searches in the December 11 group. Two run scores change, both for gpt-oss-20b MXFP4 on the 24 GB M6 Mac mini (Thinking · Medium requested). Runs 1 and 3 rise from 14 to 15 and 15 to 16 out of 17. The job rises from 90.2 to 94.1 and the nine-job score from 90.6 to 91.0. The folder contained 38 files. The separate December 4 laptop comparison retains its original rules and scores. No new generation, timing change or change to the tie line.
+
+The grading date identifies the common rules used to review the 80 configurations. Existing measurement dates stay intact. The previous release is v2-js0.3-2026-12-18-r1.
+
+## December 18 engine metadata
+
+Compared with the December 16 edition, the December 18 release added `engine_name`, `engine_version` and `engine_source` to 56 local and rented results and their 1,512 runs in CSV and JSON. Existing columns stay in order, including `llama_cpp_build`. Historical versions come from the test setup. The data dictionary identifies the evidence for each setup. That release preserved all scores, timings, cloud data and archived files.
 
 ## December 16 grading update
 

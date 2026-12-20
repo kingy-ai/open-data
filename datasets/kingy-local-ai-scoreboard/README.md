@@ -1,12 +1,18 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-18-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-20-r1` · CC BY 4.0
 
-Kingy measured these results from November 14 to December 7, 2026 UTC. This edition matches the Scoreboard updated December 14. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 7, 2026 UTC. This reanalysis uses the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
-## Engine versions
+## December 20 file-search correction
 
-The `scores.csv` and `runs.csv` files and their JSON equivalents now include `engine_name`, `engine_version` and `engine_source`. Scores, grading rules and measurements are unchanged from the December 16 edition.
+The grader now accepts a labelled service total following the week range and a zero-padded opening time with the correct effective date. The search task still has 17 counted checks. We checked the saved results of all 240 file searches in the December 11 group. Two run scores change, both for gpt-oss-20b MXFP4 on the 24 GB M6 Mac mini (Thinking · Medium requested). Runs 1 and 3 rise from 14 to 15 and 15 to 16 out of 17. The job rises from 90.2 to 94.1 and the nine-job score from 90.6 to 91.0. The folder contained 38 files. The separate December 4 laptop comparison retains its original rules and scores. No new generation, timing change or change to the tie line.
+
+The grading date identifies the common rules used to review the 80 configurations. Existing measurement dates stay intact. The previous release is v2-js0.3-2026-12-18-r1.
+
+## December 18 engine versions
+
+The `scores.csv` and `runs.csv` files and their JSON equivalents now include `engine_name`, `engine_version` and `engine_source`. The December 18 edition preserved December 16 scores, rules and measurements.
 
 Each historical run inherits the version recorded for its test setup. Five gaming laptop setups rely on launch scripts. A versioned path identifies the intended build but cannot prove which binary ran on every trial. Compare the engine name and version alongside the model file and hardware. If versions differ, hardware alone may not explain a gap.
 
@@ -28,8 +34,8 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-11 | Lucy, four rented cards, two Mac minis, five gaming laptop configurations and two MacBook Pro configurations | 54 | 1,458 |
-| 2026-12-11 | Cloud models | 26 | 702 |
+| 2026-12-20 | Lucy, four rented cards, two Mac minis, five gaming laptop configurations and two MacBook Pro configurations | 54 | 1,458 |
+| 2026-12-20 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
 Keep the December 4 pair separate. Both used the original 17 landing page and 18 file search checks, a 32,768-token context, 4,096 tokens per reply and thinking off. The 85.0 and 60.4 scores describe this head-to-head. It has its own elapsed time measure.
@@ -177,7 +183,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `job_set / job_id / job / group` — job id, name and kind (Build, Think, Create)
 - `job_version` — Version of the task. Use grading_edition to identify the checks.
 - `what_the_model_does` — the brief, in short
-- `hidden_checks` — Checks for the December 11 grading rules.
+- `hidden_checks` — Checks retained under the December 11 rules and December 20 correction.
 - `counted_in_score` — all nine count on job set 0.3
 - `best_to_worst_gap / normal_swing_between_runs / tells_the_lucy_files_apart` — whether the gap across the Lucy files is at least 10 points and at least twice the normal swing between a model's own runs
 - `dec4_laptop_hidden_checks` — Checks for the December 4 head-to-head only.
