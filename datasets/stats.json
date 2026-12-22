@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T23:41:42.001Z",
+  "generated_at": "2026-12-22T07:48:27+00:00",
   "licence": "CC BY 4.0",
-  "cite": "Kingy AI, https://kingy.ai/ai-by-the-numbers/",
+  "cite": "Kingy AI, https://kingy.ai/data/",
   "sections": {
     "prices": {
       "title": "AI prices",
@@ -105,8 +105,8 @@
       "tracker": "https://kingy.ai/ai-launches/",
       "figures": {
         "records": {
-          "value": 395,
-          "as_of": "2026-12-02",
+          "value": 397,
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Launch records on the tracker.",
           "unit": "records"
@@ -159,17 +159,17 @@
             },
             {
               "month": "2026-12",
-              "launches": 0
+              "launches": 2
             }
           ],
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per month by launch_date (falling back to the record's publish date).",
           "unit": "records per month"
         },
         "last_30_days": {
-          "value": 11,
-          "as_of": "2026-12-02",
+          "value": 2,
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records with a launch_date in the last 30 days.",
           "unit": "records"
@@ -178,18 +178,18 @@
           "value": {
             "Major Update": 119,
             "New Product": 92,
-            "Model Release": 85,
+            "Model Release": 87,
             "Open-Source Release": 31,
             "Funding": 9
           },
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per launch type (a record can carry several).",
           "unit": "records"
         },
         "top_companies": {
           "value": {
-            "OpenAI": 70,
+            "OpenAI": 72,
             "Google": 31,
             "Anthropic": 31,
             "GitHub": 31,
@@ -200,23 +200,23 @@
             "Amazon Web Services": 8,
             "Meta": 8
           },
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Companies with the most tracked records.",
           "unit": "records"
         },
         "open_weight_share": {
-          "value": 16.7,
-          "as_of": "2026-12-02",
+          "value": 17.1,
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Share of records whose open_source_or_open_weight field says yes.",
           "unit": "%"
         },
         "days_since_last_launch": {
-          "value": 12,
-          "as_of": "2026-12-02",
+          "value": 11,
+          "as_of": "2026-12-22",
           "source_url": "https://kingy.ai/ai-launches/",
-          "how": "Days since the most recent launch_date (2026-11-20).",
+          "how": "Days since the most recent launch_date (2026-12-11).",
           "unit": "days"
         }
       }
@@ -350,33 +350,33 @@
       "tracker": "https://kingy.ai/mcp",
       "figures": {
         "prices_records": {
-          "value": 158,
-          "as_of": "2026-12-02T14:13:32+00:00",
+          "value": 176,
+          "as_of": "2026-12-22T07:44:36+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/prices",
-          "how": "Records the Kingy Facts API returns for API prices; 'current' price rows are re-verified within six hours.",
+          "how": "All API price records returned, including held rows. See prices_by_state for availability.",
           "unit": "records"
         },
         "prices_by_state": {
           "value": {
-            "current": 137,
-            "held": 21,
+            "current": 160,
+            "held": 16,
             "expired": 0
           },
-          "as_of": "2026-12-02T14:13:32+00:00",
+          "as_of": "2026-12-22T07:44:36+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/prices",
           "how": "Rows per verification state (current / held / …).",
           "unit": "rows"
         },
         "plans_records": {
           "value": 14,
-          "as_of": "2026-12-02T14:13:32+00:00",
+          "as_of": "2026-12-22T07:46:52+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/plans",
           "how": "Records the Kingy Facts API returns for subscription plans; 'current' price rows are re-verified within six hours.",
           "unit": "records"
         },
         "limits_records": {
           "value": 18,
-          "as_of": "2026-12-02T14:13:32+00:00",
+          "as_of": "2026-12-22T07:46:52+00:00",
           "source_url": "https://kingy.ai/wp-json/kingy-facts/v1/limits",
           "how": "Records the Kingy Facts API returns for usage limits; 'current' price rows are re-verified within six hours.",
           "unit": "records"

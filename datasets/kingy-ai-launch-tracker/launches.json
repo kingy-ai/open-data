@@ -1,10 +1,92 @@
 {
- "as_of": "2026-12-02",
- "exported_at": "2026-12-02T14:13:32+00:00",
+ "as_of": "2026-12-22",
+ "exported_at": "2026-12-22T07:45:57+00:00",
  "licence": "CC BY 4.0",
  "cite": "Kingy AI, https://kingy.ai/ai-launches/",
- "count": 395,
+ "count": 397,
  "records": [
+  {
+   "id": 940998,
+   "slug": "gpt-6-3-astra-2026-12-11",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/gpt-6-3-astra-2026-12-11/",
+   "title": "GPT-6.3 Astra",
+   "published_at": "2026-12-13T02:14:10Z",
+   "modified_at": "2026-12-13T02:14:10Z",
+   "company": "OpenAI",
+   "launch_date": "2026-12-11",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "Foundation Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case"
+   ],
+   "official_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": null,
+   "pricing": "Standard API rates per million text tokens are US$8 input, US$0.40 cached input and US$40 output. Above 272,000 input tokens, the entire request costs US$16, US$0.80 and US$60 per million respectively. Cache writes cost extra.",
+   "what_launched": "OpenAI began rolling out GPT-6.3 Astra in ChatGPT and Codex on December 11, 2026, for eligible Plus, Pro, Business, Edu and Enterprise users. Developers can request gpt-6.3-astra through Responses or Chat Completions. The Responses API accepts audio directly. Its video_read tool lets Astra choose which parts of a recording to inspect. OpenAI also demonstrates converting a 3D model into a 2D technical drawing.",
+   "sources": [
+    "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "https://developers.openai.com/api/docs/changelog",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-12",
+   "source_count": 5,
+   "excerpt": "OpenAI’s GPT-6.3 Astra can take audio directly and inspect selected video segments with a tool in the Responses API."
+  },
+  {
+   "id": 940367,
+   "slug": "qwen4-35b-a3b-2026-12-04",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/qwen4-35b-a3b-2026-12-04/",
+   "title": "Qwen4-35B-A3B",
+   "published_at": "2026-12-06T07:51:13Z",
+   "modified_at": "2026-12-06T07:51:13Z",
+   "company": "Alibaba (Qwen)",
+   "launch_date": "2026-12-04",
+   "launch_type": [
+    "Model Release"
+   ],
+   "categories": [
+    "Foundation Models"
+   ],
+   "audiences": [],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Open Source"
+   ],
+   "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "who_it_is_for": "Developers",
+   "api_available": "yes",
+   "open_source_or_open_weight": "yes",
+   "pricing": "Model Studio's published Singapore list prices are USD 0.06 input and USD 0.36 output per million tokens. Beijing, Frankfurt, Virginia, Tokyo and Hong Kong list USD 0.057 input and USD 0.339 output per million. Cache creation, cache reads and built-in tools can add charges. Promotions and account-specific access were not tested. Self-hosting has separate compute costs.",
+   "what_launched": "Qwen announced Qwen4-35B-A3B availability on December 4, 2026, linking Hugging Face and ModelScope. These are source calendar dates; no exact release time or timezone is asserted. The model accepts text, images and video and generates text. The official model card lists a 35B-parameter language model with about 3B active, plus 20B n-gram embeddings and 2B multi-token-prediction parameters. Its downloadable configuration specifies a native 1,048,576-token context; hosted Model Studio documentation lists a 1,000,000-token context.",
+   "sources": [
+    "https://github.com/QwenLM/Qwen4",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/config.json",
+    "https://www.qwencloud.com/models/qwen4-35b-a3b"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-06",
+   "source_count": 6,
+   "excerpt": "Alibaba releases Apache-2.0 Qwen4-35B-A3B weights for text, image and video understanding with text output."
+  },
   {
    "id": 925941,
    "slug": "gemini-2-5-pro-is-scheduled-to-shut-down-october-16",
@@ -41,8 +123,8 @@
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 2,
    "excerpt": "Google now lists December 1, 2026: requests to gemini-2.5-pro route to gemini-3.8-flash and are billed at its rates."
@@ -229,8 +311,8 @@
     "https://aistudio.google.com/docs/models/gemini-4-neon"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-19",
    "source_count": 3,
    "excerpt": "Google introduces Gemini 4 Neon for software engineering, knowledge work and scientific workflows."
@@ -270,8 +352,8 @@
     "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-18",
    "source_count": 5,
    "excerpt": "OpenAI releases GPT-6.2 Astra and Sol for professional work, coding and agent workflows."
@@ -309,8 +391,8 @@
     "https://qwen.ai/blog?id=qwen4-max"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-16",
    "source_count": 4,
    "excerpt": "Alibaba’s Qwen4-Max production model accepts text, images and video, returns text, and has a documented 1-million-token context window."
@@ -350,8 +432,8 @@
     "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-13",
    "source_count": 5,
    "excerpt": "Google released Gemini 4 Hydrogen for everyday coding and agentic workflows across its hosted AI products."
@@ -428,8 +510,8 @@
     "https://cursor.com/docs/agent/voice-chat"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-13",
    "source_count": 2,
    "excerpt": "Two-way spoken conversations with coding agents across supported Cursor clients."
@@ -465,8 +547,8 @@
     "https://ai.google.dev/gemini-api/docs/changelog"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-08",
    "source_count": 2,
    "excerpt": "A video model with 15-second generation and conversational editing."
@@ -504,7 +586,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-08",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "A restricted cybersecurity model for approved Daybreak Red customers."
   },
@@ -541,7 +623,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-08",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Image generation and editing in ChatGPT, Codex and the API."
   },
@@ -608,16 +690,16 @@
    "who_it_is_for": "Developers",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "Each underlying model is billed at its standard rate with no separate Fusion charge. Official docs specify a 30% paid-plan model-cost discount through November 30, 2026. Multiple-model tasks can consume more credits.",
+   "pricing": "GitHub bills each model Fusion uses at its standard rate. Paid Copilot plans get 30% off those model costs through December 31, 2026. Fusion has no separate fee. Copilot Free includes Fusion Standard and Fast. High and Max can use more credits by calling several models.",
    "what_launched": "GitHub announced Copilot Fusion general availability on October 28, 2026, on all Copilot plans in VS Code, the Copilot app, Copilot CLI and JetBrains IDEs. Users update their client and select Fusion in the model picker. Available models and effort settings remain subject to plan and administrator policy.",
    "sources": [
     "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/",
     "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-30",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "GitHub made Copilot Fusion generally available as a model router and orchestrator across supported Copilot clients, with underlying model charges and plan…"
   },
@@ -680,18 +762,20 @@
    ],
    "official_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
    "who_it_is_for": "Developers",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
-   "pricing": "No event-specific numerical price was established.",
-   "what_launched": "Google DeepMind announced Genie 4 on October 27, 2026, alongside a trusted-tester research preview and a waitlist.",
+   "pricing": "Google bills the Gemini API in US dollars per million tokens. Text and reference image inputs cost $1.50, text output costs $9 and video output costs $17.50 including stereo audio. At 24 frames per second, one minute of video output costs about $6.05. Project Genie subscriptions are separate.",
+   "what_launched": "Google DeepMind announced Genie 4 on October 27, 2026. The initial research preview expanded in November. You can now create worlds in Project Genie with eligible access or use the paid Gemini API.",
    "sources": [
-    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+    "Project Genie access | https://support.google.com/labs/answer/16875695",
+    "API announcement | https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
    ],
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-05",
-   "source_count": 1,
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Google DeepMind announced Genie 4 with a restricted research preview for trusted testers."
   },
   {
@@ -718,16 +802,16 @@
    "who_it_is_for": "AI Product Teams, Developers, Enterprises",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "Availability is verified for paid Pro and Enterprise plans. The reviewed public pricing page did not expose plan amounts or a Cloud-Agent-specific usage rate. Check current pricing and account terms; no unlimited or included-usage claim is made.",
-   "what_launched": "Replit announced the company-codebase workflow on October 27, 2026; its article was updated October 29. The article says all Pro and Enterprise customers can use it. Microsoft Teams integration support is coming soon, and workspace memory is separately early access.",
+   "pricing": "Replit publishes Pro subscription prices and offers Enterprise quotes. For Cloud Agents, check the credits included in your plan and what extra work costs. A seat price alone cannot tell you what a code change will cost.",
+   "what_launched": "Replit announced Cloud Agents for existing company repositories on October 27, 2026. Its November 12 update lists access for Pro and Enterprise customers. At that point, workspace memory was in early access and Microsoft Teams support was still pending.",
    "sources": [
     "https://replit.com/blog/anyone-can-bring-ideas-to-company-codebase",
     "https://replit.com/pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-30",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Replit opened its company-codebase Cloud Agent workflow to Pro and Enterprise customers, with proposed changes routed to pull or merge requests for engineer…"
   },
@@ -764,9 +848,9 @@
     "https://help.openai.com/en/articles/9624314-model-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-29",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 3,
    "excerpt": "OpenAI released GPT-6.1 Terra for visual reasoning, computer use and writing, with access through ChatGPT Work, Codex and the separately billed API."
   },
@@ -796,7 +880,7 @@
    "who_it_is_for": "Developers",
    "api_available": "yes",
    "open_source_or_open_weight": "yes",
-   "pricing": "No numerical hosted price was verified in the reviewed source.",
+   "pricing": "Moonshot bills API usage separately from self-hosting. Check the Kimi API table for the model and processing mode you plan to use. The downloadable weights have their own license.",
    "what_launched": "Kimi announced hosted K3.1 Pro and Highspeed access across Kimi, Work, Code and the API on October 24, 2026. That announcement promised full weights by November 4. On November 5, Kingy verified a public, ungated Kimi-K3.1-Pro repository containing weight shards and a license. Repository creation and commit dates do not establish the first public weight-availability date. Enterprise access was off by default at launch and required administrator enablement.",
    "sources": [
     "https://www.kimi.com/en/blog/kimi-k3-1-pro",
@@ -806,13 +890,14 @@
     "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
     "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro",
     "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/tree/main",
-    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE",
+    "Kimi API pricing | https://platform.kimi.ai/docs/pricing/chat"
    ],
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-05",
-   "source_count": 8,
+   "last_verified": "2026-12-15",
+   "source_count": 9,
    "excerpt": "Kimi K3.1 Pro is available through hosted Kimi products and the API; Moonshot now also lists public downloadable weights under a custom license."
   },
   {
@@ -847,7 +932,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Replit introduced Monitoring Agent for published apps, with optional automatic fixes and a separate auto-publish control."
   },
@@ -875,17 +960,19 @@
    "who_it_is_for": "Small Business Owners",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "During the research preview, Duet is included with eligible Pro and Max plans and shares their usage limits. Background checks count toward those limits, and larger tasks can require more work. This is a paid-plan, waitlisted preview, not an unlimited or universally free offer.",
-   "what_launched": "Anthropic introduced Claude Duet on October 21, 2026. The initial research preview starts with US Pro and Max subscribers through a waitlist. Anthropic lists separate iOS, Android and web access, rather than universal access for every Claude user.",
+   "pricing": "Claude Duet is included with eligible Pro, Max, Ultra and Team plans. It shares your plan limits. Background tasks such as the morning brief and check-ins count toward the weekly limit and leave the five-hour session allowance alone.",
+   "what_launched": "Anthropic introduced Claude Duet on October 21, 2026. On December 10, it ended the research preview and removed the waitlist. Duet works on iOS, Android, Mac and the web.",
    "sources": [
     "https://claude.com/resources/articles/claude-duet",
-    "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+    "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+    "Rollout dates | https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "Plan limits and regions | https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-29",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Claude Duet entered a waitlisted US Pro/Max research preview as a proactive agent app that shares the subscriber’s Claude usage limits."
   },
   {
@@ -922,7 +1009,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Mistral introduced the Voxtral 3 speech family and a LiveKit-based voice SDK with API access."
   },
@@ -957,7 +1044,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Cursor made its Agent SDK generally available for building and deploying agents as code."
   },
@@ -1042,13 +1129,14 @@
     "Official evidence 1: https://huggingface.co/reflection/Beam-1.0-501B-A23B",
     "Official evidence 2: https://huggingface.co/reflection/Beam-1.0-501B-A23B/tree/24595dc986af66da3e40229d46aa5f6d1fd2d0c7",
     "Official evidence 3: https://huggingface.co/reflection/Beam-1.0-501B-A23B/blob/24595dc986af66da3e40229d46aa5f6d1fd2d0c7/LICENSE",
-    "Official evidence 4: https://huggingface.co/reflection/Beam-1.0-501B-A23B/commit/06641076793dad51b8907f7eb2a14f4e08fd3ec8"
+    "Official evidence 4: https://huggingface.co/reflection/Beam-1.0-501B-A23B/commit/06641076793dad51b8907f7eb2a14f4e08fd3ec8",
+    "Reflection’s weights release | https://reflection.ai/blog/beam-is-available"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-28",
-   "source_count": 4,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
+   "source_count": 5,
    "excerpt": "Text generation, reasoning, coding and agentic tool use"
   },
   {
@@ -1085,7 +1173,7 @@
    "trust_status": "verified",
    "trust_label": "Source-verified",
    "evidence_state": "source_verified",
-   "last_verified": "2026-11-04",
+   "last_verified": "2026-12-15",
    "source_count": 3,
    "excerpt": "NVIDIA released a downloadable Nemotron 3.5 Super VL checkpoint for multimodal input and text output."
   },
@@ -1122,8 +1210,8 @@
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-base/blob/main/LICENSE.md"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-04",
    "source_count": 3,
    "excerpt": "Black Forest Labs released FLUX 3 Image Klein for image generation and editing, with base and distilled weights and API access."
@@ -1161,8 +1249,8 @@
     "https://huggingface.co/mistralai/Timestral-209M"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-04",
    "source_count": 4,
    "excerpt": "Mistral released Timestral time-series models with downloadable weights and standalone inference."
@@ -1276,9 +1364,9 @@
     "https://blog.cloudflare.com/ai-search-ga/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-02",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Cloudflare moved AI Search to general availability and expanded retrieval with multimodal image support, OCR for scanned PDFs and larger files. This is a GA transition and capability update to an existing service. Access: Generally available account-based service; multimodal retrieval and OCR; usage billing with limited monthly free allotments."
   },
@@ -1302,15 +1390,16 @@
     "Developers"
    ],
    "attributes": [
+    "API Available",
     "Clear Use Case",
     "Developer-Friendly",
     "Open Weight"
    ],
    "official_url": "https://blog.cloudflare.com/clef-decision-models/",
    "who_it_is_for": "Typed decisions and option probabilities from text and visual input",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": "yes",
-   "pricing": "Hosted prices and self-hosting costs were not reviewed in this artifact-and-license check.",
+   "pricing": "Cloudflare Workers AI lists Clef at US$0.24 and Clef-flash at US$0.038 per million input tokens. It converts images and video to input tokens and charges nothing for output tokens. These rates apply to the original hosted models. Self-hosting costs depend on your hardware.",
    "what_launched": "Cloudflare released Clef and Clef-flash as open-weight decision models under Apache 2.0. They evaluate typed questions about a supplied state and return probabilities for the allowed options, rather than generating free-form answers. The official model cards identify Clef as the 27B variant and Clef-flash as the 9B variant, with separate downloadable repositories. These are candidates for routing, classification and bounded workflow decisions. Kingy checked their official download and license links, without claiming independent latency or accuracy results.",
    "sources": [
     "Official evidence 1: https://blog.cloudflare.com/clef-decision-models/",
@@ -1318,13 +1407,16 @@
     "Official evidence 3: https://huggingface.co/Cloudflare/clef/tree/a30162b99d68a481d8bd75d38df069a0cf83df40",
     "Official evidence 4: https://huggingface.co/Cloudflare/clef/blob/a30162b99d68a481d8bd75d38df069a0cf83df40/LICENSE",
     "Official evidence 5: https://huggingface.co/Cloudflare/clef-flash/tree/f0b7d3cd65296abfe459e6c228b618f5d8b26d2f",
-    "Official evidence 6: https://huggingface.co/Cloudflare/clef-flash/blob/f0b7d3cd65296abfe459e6c228b618f5d8b26d2f/LICENSE"
+    "Official evidence 6: https://huggingface.co/Cloudflare/clef-flash/blob/f0b7d3cd65296abfe459e6c228b618f5d8b26d2f/LICENSE",
+    "Clef inputs and billing | https://developers.cloudflare.com/workers-ai/models/clef/",
+    "Clef-flash inputs and billing | https://developers.cloudflare.com/workers-ai/models/clef-flash/",
+    "Workers AI rates by model | https://developers.cloudflare.com/workers-ai/platform/pricing/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-28",
-   "source_count": 6,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
+   "source_count": 9,
    "excerpt": "Cloudflare released Clef and Clef-flash, decision models that produce structured choices and probabilities. The family is hosted on Workers AI and distributed as Apache-2.0 weights for local experimentation. Access: Models hosted on Workers AI with Apache-2.0 weights for local use; RL fine-tuning initially partner-assisted; self-service fine-tuning not GA."
   },
   {
@@ -1366,9 +1458,9 @@
     "Official evidence 5: https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v19/commit/bb282d786bc251fd4e3068de3ada9ddbb38127cd"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-28",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 5,
    "excerpt": "The Strands team released Decider 2B, a small decision model that chooses among defined outputs and assigns probabilities. The release includes model weights, code, data and resources for experimentation. Access: Public model weights, code and data for local experimentation on CPU or GPU; no hosted-service GA established."
   },
@@ -1610,9 +1702,9 @@
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "ChatGPT camera adds multi-page scanning in an iOS rollout. Access: iOS rollout."
   },
@@ -1647,9 +1739,9 @@
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "ChatGPT shopping adds try-on and favorites features across mobile and web. Access: Mobile and web."
   },
@@ -1802,7 +1894,7 @@
    "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "AWS states there is no additional BMA charge during preview beyond underlying AWS resources. Model inference and compute resources can incur charges; preview pricing may change at GA.",
-   "what_launched": "Bedrock Managed Agents now has public-preview APIs for stateful OpenAI agents inside AWS. September 29 expands the April 28 limited preview; it is a change in availability. Access: Public preview in US East (N. Virginia), US West (Oregon) and US East (Ohio); model and account eligibility apply; not GA.",
+   "what_launched": "AWS expanded Bedrock Managed Agents for OpenAI from a limited preview in April to a public preview on September 29. The current guide lists Mumbai and three US regions.",
    "sources": [
     "https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/",
     "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
@@ -1810,9 +1902,9 @@
     "https://aws.amazon.com/about-aws/whats-new/2026/04/bedrock-openai-models-codex-managed-agents/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-02",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 4,
    "excerpt": "Bedrock Managed Agents now has public-preview APIs for stateful OpenAI agents inside AWS. September 29 expands the April 28 limited preview; it is a change in availability. Access: Public preview in US East (N. Virginia), US West (Oregon) and US East (Ohio); model and account eligibility apply; not GA."
   },
@@ -1922,16 +2014,17 @@
    "who_it_is_for": "Existing users and administrators evaluating ChatGPT shareable profiles.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Shareable ChatGPT profiles can showcase profiles and Sites with workspace controls. Access: Profile/Sites showcase; workspace controls.",
+   "pricing": "OpenAI included Free and Go in the launch announcement. You can manage a showcase on the web or in the current desktop app. The showcase is unavailable on mobile.",
+   "what_launched": "OpenAI added shareable ChatGPT profiles. You can keep your personal profile private or share a link and choose which Sites to showcase.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Profile visibility and showcase | https://help.openai.com/en/articles/20001539-shareable-profiles-in-chatgpt"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 2,
    "excerpt": "Shareable ChatGPT profiles can showcase profiles and Sites with workspace controls. Access: Profile/Sites showcase; workspace controls."
   },
   {
@@ -1960,16 +2053,17 @@
    "who_it_is_for": "Existing users and administrators evaluating Plugin creation and discovery update.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Plugin creation, submission and discovery gain new tools and directory changes. Access: Creator/submission/discovery changes.",
+   "pricing": "The directory is available on all ChatGPT plans. Access to an individual plugin depends on your plan, region, role and workspace permissions.",
+   "what_launched": "OpenAI introduced Plugin Creator, revised the submission process and changed how ChatGPT recommends plugins in the directory and in conversations.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Directory and access rules | https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 2,
    "excerpt": "Plugin creation, submission and discovery gain new tools and directory changes. Access: Creator/submission/discovery changes."
   },
   {
@@ -2000,14 +2094,14 @@
    "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Browser Annotation API adds annotation support in supported desktop browsers. Access: Supported desktop browsers.",
+   "what_launched": "OpenAI introduced the Browser Annotation API for supported desktop app browsers. A site can specify which elements a visitor can select and what context accompanies feedback.",
    "sources": [
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Browser Annotation API adds annotation support in supported desktop browsers. Access: Supported desktop browsers."
   },
@@ -2043,9 +2137,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "New ChatGPT Work tasks can sync across devices while existing work modes remain available. Access: New synced tasks; existing modes retained."
   },
@@ -2075,16 +2169,19 @@
    "who_it_is_for": "Existing users and administrators evaluating Codex Code Review desktop/cloud experience.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Codex Code Review gains desktop and cloud experiences for reviewing project changes and proposed feedback. Access: Code review feature update.",
+   "pricing": "Codex is included on Free and Go. Codex Cloud requires an eligible plan and is unavailable on those two tiers. Workspace settings can also restrict access.",
+   "what_launched": "OpenAI introduced a desktop interface for reviewing code changes and a cloud option for automatic reviews. The Code Review plugin also works in supported web sessions.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Review requirements | https://learn.chatgpt.com/docs/code-review",
+    "Codex and cloud access | https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "September release notes | https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Codex Code Review gains desktop and cloud experiences for reviewing project changes and proposed feedback. Access: Code review feature update."
   },
   {
@@ -2113,16 +2210,18 @@
    "who_it_is_for": "Existing users and administrators evaluating Codex CLI voice and agents view.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Codex CLI gains voice task control and an agents view in a dated feature update. Access: CLI feature update.",
+   "pricing": "OpenAI announced the CLI changes for all plans. Codex is included on Free and Go, with plan-specific usage limits. Codex Cloud is unavailable on those two plans.",
+   "what_launched": "At DevDay, OpenAI showed how to start and steer Codex CLI tasks by voice. The /agents view lets you delegate work and see several tasks at once.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Codex CLI guide | https://learn.chatgpt.com/docs/codex/cli",
+    "Codex plan limits | https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "Codex CLI gains voice task control and an agents view in a dated feature update. Access: CLI feature update."
   },
   {
@@ -2157,9 +2256,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "ChatGPT expands managed deployment into Slack and Microsoft Teams. Access: Managed deployment."
   },
@@ -2195,9 +2294,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Team Tasks and shared connections add service-account and administrator controls for workspace work. Access: Service-account and admin controls."
   },
@@ -2272,9 +2371,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Supported plugins can run inside workspace Sites, using each teammate’s connected data and permissions. Access: Workspace-private Sites where enabled."
   },
@@ -2310,9 +2409,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "MCP Events support lets plugins start automations from connected-app events; the Events specification remains a draft. Access: MCP 2.0; draft Events specification."
   },
@@ -2348,9 +2447,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Plugin extensions add sidebar homes, interactive panels and file viewers to ChatGPT plugins. Access: New plugin UI surfaces."
   },
@@ -2387,9 +2486,9 @@
     "https://developers.openai.com/api/docs/changelog"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Agents API adds hosted computer use for agents interacting with software. Access: New hosted browser capability."
   },
@@ -2419,16 +2518,17 @@
    "who_it_is_for": "Users evaluating Meetings plugin within the stated access limits.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "The Meetings plugin enters macOS desktop beta for Pro and Business users. Access: macOS desktop beta for Pro/Business.",
+   "pricing": "The macOS beta is available on all ChatGPT Pro and Business plans. OpenAI is testing an alpha with a limited group of Enterprise customers.",
+   "what_launched": "OpenAI introduced Meetings for the ChatGPT Mac app. It captures meeting notes and saves a summary and action items in ChatGPT Space.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Meetings availability | https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 2,
    "excerpt": "The Meetings plugin enters macOS desktop beta for Pro and Business users. Access: macOS desktop beta for Pro/Business."
   },
   {
@@ -2458,16 +2558,19 @@
    "who_it_is_for": "Users evaluating Decisions API within the stated access limits.",
    "api_available": "yes",
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Decisions API enters limited preview for choosing among predefined answers using supplied context. Access: Limited preview; broad release future.",
+   "pricing": "On the Decisions endpoint, OpenAI charges US$0.10 per million uncached input tokens and no output token fee. Cache reads cost less. Cache writes, long inputs and regional processing can affect the bill.",
+   "what_launched": "OpenAI introduced the Decisions API in limited preview on September 29. It opened the beta on October 6 and announced general availability with GPT-6 Luna on October 22.",
    "sources": [
-    "https://openai.com/index/devday-2026-recap/"
+    "https://openai.com/index/devday-2026-recap/",
+    "Current pricing and scope | https://developers.openai.com/api/docs/guides/decisions",
+    "API changelog | https://developers.openai.com/api/docs/changelog",
+    "General availability | https://openai.com/index/decisions-api/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Decisions API enters limited preview for choosing among predefined answers using supplied context. Access: Limited preview; broad release future."
   },
   {
@@ -2502,9 +2605,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Codex Security Cloud enters research preview for repository investigation and proposed fixes in the cloud. Access: Research preview."
   },
@@ -2544,9 +2647,9 @@
     "https://developers.openai.com/api/docs/guides/ultrafast-mode"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 4,
    "excerpt": "GPT-6 Astra Ultrafast ships as an API speed tier; Pro 500 adds subscription access with separate entitlements. Access: API speed tier and subscription launch."
   },
@@ -2582,9 +2685,9 @@
     "https://learn.chatgpt.com/docs/whats-new/devday-2026"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "ChatGPT Space and Pages add shared work and collaborative documents for eligible accounts, with managed sharing controls. Access: Eligible accounts; managed sharing controls."
   },
@@ -2621,9 +2724,9 @@
     "https://kingy.ai/blog/codex-cloud-guide/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Codex Cloud adds reusable development environments and cloud task execution across supported plans. Access: Cloud environments release."
   },
@@ -2653,17 +2756,19 @@
    "who_it_is_for": "Users evaluating OpenAI dots within the stated access limits.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "Price not enumerated in this tracker backfill. Consult the official source and current plan or API terms before budgeting; access and subscription allowances are separate.",
-   "what_launched": "Dots begin a gradual rollout with plan and market restrictions. Managed workspaces require administrator enablement for the beta. Access: Gradual rollout; plan/market restrictions.",
+   "pricing": "Plus and Pro include dots for adults aged 18 or older in supported regions, including the EEA, the UK and Switzerland. Usage limits apply. Eligible Business Standard and Premium seats also include dots.",
+   "what_launched": "OpenAI introduced dots on September 29. A dot can work on a task between conversations and bring the result back for review. Access has expanded since the initial rollout.",
    "sources": [
     "https://learn.chatgpt.com/docs/whats-new/devday-2026",
-    "https://kingy.ai/blog/openai-dots-guide/"
+    "https://kingy.ai/blog/openai-dots-guide/",
+    "Current plans and regions | https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "Workspace controls | https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Dots begin a gradual rollout with plan and market restrictions. Managed workspaces require administrator enablement for the beta. Access: Gradual rollout; plan/market restrictions."
   },
   {
@@ -2702,9 +2807,9 @@
     "https://developers.openai.com/api/docs/guides/ultrafast-mode"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 4,
    "excerpt": "GPT-6.1 Sol is a new model release distinct from the September 22 GPT-6 Sol event, with API availability and rollout across Work and Codex. Access: API release; Work/Codex rollout."
   },
@@ -2775,16 +2880,16 @@
    "who_it_is_for": "Users evaluating Eleven v4 and Eleven v4 Turbo within the stated access limits.",
    "api_available": "yes",
    "open_source_or_open_weight": null,
-   "pricing": "Price not enumerated in this tracker backfill. Consult the official source and current plan or API terms before budgeting; access and subscription allowances are separate.",
+   "pricing": "The ElevenAPI free tier covers 10,000 characters with Eleven v4 or 20,000 with v4 Turbo. On Free, you can’t use Voice Library voices through the API.",
    "what_launched": "Eleven v4 and v4 Turbo add voice models across ElevenAgents, ElevenCreative and the API. Access: Available in Agents, Creative and API.",
    "sources": [
     "https://elevenlabs.io/blog/eleven-v4"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 2,
    "excerpt": "Eleven v4 and v4 Turbo add voice models across ElevenAgents, ElevenCreative and the API. Access: Available in Agents, Creative and API."
   },
   {
@@ -2861,9 +2966,9 @@
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "ChatGPT Health adds personalized explanations based on connected health records. Access: Connected Health records feature."
   },
@@ -2900,9 +3005,9 @@
     "https://elevenlabs.io/blog/introducing-the-image-video-and-templates-apis"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Image, video and templates APIs bring media generation and repeatable creative workflows to API users. Access: Live API release."
   },
@@ -2934,17 +3039,19 @@
    "who_it_is_for": "Users evaluating Microsoft Copilot Managed Runtime within the stated access limits.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "The reviewed release announcement does not establish an event-specific price or a free plan. Microsoft 365 tenant access, preview requirements and organizational controls apply.",
-   "what_launched": "Microsoft introduced Copilot Managed Runtime’s host and SDK in public preview, with governed code execution inside a Microsoft 365 tenant. This is a separate record from Home, Code and Autopilot. Access: Public preview of enterprise host and SDK; Microsoft 365 tenant, identity and IT controls apply; not GA.",
+   "pricing": "You can create, build and deploy an app with the CLI without a licence. Running it, even locally, requires Power Apps Premium or a spending policy that covers Copilot Managed Runtime.",
+   "what_launched": "Microsoft introduced Copilot Managed Runtime in public preview on September 25. On November 17, it announced general availability and began rolling it out to tenants.",
    "sources": [
     "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-where-you-want-run-with-confidence-now-microsoft-hosts-and-manages-the-code-created-by-copilot/",
-    "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
+    "November rollout | https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846",
+    "Licensing and billing | https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/licensing-faq"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-02",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Microsoft introduced Copilot Managed Runtime’s host and SDK in public preview, with governed code execution inside a Microsoft 365 tenant. This is a separate record from Home, Code and Autopilot. Access: Public preview of enterprise host and SDK; Microsoft 365 tenant, identity and IT controls apply; not GA."
   },
   {
@@ -2972,7 +3079,7 @@
    ],
    "official_url": "https://elevenlabs.io/blog/introducing-elevenlabs-for-students",
    "who_it_is_for": "Users evaluating ElevenLabs for Students within the stated access limits.",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "Eligible students receive three months of ElevenCreative, ElevenAgents and ElevenAPI access, plus one year of ElevenReader Ultra. Eligibility and introductory expiry apply.",
    "what_launched": "A student plan covers eligible university students aged 18 or older in the US, Canada, EU27, Australia and UK. Access: Student plan; age/geography eligibility.",
@@ -2980,9 +3087,9 @@
     "https://elevenlabs.io/blog/introducing-elevenlabs-for-students"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "A student plan covers eligible university students aged 18 or older in the US, Canada, EU27, Australia and UK. Access: Student plan; age/geography eligibility."
   },
@@ -3098,9 +3205,9 @@
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Security history adds a feature in ChatGPT’s web security settings. Access: Web security settings feature."
   },
@@ -3137,9 +3244,9 @@
     "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Local Microsoft 365 session endpoints in the Claude Compliance API leave beta. Access: Local session endpoints out of beta."
   },
@@ -3246,18 +3353,20 @@
    ],
    "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/",
    "who_it_is_for": "Users evaluating Gemini 3.8 Live with Live Avatar within the stated access limits.",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
    "what_launched": "Gemini 3.8 Live gains Live Avatar for Gemini Enterprise. Custom avatar access is allowlisted. Access: Gemini Enterprise; custom avatars allowlisted.",
    "sources": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/",
+    "API and session limits | https://docs.cloud.google.com/gemini/platform/models/gemini/3-8-live",
+    "Custom avatar access | https://docs.cloud.google.com/gemini/platform/models/live-api/configure-live-avatars"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 1,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "Gemini 3.8 Live gains Live Avatar for Gemini Enterprise. Custom avatar access is allowlisted. Access: Gemini Enterprise; custom avatars allowlisted."
   },
   {
@@ -3293,9 +3402,9 @@
     "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Claude cache diagnostics reach general availability; the beta header is no longer required. Access: Beta header no longer required."
   },
@@ -3325,14 +3434,14 @@
    "api_available": null,
    "open_source_or_open_weight": null,
    "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "Meta Ray-Ban Display expands sales to Canada and the UK, with preorders in France, Italy and Germany. Access: Canada/UK sales; France/Italy/Germany preorders.",
+   "what_launched": "Meta opened Ray-Ban Display sales in Canada and the UK on September 23. It announced October 13 as the start of online and retail sales in France, Italy and Germany.",
    "sources": [
     "https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 1,
    "excerpt": "Meta Ray-Ban Display expands sales to Canada and the UK, with preorders in France, Italy and Germany. Access: Canada/UK sales; France/Italy/Germany preorders."
   },
@@ -3436,17 +3545,18 @@
    "who_it_is_for": "Existing users and administrators evaluating ChatGPT Voice plugins and Voice in Work.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "No separate event-specific price is stated in the reviewed release notice. Existing account, plan, usage or hardware terms may apply; check the official source before committing.",
-   "what_launched": "ChatGPT gains Voice plugins and Voice in Work subject to plan and Work-access conditions. Access: Plan and Work-access conditions.",
+   "pricing": "Free and Go users can use Voice in Chat with the plugins their plans support. Plan limits and workspace permissions still apply. A task started by voice can also use credits.",
+   "what_launched": "In September, OpenAI added plugins to ChatGPT Voice and brought Voice to Work. On December 14 it began combining Chat and Work, so the steps now depend on which interface you see.",
    "sources": [
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "https://kingy.ai/blog/chatgpt-voice-guide-tools-plugins/"
+    "https://kingy.ai/blog/chatgpt-voice-guide-tools-plugins/",
+    "Voice in both interfaces | https://help.openai.com/en/articles/20001274-chatgpt-voice"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-10-01",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "ChatGPT gains Voice plugins and Voice in Work subject to plan and Work-access conditions. Access: Plan and Work-access conditions."
   },
   {
@@ -3486,8 +3596,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Opus 5.5 (claude-opus-5-5), the first model in its Claude 5.5 family, on all platforms. It is built for long-running agentic coding and knowledge work, with a 1M…"
@@ -3525,9 +3635,9 @@
     "https://kingy.ai/blog/gpt-6-sol-luna-specs-benchmarks-pricing-comparison/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-09-22",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 3,
    "excerpt": "OpenAI released GPT-6 Sol on September 22, 2026 as a lower-cost GPT-6 model for coding, agentic workflows and professional work."
   },
@@ -3564,9 +3674,9 @@
     "https://openai.com/index/safety-overview-gpt-6-astra/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-09-12",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 3,
    "excerpt": "GPT-6 Astra is OpenAI’s reasoning model for complex coding, research and computer use."
   },
@@ -3607,8 +3717,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Fable 5.1 (claude-fable-5-1) as the successor to Claude Fable 5, for long-running agentic coding, knowledge work and research. It is generally available on all platforms, with a…"
@@ -4007,7 +4117,7 @@
    "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "No pricing change announced",
-   "what_launched": "OpenAI says gpt-5.2-chat-latest and gpt-5.3-chat-latest will be removed from the API on August 10, 2026, and recommends gpt-5.6-sol as the replacement.",
+   "what_launched": "OpenAI removed gpt-5.2-chat-latest and gpt-5.3-chat-latest from the API on August 10, 2026, and lists gpt-5.6-sol as the replacement.",
    "sources": [
     "https://developers.openai.com/api/docs/deprecations"
    ],
@@ -4124,20 +4234,23 @@
    "who_it_is_for": "Developers, AI engineers, edge-device teams, privacy-sensitive organizations, and local-AI users who can evaluate model quality and operate their own inference runtime",
    "api_available": null,
    "open_source_or_open_weight": "yes",
-   "pricing": "The model weights are downloadable under Liquid AI's LFM1.0 license. Liquid AI did not announce a paid hosted API price for this release, and the reviewed Hugging Face page says no inference provider currently deploys the model. Self-hosting avoids a vendor per-token fee but still carries hardware, electricity, engineering, and support costs.",
-   "what_launched": "Liquid AI released the base and post-trained LFM2.5-2.6B checkpoints on August 4, 2026. The post-trained text model targets agentic workloads and ships in native, GGUF, MLX, and ONNX formats, with support for Transformers, llama.cpp, vLLM, SGLang, and other local inference tools.",
+   "pricing": "The original weights use the LFM1.0 license. Section 5 restricts commercial use based on annual revenue. Check the US$10 million threshold and the terms for your organization before deployment. Running locally also requires hardware and electricity.",
+   "what_launched": "Liquid AI released the base and post-trained LFM2.5-2.6B models on August 4, 2026. It has since deprecated the post-trained model and recommends LFM3-1.7B for new work. The original weights remain available.",
    "sources": [
     "https://www.liquid.ai/blog/lfm2-5-2-6b",
     "https://www.liquid.ai/",
     "https://huggingface.co/LiquidAI/LFM2.5-2.6B",
     "https://docs.liquid.ai/lfm/models/lfm25-2.6b",
-    "https://www.liquid.ai/news"
+    "https://www.liquid.ai/news",
+    "Liquid AI’s recommended successor | https://docs.liquid.ai/lfm/models/lfm3-1.7b",
+    "LFM1.0 license for this checkpoint | https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/main/LICENSE",
+    "Liquid AI licensing and pricing | https://www.liquid.ai/pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-08-07",
-   "source_count": 5,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
+   "source_count": 8,
    "excerpt": "Liquid AI released LFM2.5-2.6B, a 2.69-billion-parameter open-weight model with a 128K-token context window and native tool calling for local agent workflows."
   },
   {
@@ -4173,7 +4286,7 @@
    "who_it_is_for": "Developers, AI engineers and engineering teams evaluating lower-cost coding agents through Codex CLI, the ChatGPT desktop app or the Codex extension for VS Code.",
    "api_available": null,
    "open_source_or_open_weight": "yes",
-   "pricing": "For the historical 0731 release, DeepSeek listed $0.0028 per million cached input tokens, $0.14 per million uncached input tokens and $0.28 per million output tokens, and described a future 2× peak-hour rate without an effective date. These are not verified current rates for the rolling 1017 alias.",
+   "pricing": "The July 31, 2026 prices for 0731 were US$0.0028 per million cached input tokens, US$0.14 per million uncached input tokens and US$0.28 per million output tokens. DeepSeek now bills requests at its Flash rates, which vary by peak and off-peak hours. Check its pricing page before budgeting.",
    "what_launched": "DeepSeek released DeepSeek-V4-Flash-0731 as the official V4-Flash API public beta. The checkpoint keeps the preview model’s architecture and size but adds new post-training, native Responses API support, and an official Codex configuration path. DeepSeek also published the 0731 weights in a public, ungated MIT-licensed Hugging Face repository.",
    "sources": [
     "https://api-docs.deepseek.com/updates",
@@ -4368,13 +4481,13 @@
    "who_it_is_for": "Developers and small engineering teams that repeatedly explain the same project across supported AI coding or chat workspaces and are prepared to validate source tracing, local data behavior and connector permissions.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "TimeProof Labs offers a 14-day trial. A one-time $95 purchase unlocks TruthSpine V1 and 1.x maintenance updates on one active computer; future major versions are separate purchases. These are company-published terms reviewed July 29, 2026.",
+   "pricing": "TimeProof Labs offers a 14-day trial and a limited launch price of US$99.99. One payment covers V1 and its 1.x updates. On Windows and Mac, check the local store for regional prices and device limits. The Linux licence covers up to three of your own Linux computers. Prices checked December 14, 2026.",
    "what_launched": "TimeProof Labs announced TruthSpine V1 as live after publishing its public product hub and release packages. The local-first desktop application builds a compact project context from selected sources and makes current decisions, history and next work available to supported coding and chat agents through connectors.",
    "sources": [
     "https://truthspine.app/",
     "https://github.com/TimeProofLabs/truthspine-app",
     "https://raw.githubusercontent.com/TimeProofLabs/truthspine-app/main/README.md",
-    "https://raw.githubusercontent.com/TimeProofLabs/truthspine-app/main/RELEASE_NOTES.md",
+    "https://raw.githubusercontent.com/TimeProofLabs/truthspine-app/main/CHANGELOG.md",
     "https://marketplace.visualstudio.com/items?itemName=TimeProofLabs.truthspine-vscode",
     "https://plugins.jetbrains.com/plugin/33056-truthspine?noRedirect=true",
     "https://api.github.com/repos/TimeProofLabs/truthspine-app/commits/e332e3e",
@@ -4424,8 +4537,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Opus 5 (claude-opus-5) on all platforms, with a 1M token context window, 128K max output and thinking on by default. Anthropic made it the default model on…"
@@ -5624,20 +5737,22 @@
    "who_it_is_for": "Developers and engineering teams using Copilot cloud agent who need to initiate merge-conflict work while away from a desktop environment.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "GitHub documents Copilot cloud agent on paid Copilot plans. Agent work consumes AI credits and can consume GitHub Actions minutes; the mobile action has no separately listed price.",
+   "pricing": "Copilot uses AI credits. Cloud compute and GitHub Actions share a separate monthly allowance. GitHub’s plan page lists cloud access for Free in the text, but the feature table excludes it. Check whether you see Fix with Copilot in the pull request’s merge box. You need write access to make changes.",
    "what_launched": "In the latest iOS and Android production builds, GitHub Mobile can prefill a pull-request comment asking Copilot cloud agent to resolve merge conflicts; the user reviews and submits the request.",
    "sources": [
     "https://github.blog/changelog/2026-07-08-github-mobile-fix-merge-conflicts-with-copilot-cloud-agent/",
     "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-mobile",
     "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent",
     "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/changing-the-ai-model",
-    "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+    "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+    "Plan availability | https://docs.github.com/en/copilot/get-started/plans",
+    "Compute billing | https://docs.github.com/en/billing/concepts/product-billing/cloud-and-local-sandboxes"
    ],
    "trust_status": "verified",
    "trust_label": "Recheck due",
    "evidence_state": "recheck_due",
    "last_verified": "2026-07-28",
-   "source_count": 5,
+   "source_count": 7,
    "excerpt": "GitHub Mobile can submit a prefilled Copilot cloud-agent request from a conflicted pull request, but the resulting resolution still needs full review and tests."
   },
   {
@@ -5890,7 +6005,7 @@
    ],
    "official_url": "https://docs.github.com/copilot/concepts/billing/budgets-for-usage-based-billing",
    "who_it_is_for": "AI Platform Teams, Developers, Enterprises, Operators",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": null,
    "pricing": "This is a billing-control feature for GitHub Enterprise Cloud and Copilot usage-based billing; exact Copilot costs depend on plan, included credits, model/provider usage, and budget settings.",
    "what_launched": "On July 7, 2026, GitHub made cost center user-level budgets configurable directly in the billing UI rather than only through the REST API.",
@@ -5902,9 +6017,9 @@
     "https://docs.github.com/en/billing/concepts/cost-centers"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 5,
    "excerpt": "GitHub added billing UI support for per-user AI credit budgets inside Copilot cost centers for Enterprise Cloud."
   },
@@ -5931,12 +6046,12 @@
    "who_it_is_for": "Sales Teams, Small Business Owners, Founders, Operators",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "The official site exposes a pricing page, but exact public pricing should be verified there before quoting tiers or limits.",
+   "pricing": "The pricing link from the July launch now returns a 404. Badge’s homepage lists no rates. Ask Badge to confirm the price and usage limits before signing up.",
    "what_launched": "Badge appeared in Product Hunt's July 7, 2026 launches as a tool where AI agents collect anonymous peer reviews to generate proof of work.",
    "sources": [
     "https://www.producthunt.com/products/badge-3/awards",
     "https://getbadge.app/",
-    "https://getbadge.app/pricing",
+    "Contact permissions | https://getbadge.app/privacy/",
     "https://www.producthunt.com/leaderboard/daily/2026/7/7",
     "https://www.producthunt.com/p/badge-3/badge-is-the-new-age-proof-of-work-backed-by-anoymous-reviews-collected-by-ai-agents"
    ],
@@ -6021,9 +6136,9 @@
     "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 6,
    "excerpt": "GitHub added code-review latency and review-cycle metrics to Copilot usage reports by AI adoption phase."
   },
@@ -6418,8 +6533,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Sonnet 5 (claude-sonnet-5) across all plans, as the default model for Free and Pro. It has a 1M token context window and 128K max output. Moving from…"
@@ -6836,9 +6951,9 @@
     "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-28",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 5,
    "excerpt": "GitHub added public-preview strictKnownMarketplaces support to enterprise-managed settings for Copilot CLI and Visual Studio Code plugin governance."
   },
@@ -7369,19 +7484,20 @@
    "who_it_is_for": "Marketing, hospitality, publishing, SaaS and ecommerce teams evaluating whether AI assistants discover and cite their sites.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "One free report per domain. Paid Discovery is €119 monthly or €99 per month billed annually; higher tiers add readiness, tracking and booking work, while Settlement remains coming soon.",
+   "pricing": "Discovery offers a free report. Bluerails lists Visibility at €39 per month and Full service at €879 per month for hotels. Channel Manager adds €99 a month. Bluerails also lists a 3% fee per direct agent booking. These are the hotel offers listed on December 14, 2026. They do not establish a current price for the original Discovery subscription.",
    "what_launched": "Bluerails launched Discovery, a free per-domain report that repeats prompts across ChatGPT, Perplexity, Gemini and Claude and presents AI-visibility metrics with uncertainty ranges.",
    "sources": [
     "https://discovery.bluerails.com/",
     "https://discovery.bluerails.com/methodology",
     "https://www.bluerails.com/",
-    "https://docs.bluerails.com/introduction"
+    "https://docs.bluerails.com/introduction",
+    "Pricing | https://www.bluerails.com/pricing"
    ],
    "trust_status": "verified",
    "trust_label": "Recheck due",
    "evidence_state": "recheck_due",
    "last_verified": "2026-07-27",
-   "source_count": 7,
+   "source_count": 8,
    "excerpt": ""
   },
   {
@@ -7405,7 +7521,7 @@
    "who_it_is_for": "Creators, filmmakers, marketers, educators, and small teams that want to develop longer narrative video through conversational direction rather than assembling isolated clips manually.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "Director is included in paid OpenArt plans. Monthly list prices are Essential at $14 per seat, Advanced at $29, Infinite at $56, and Wonder at $240; discounted annual rates and current credit allowances are shown on the official pricing page.",
+   "pricing": "OpenArt includes Director on all four paid plans. With monthly billing, Starter costs US$14, Plus US$34, Pro US$56 and Wonder US$240 per month before tax. Check the annual billing option separately for discounts and compare the credits you get on each plan. Prices checked December 14, 2026.",
    "what_launched": "OpenArt launched Director, a conversational video-creation workflow that develops, produces, and refines multi-scene films with consistent characters, scenes, lighting, visual styles, and audio.",
    "sources": [
     "Official Director launch article - https://openart.ai/blog/openart-director-press-release/",
@@ -7450,9 +7566,9 @@
     "Official help guide - https://www.jotform.com/help/how-to-create-apps-using-ai-app-builder/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-24",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 4,
    "excerpt": "Jotform AI App Builder turns natural-language prompts, files, URLs, screenshots, voice input, and uploaded data into structured business apps."
   },
@@ -7694,7 +7810,7 @@
    "who_it_is_for": "Google Cloud enterprise teams automating repeatable internal processes with connected data, explicit approvals and administrator governance.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Gemini Enterprise Business starts at $21 per seat monthly; Standard and Plus start at $30 per seat monthly. Workflow access requires allowlisting and costs can also include models, runtime, connectors and implementation.",
+   "pricing": "Google lists Team Standard from $20 and Enterprise from $30 per seat per month. Its classic Gemini Enterprise editions have different names. The June 18 release notes say Google must allowlist the Cloud project and an administrator must enable Agent Designer. Confirm your edition, local currency and workflow access before buying. Budget separately for models, runtime, connectors and implementation. Prices checked December 14, 2026.",
    "what_launched": "Google made Gemini Enterprise Workflow Agents generally available with an allowlist, enabling authorized users to create, import, update and run triggered sequences that mix AI automation, connected actions and human intervention.",
    "sources": [
     "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
@@ -7736,7 +7852,7 @@
    "who_it_is_for": "ChatGPT Enterprise workspace owners and administrators, enterprise IT, finance, FinOps, data and AI-program teams governing adoption and credit-based usage.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "The controls are Enterprise administration capabilities rather than a separately priced product. Enterprise seats and workspace credits are governed by the customer agreement, rate cards and order form; analytics estimates are planning aids, not invoices.",
+   "pricing": "Check your Enterprise agreement before setting a budget. Some workspaces draw from a shared credit pool. On eligible token-based contracts, OpenAI bills usage in US dollars at the agreed rates alongside any seat fees. Use the invoice to reconcile estimated costs.",
    "what_launched": "OpenAI introduced expanded ChatGPT Enterprise credit analytics and spend controls, including user, product and model breakdowns, a unified Cost API, workspace defaults, group limits, user overrides and increase requests.",
    "sources": [
     "https://openai.com/index/chatgpt-enterprise-spend-controls/",
@@ -7744,13 +7860,14 @@
     "https://help.openai.com/en/articles/20001001-setting-usage-limits-for-custom-roles-in-chatgpt-enterprise",
     "https://help.openai.com/en/articles/11487671-flexible-pricing-for-chatgpt-enterprise-plans",
     "https://help.openai.com/en/articles/8265053-what-is-chatgpt-enterprise",
-    "https://openai.com/business/pricing/"
+    "https://openai.com/business/pricing/",
+    "Enterprise token billing and seat fees | https://help.openai.com/en/articles/20001520-token-based-billing-for-chatgpt-enterprise"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-28",
-   "source_count": 6,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
+   "source_count": 7,
    "excerpt": "ChatGPT Enterprise now combines credit analytics with layered usage limits, but estimates, limits, overage controls and invoices remain different instruments."
   },
   {
@@ -7777,7 +7894,7 @@
    "who_it_is_for": "ChatGPT users who want reminders, recurring work, or monitoring tasks that run on a schedule.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "OpenAI lists 3 active tasks on Free and Go, 5 on Plus, 10 on Business and Edu, and 15 on Pro and Enterprise. Free recurring tasks are at most daily with flexible scheduling; hourly and exact times require an eligible paid plan.",
+   "pricing": "Free and Go allow 3 active tasks, Plus 5, Business and Edu 10, and Pro and Enterprise 15. Free tasks run once or at most daily in a flexible window. Free and Go exclude event triggers. Eligible paid plans allow hourly repeats and a specific start time, which can vary.",
    "what_launched": "OpenAI added a dedicated Scheduled page and improved one-time, recurring, and monitoring tasks in ChatGPT.",
    "sources": [
     "ChatGPT release notes - https://help.openai.com/en/articles/6825453-chatgpt-troubleshooting-guide",
@@ -7786,9 +7903,9 @@
     "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-10",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 4,
    "excerpt": "OpenAI updated ChatGPT Scheduled Tasks on June 17, 2026 with a dedicated management page, monitoring tasks, and improved scheduling controls."
   },
@@ -7816,8 +7933,8 @@
    "official_url": "https://allenai.org/blog/molmo-motion",
    "who_it_is_for": "Researchers and developers working on motion forecasting, robotics planning, vision-language systems, and controllable video research.",
    "api_available": null,
-   "open_source_or_open_weight": null,
-   "pricing": "The model weights, code, dataset, and benchmark are openly published; review the licenses and source terms for each artifact.",
+   "open_source_or_open_weight": "yes",
+   "pricing": "Ai2 publishes the code and trained weights under Apache 2.0. For MolmoMotion-1M and PointMotionBench, check each dataset’s README for the terms that apply to its source data.",
    "what_launched": "Ai2 released MolmoMotion models, code, MolmoMotion-1M data, and PointMotionBench for language-guided 3D motion forecasting.",
    "sources": [
     "Ai2 announcement - https://allenai.org/blog/molmo-motion",
@@ -7827,9 +7944,9 @@
     "Official model card - https://huggingface.co/allenai/MolmoMotion-4B-H1-F32"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-10",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 5,
    "excerpt": "Ai2 released MolmoMotion on June 17, 2026 with open models, code, data, and a benchmark for language-guided 3D motion forecasting."
   },
@@ -8151,19 +8268,20 @@
    "who_it_is_for": "Microsoft 365 Copilot organizations that want information workers to delegate longer document, research, communication, and coordination workflows.",
    "api_available": null,
    "open_source_or_open_weight": null,
-   "pricing": "Cowork requires Microsoft 365 Copilot and uses Copilot Credits for usage-based tasks; current rates and commitment options should be confirmed with Microsoft.",
+   "pricing": "Cowork uses Copilot Credits for metered tasks. Check your Copilot licence and ask your admin which spending policy includes you and enables Cowork. A low credit limit alone does not block access.",
    "what_launched": "Microsoft made Copilot Cowork generally available worldwide inside Microsoft 365 Copilot for complex, multi-step work.",
    "sources": [
     "Microsoft GA announcement - https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
     "Microsoft application card - https://learn.microsoft.com/en-us/microsoft-365/copilot/responsible-ai/copilot-cowork-application-card",
     "Microsoft Cowork FAQ - https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq",
-    "Microsoft 365 Copilot pricing - https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise"
+    "Microsoft 365 Copilot pricing - https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise",
+    "Access and spending policies | https://learn.microsoft.com/en-us/copilot/cowork/cowork-access"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-10",
-   "source_count": 4,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 5,
    "excerpt": "Microsoft made Copilot Cowork generally available worldwide on June 16, 2026 for Microsoft 365 Copilot customers."
   },
   {
@@ -8239,9 +8357,9 @@
     "Official pricing or plan information - https://www.microsoft.com/en-us/licensing/news/work-iq-general-availability"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-09",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 3,
    "excerpt": "Microsoft made Work IQ APIs generally available for agents that need permission-aware Microsoft 365 context, tools, and actions."
   },
@@ -9206,7 +9324,7 @@
    "who_it_is_for": "Developers, voice AI teams, call-center product teams, collaboration apps, and customer-support platforms.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "Krisp’s public API page lists Starter at $249/month with 45 included hours, three concurrent sessions and $7/hour overage, and Advanced at $799/month with 150 included hours, ten concurrent sessions and $6.50/hour overage. Enterprise pricing is custom. Krisp also advertises 60 minutes of signup credit; confirm current account terms before purchase. Public rates observed October 9, 2026 (UTC).",
+   "pricing": "Starter has no monthly fee and costs US$4 per hour of voice translation. Growth costs US$400 per month and includes US$400 of usage. Voice translation on Growth costs US$3 per hour. Krisp applies the monthly credit first. Unused credit expires at the end of the month. Enterprise pricing is custom. The pricing page offers US$30 in signup credit. The product page advertises 60 minutes of translation. Check your account balance before budgeting and count only the credit you actually receive. Prices checked December 14, 2026.",
    "what_launched": "Krisp opened a self-serve Voice Translation API for developers building real-time speech-to-speech translation into products.",
    "sources": [
     "Krisp API page: https://krisp.ai/developers/voice-translation-api/",
@@ -9217,7 +9335,7 @@
    "trust_label": "Recheck due",
    "evidence_state": "recheck_due",
    "last_verified": "2026-06-12",
-   "source_count": 3,
+   "source_count": 4,
    "excerpt": "Krisp opened a self-serve Voice Translation API for developers building real-time speech-to-speech translation into products."
   },
   {
@@ -9389,47 +9507,6 @@
    "excerpt": "Apple unveiled the next generation of Apple Intelligence and introduced Siri AI across its 2026 software platform updates."
   },
   {
-   "id": 913477,
-   "slug": "codex-roles-tools-and-workflows-update-2026-06-02-major-update",
-   "kingy_url": "https://kingy.ai/ai-launch-tracker/codex-roles-tools-and-workflows-update-2026-06-02-major-update/",
-   "title": "OpenAI expands Codex for every role, tool, and workflow",
-   "published_at": "2026-06-08T08:50:43Z",
-   "modified_at": "2026-06-12T07:11:09Z",
-   "company": null,
-   "launch_date": null,
-   "launch_type": [
-    "Major Update"
-   ],
-   "categories": [
-    "AI Agents",
-    "AI Coding Tools",
-    "AI Productivity Tools"
-   ],
-   "audiences": [
-    "Data Analysts",
-    "Designers",
-    "Developers",
-    "Product Managers"
-   ],
-   "attributes": [
-    "Creator-Friendly",
-    "Developer-Friendly"
-   ],
-   "official_url": null,
-   "who_it_is_for": null,
-   "api_available": null,
-   "open_source_or_open_weight": null,
-   "pricing": null,
-   "what_launched": null,
-   "sources": [],
-   "trust_status": "needs_verification",
-   "trust_label": "Unknown",
-   "evidence_state": "unknown",
-   "last_verified": null,
-   "source_count": 0,
-   "excerpt": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks."
-  },
-  {
    "id": 922624,
    "slug": "datadog-pup-cli-and-agent-skills-2026-06-05",
    "kingy_url": "https://kingy.ai/ai-launch-tracker/datadog-pup-cli-and-agent-skills-2026-06-05/",
@@ -9534,24 +9611,25 @@
    "attributes": [
     "Beginner-Friendly",
     "Clear Use Case",
-    "Creator-Friendly",
-    "Free Plan"
+    "Creator-Friendly"
    ],
    "official_url": "https://replit.com/blog/create-a-custom-shopify-store",
    "who_it_is_for": "Builders who want to turn a product idea into a custom Shopify-backed storefront without starting from a theme or writing the initial code manually.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Available through Replit and Shopify workflows; Replit plan, Shopify account, payments, and commerce costs apply.",
+   "pricing": "Replit lets all builders connect Shopify. To sell, claim the store, choose a Shopify plan and activate payments. Replit closed Starter to new users in November 2026. Existing Starter accounts still have limited access.",
    "what_launched": "Replit added a Shopify workflow where users can design and launch a custom storefront by chatting with Replit Agent, including generating a front end, creating a Shopify store, and adding products.",
    "sources": [
     "Replit announcement: https://replit.com/blog/create-a-custom-shopify-store",
-    "Replit Agent product page: https://replit.com/agent4"
+    "Replit Agent product page: https://replit.com/agent4",
+    "Setting up a store | https://docs.replit.com/build/ecommerce-store",
+    "Starter eligibility | https://docs.replit.com/billing/plans/starter-plan"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Replit added a Shopify workflow where users can design and launch a custom storefront by chatting with Replit Agent, including generating a front end, creating a Shopify store, and adding…"
   },
   {
@@ -9664,24 +9742,24 @@
    "attributes": [
     "Beginner-Friendly",
     "Business-Friendly",
-    "Clear Use Case",
-    "Free Plan"
+    "Clear Use Case"
    ],
    "official_url": "https://replit.com/blog/seo-agent",
    "who_it_is_for": "Replit builders who want an agent to audit semantic structure, metadata, crawlability, Open Graph previews, sitemap, robots.txt, and rendering for published apps.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Available inside Replit Growth/publishing workflows; access depends on Replit plan, app visibility, and product rollout.",
+   "pricing": "SEO Agent requires a paid Replit plan and a published app. Open Growth in the Project Editor to run a scan.",
    "what_launched": "Replit introduced SEO Agent, which scans published apps, identifies discoverability issues, and can apply fixes for web search and AI search visibility.",
    "sources": [
     "Replit announcement: https://replit.com/blog/seo-agent",
-    "Replit Agent product page: https://replit.com/agent4"
+    "Replit Agent product page: https://replit.com/agent4",
+    "SEO Agent requirements | https://docs.replit.com/build/improve-seo"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "Replit introduced SEO Agent, which scans published apps, identifies discoverability issues, and can apply fixes for web search and AI search visibility."
   },
   {
@@ -9813,6 +9891,53 @@
    "excerpt": "Microsoft introduced Scout, its first Autopilot agent, designed to stay active in the background, connect across Microsoft 365 apps, and help coordinate work under enterprise controls."
   },
   {
+   "id": 913477,
+   "slug": "codex-roles-tools-and-workflows-update-2026-06-02-major-update",
+   "kingy_url": "https://kingy.ai/ai-launch-tracker/codex-roles-tools-and-workflows-update-2026-06-02-major-update/",
+   "title": "OpenAI expands Codex for every role, tool, and workflow",
+   "published_at": "2026-06-08T08:50:43Z",
+   "modified_at": "2026-06-12T07:11:09Z",
+   "company": "OpenAI",
+   "launch_date": "2026-06-02",
+   "launch_type": [
+    "Major Update"
+   ],
+   "categories": [
+    "AI Agents",
+    "AI Coding Tools",
+    "AI Productivity Tools"
+   ],
+   "audiences": [
+    "Data Analysts",
+    "Designers",
+    "Developers",
+    "Product Managers"
+   ],
+   "attributes": [
+    "API Available",
+    "Clear Use Case",
+    "Creator-Friendly",
+    "Developer-Friendly",
+    "Paid Only"
+   ],
+   "official_url": "https://openai.com/index/codex-for-every-role-tool-workflow/",
+   "who_it_is_for": "Teams that want Codex to support coding, review, analysis, documentation, workflows, and role-specific work across tools.",
+   "api_available": "yes",
+   "open_source_or_open_weight": "no",
+   "pricing": "Available through eligible OpenAI/Codex plans and surfaces; usage depends on workspace, plan, and feature rollout.",
+   "what_launched": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks.",
+   "sources": [
+    "OpenAI announcement: https://openai.com/index/codex-for-every-role-tool-workflow/",
+    "OpenAI Codex product page: https://openai.com/codex/"
+   ],
+   "trust_status": "verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
+   "last_verified": "2026-06-08",
+   "source_count": 2,
+   "excerpt": "OpenAI expanded Codex across roles, tools, and workflows, positioning it as a broader professional agent for software-adjacent and knowledge-work tasks."
+  },
+  {
    "id": 911206,
    "slug": "minimax-m3",
    "kingy_url": "https://kingy.ai/ai-launch-tracker/minimax-m3/",
@@ -9841,7 +9966,7 @@
    "who_it_is_for": "Developers, AI engineers, agent builders, and research teams evaluating coding, multimodal, or long-context model workflows.",
    "api_available": "yes",
    "open_source_or_open_weight": "yes",
-   "pricing": "MiniMax offers M3 through paid Token Plans and usage-based API pricing. API cost varies by input length and service tier; verify current rates on official MiniMax pages.",
+   "pricing": "MiniMax lists M3 under Legacy Models for pay-as-you-go API billing. Rates depend on input length and service tier. M Plan lists M3.1 Flash, a separate model. Existing Token Plan subscribers can keep their benefits.",
    "what_launched": "MiniMax released M3 for coding, agent workflows, long-context reasoning, and native image and video understanding through MiniMax Code, Token Plans, and API access.",
    "sources": [
     "Official MiniMax M3 announcement - https://www.minimax.io/blog/minimax-m3",
@@ -10207,17 +10332,18 @@
    "who_it_is_for": "Teams that want managed agent runtime, sandboxing, stateful sessions, code execution, web access, and Google-hosted infrastructure without building orchestration from scratch.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "Managed Agents remains in public preview. Current documentation offers a free tier with rate limits and usage quotas, alongside pay-as-you-go Gemini model-token and tool usage. Environment compute is not billed during the preview; a single interaction can trigger multiple reasoning loops.",
+   "pricing": "The Antigravity agent has a free quota and rate limit. Paid usage depends on model tokens and tools. Google waives environment compute charges during the managed agents preview.",
    "what_launched": "Google launched Managed Agents in the Gemini API, allowing developers to run Antigravity or custom agents in secure Google-hosted Linux sandboxes using markdown-defined instructions and skills.",
    "sources": [
     "Google announcement: https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/",
-    "Gemini API agents docs: https://ai.google.dev/gemini-api/docs/agents"
+    "Gemini API agents docs: https://ai.google.dev/gemini-api/docs/agents",
+    "Antigravity quotas and billing | https://aistudio.google.com/docs/antigravity-agent"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "Google launched Managed Agents in the Gemini API, allowing developers to run Antigravity or custom agents in secure Google-hosted Linux sandboxes using markdown-defined instructions and skills."
   },
   {
@@ -10556,7 +10682,7 @@
    "who_it_is_for": "Eligible organizations evaluating repeatable, shared workflows with administrators who can limit creation, sharing, tools and write actions. The preview is best suited to bounded tasks with visible evidence and human approval for consequential changes.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "The initial free-use period ended May 6, 2026. Current official guidance uses workspace credits, with included or additional credits depending on plan and terms. Kingy found no universal standalone per-agent rate; administrators should verify live workspace pricing and usage controls.",
+   "pricing": "OpenAI started charging credits on May 6, 2026. On eligible credit-based plans, a billable API trigger draws from the shared workspace balance. It leaves the access token owner’s included ChatGPT allowance intact.",
    "what_launched": "OpenAI introduced Workspace Agents in research preview on April 22, 2026. The announcement now carries a general-availability notice for ChatGPT Business, Enterprise and Edu. Older announcement text and the product page still list research preview, including Teachers; those pages do not establish current Teachers availability consistently. These shared, Codex-powered agents can use tools and schedules under workspace permissions.",
    "sources": [
     "https://openai.com/index/introducing-workspace-agents-in-chatgpt/",
@@ -10565,9 +10691,9 @@
     "https://help.openai.com/en/articles/20001143-chatgpt-workspace-agents-for-enterprise-and-business"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-29",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 4,
    "excerpt": "Workspace Agents brings shared, Codex-powered agents to eligible ChatGPT workspaces with tools, schedules, Slack use and administrator controls in research preview."
   },
@@ -10612,9 +10738,9 @@
     "Gemini API docs: https://ai.google.dev/gemini-api/docs/interactions/deep-research"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Google introduced Deep Research and Deep Research Max in the Gemini API with MCP support, native visualizations, planning controls, and richer long-horizon research workflows."
   },
@@ -10825,24 +10951,25 @@
     "Beginner-Friendly",
     "Business-Friendly",
     "Clear Use Case",
-    "Creator-Friendly",
-    "Free Plan"
+    "Creator-Friendly"
    ],
    "official_url": "https://replit.com/blog/introducing-agent-4-built-for-creativity",
    "who_it_is_for": "Non-technical and technical builders who want an agent to turn natural-language ideas into apps, designs, dashboards, and connected tools.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Available through Replit plan credits and usage limits; exact access depends on plan.",
+   "pricing": "Replit closed Starter to new users in November 2026. Eligible new users can try Core for three days. Existing Starter accounts have a limited Free Mode allowance. Power and Max modes use monthly credits.",
    "what_launched": "Replit introduced Agent 4 as its faster, more versatile app-building agent with creative workflows, design canvas, planning, parallel tasks, collaboration, and integrations.",
    "sources": [
     "Replit announcement: https://replit.com/blog/introducing-agent-4-built-for-creativity",
-    "Replit changelog: https://docs.replit.com/updates/2026/03/13/changelog"
+    "Replit changelog: https://docs.replit.com/updates/2026/03/13/changelog",
+    "Starter eligibility | https://docs.replit.com/billing/plans/starter-plan",
+    "Agent modes | https://docs.replit.com/chat/agent-modes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 3,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 5,
    "excerpt": "Replit introduced Agent 4 as its faster, more versatile app-building agent with creative workflows, design canvas, planning, parallel tasks, collaboration, and integrations."
   },
   {
@@ -11047,8 +11174,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Sonnet 4.6 (claude-sonnet-4-6) and made it the default model in claude.ai and Claude Cowork for Free and Pro plans. Anthropic describes it as an upgrade across coding,…"
@@ -11273,8 +11400,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Opus 4.6 (claude-opus-4-6) on claude.ai, the API and major cloud platforms. It was the first Opus-class model with a 1M token context window, in beta at launch,…"
@@ -11619,13 +11746,14 @@
    "what_launched": "Google Cloud introduced BigQuery Agent Analytics, an ADK plugin for streaming agent interaction data into BigQuery for analysis, dashboards, and optimization.",
    "sources": [
     "Google Cloud announcement: https://cloud.google.com/blog/products/data-analytics/introducing-bigquery-agent-analytics",
-    "Google Cloud release notes: https://docs.cloud.google.com/release-notes"
+    "Google Cloud release notes: https://docs.cloud.google.com/release-notes",
+    "BigQuery analytics integrations | https://docs.cloud.google.com/bigquery/docs/bigquery-agent-analytics"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 3,
    "excerpt": "Google Cloud introduced BigQuery Agent Analytics, an ADK plugin for streaming agent interaction data into BigQuery for analysis, dashboards, and optimization."
   },
   {
@@ -11800,9 +11928,9 @@
     "Vertex AI Agent Builder product page: https://cloud.google.com/products/gemini-enterprise-agent-platform"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "Google Cloud announced expanded ways to build and scale AI agents with Vertex AI Agent Builder, reinforcing the platform’s agent development and deployment story."
   },
@@ -11889,8 +12017,8 @@
     "Claude model deprecations: https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Source-verified",
-   "evidence_state": "source_verified",
+   "trust_label": "Recheck due",
+   "evidence_state": "recheck_due",
    "last_verified": "2026-11-03",
    "source_count": 5,
    "excerpt": "Anthropic released Claude Haiku 4.5, its small model, for all users on launch day. The API ID is claude-haiku-4-5-20251001, with a 200K token context window and 64K max output. Anthropic…"
@@ -12017,19 +12145,20 @@
    "who_it_is_for": "Teams building production agents that need workflow design, embedded chat UI, connectors, evals, and deployment-adjacent tooling.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "Included with standard OpenAI API model pricing at launch for available components; availability varied by component and workspace eligibility.",
+   "pricing": "The launch used standard API model pricing for eligible components. OpenAI closed Agent Builder and its hosted Evals tools on November 30, 2026.",
    "what_launched": "OpenAI launched AgentKit with Agent Builder, Connector Registry, ChatKit, and new Evals capabilities for agent development and optimization.",
    "sources": [
     "OpenAI announcement: https://openai.com/index/introducing-agentkit/",
     "OpenAI Agents SDK docs: https://developers.openai.com/api/docs/guides/agents",
     "https://openai.com/index/introducing-agentkit/",
-    "https://developers.openai.com/api/docs/deprecations"
+    "https://developers.openai.com/api/docs/deprecations",
+    "ChatKit server integration | https://developers.openai.com/api/docs/guides/chatkit"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 3,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "OpenAI launched AgentKit with Agent Builder, Connector Registry, ChatKit, and new Evals capabilities for agent development and optimization."
   },
   {
@@ -12508,17 +12637,19 @@
    "who_it_is_for": "Users and teams that need end-to-end task execution across research, browsing, documents, spreadsheets, and web workflows.",
    "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Available for eligible ChatGPT Pro, Plus, and Team plans at launch, with plan-based access and limits.",
+   "pricing": "ChatGPT agent launched for Pro, Plus and Team in July 2025. Enterprise and Edu access followed in August. OpenAI has since removed the separate agent mode.",
    "what_launched": "OpenAI introduced ChatGPT agent as a unified agentic system combining research, browser action, code execution, and connected app workflows.",
    "sources": [
     "Official source: https://openai.com/index/introducing-chatgpt-agent/",
-    "Supporting source: https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes"
+    "Supporting source: https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes",
+    "Where to request tasks today | https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "Chat and Work rollout | https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "OpenAI introduced ChatGPT agent as a unified agentic system combining research, browser action, code execution, and connected app workflows."
   },
   {
@@ -12740,9 +12871,9 @@
     "ElevenLabs docs: https://elevenlabs.io/docs/overview/intro"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 3,
    "excerpt": "ElevenLabs introduced Eleven v3 alpha, a more expressive text-to-speech model with multi-speaker dialogue, audio tags, and 70-plus languages."
   },
@@ -12949,7 +13080,6 @@
     "YouTubers"
    ],
    "attributes": [
-    "API Available",
     "Beginner-Friendly",
     "Business-Friendly",
     "Clear Use Case",
@@ -12959,21 +13089,22 @@
    ],
    "official_url": "https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/",
    "who_it_is_for": "Filmmakers, creators, designers, marketers, creative agencies, YouTubers, and enterprise teams experimenting with generated video, image, and audio assets.",
-   "api_available": "yes",
+   "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "Veo 3 launched for Ultra subscribers in the United States in Gemini and Flow, and for enterprise users on Vertex AI; Imagen 4 access varies by product.",
+   "pricing": "Veo 3 launched for US Ultra subscribers in Gemini and Flow and for enterprise customers on Vertex AI. The API status below covers the original Veo 3.0 and Imagen 4 generation models in the Gemini API.",
    "what_launched": "Google announced Veo 3 for video generation with native audio, Imagen 4 for higher-quality image generation, Lyria 2 updates, and Flow as an AI filmmaking tool built around its media models.",
    "sources": [
     "Google generative media launch post: https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/",
     "Gemini I/O product updates: https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025/",
     "Google Cloud Vertex AI media models: https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai",
-    "Google DeepMind Veo product page: https://deepmind.google/models/veo/"
+    "Google DeepMind Veo product page: https://deepmind.google/models/veo/",
+    "Veo and Imagen shutdown dates | https://aistudio.google.com/docs/deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-07-10",
-   "source_count": 4,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 5,
    "excerpt": "Google announced Veo 3 for video generation with native audio, Imagen 4 for higher-quality image generation, Lyria 2 updates, and Flow as an AI filmmaking tool built around its media…"
   },
   {
@@ -13180,31 +13311,30 @@
     "Founders"
    ],
    "attributes": [
-    "API Available",
     "Beginner-Friendly",
     "Business-Friendly",
     "Clear Use Case",
     "Creator-Friendly",
     "Developer-Friendly",
-    "Free Plan",
     "Traction Signal"
    ],
    "official_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-updates/",
    "who_it_is_for": "Developers, designers, founders, and teams using Gemini for app generation, UI coding, code editing, and agentic workflows.",
-   "api_available": "yes",
+   "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "The May 2025 preview was offered through the Gemini API in Google AI Studio and Vertex AI. Google’s API catalog, checked October 9, 2026, lists gemini-2.5-pro but restricts 2.5 model access to users who actively used them in the past. It says the models are not deprecated and directs new projects to current recommended models. Confirm the exact endpoint and account access before relying on the launch-era offer.",
+   "pricing": "Google shut down gemini-2.5-pro-preview-05-06 on December 2, 2025. The availability fields below refer to that preview. Since December 1, 2026, calls to the separate gemini-2.5-pro name run on Gemini 3.8 Flash at its rates.",
    "what_launched": "Google released early access to an updated Gemini 2.5 Pro Preview focused on coding and building rich interactive web apps.",
    "sources": [
     "Google Gemini product announcement: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-updates/",
     "Google Developers Blog coding update: https://developers.googleblog.com/gemini-2-5-pro-io-improved-coding-performance/",
-    "Google AI Gemini API model docs: https://ai.google.dev/gemini-api/docs/models"
+    "Google AI Gemini API model docs: https://ai.google.dev/gemini-api/docs/models",
+    "Preview shutdown and current routing | https://aistudio.google.com/docs/deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 3,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Google released early access to an updated Gemini 2.5 Pro Preview focused on coding and building rich interactive web apps."
   },
   {
@@ -13378,22 +13508,23 @@
    ],
    "official_url": "https://openai.com/index/introducing-o3-and-o4-mini/",
    "who_it_is_for": "Advanced ChatGPT users, developers, analysts, researchers, and operators who need stronger reasoning for coding, math, visual analysis, research, and tool-using tasks.",
-   "api_available": null,
+   "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "At launch, eligible ChatGPT and API users had access with model-specific limits and API pricing. OpenAI has retired o4-mini in ChatGPT and shut both listed o4-mini API IDs; o3 API removal is scheduled for December 11, 2026.",
+   "pricing": "OpenAI billed API requests by usage. Both models have shut down, so the prices on the archived model pages are historical.",
    "what_launched": "OpenAI released o3 and o4-mini, reasoning models designed to solve harder multi-step tasks and use tools such as web search, Python, file analysis, vision, and image generation.",
    "sources": [
     "OpenAI launch post: https://openai.com/index/introducing-o3-and-o4-mini/",
     "OpenAI o4-mini model docs: https://developers.openai.com/api/docs/models/o4-mini",
     "OpenAI reasoning guide: https://developers.openai.com/api/docs/guides/reasoning-best-practices",
     "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models",
-    "https://developers.openai.com/api/docs/deprecations"
+    "https://developers.openai.com/api/docs/deprecations",
+    "OpenAI o3 shutdown status | https://developers.openai.com/api/docs/models/o3"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 5,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 6,
    "excerpt": "OpenAI released o3 and o4-mini, reasoning models designed to solve harder multi-step tasks and use tools such as web search, Python, file analysis, vision, and image generation."
   },
   {
@@ -13463,6 +13594,7 @@
     "Operators"
    ],
    "attributes": [
+    "API Available",
     "Business-Friendly",
     "Clear Use Case",
     "Developer-Friendly",
@@ -13471,21 +13603,23 @@
    ],
    "official_url": "https://openai.com/index/gpt-4-1/",
    "who_it_is_for": "Developers building coding tools, agents, document workflows, customer support systems, and long-context applications.",
-   "api_available": null,
+   "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "API pricing launched with per-token rates for GPT-4.1, mini, and nano; see OpenAI pricing for current rates.",
+   "pricing": "OpenAI bills GPT-4.1 and GPT-4.1 mini by token. Both are deprecated and scheduled to shut down on January 14, 2027. The nano API closed on October 23, 2026.",
    "what_launched": "OpenAI launched GPT-4.1, GPT-4.1 mini, and GPT-4.1 nano in the API with improvements in coding, instruction following, and long context.",
    "sources": [
     "OpenAI GPT-4.1 launch post: https://openai.com/index/gpt-4-1/",
     "OpenAI API GPT-4.1 model docs: https://developers.openai.com/api/docs/models/gpt-4.1",
     "https://developers.openai.com/api/docs/deprecations",
-    "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models"
+    "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models",
+    "GPT-4.1 mini status | https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "GPT-4.1 nano status | https://developers.openai.com/api/docs/models/gpt-4.1-nano"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 4,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 6,
    "excerpt": "OpenAI launched GPT-4.1, GPT-4.1 mini, and GPT-4.1 nano in the API with improvements in coding, instruction following, and long context."
   },
   {
@@ -13784,7 +13918,6 @@
     "Students"
    ],
    "attributes": [
-    "API Available",
     "Beginner-Friendly",
     "Business-Friendly",
     "Clear Use Case",
@@ -13794,20 +13927,21 @@
    ],
    "official_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/",
    "who_it_is_for": "Developers, Gemini Advanced users, enterprise AI teams, researchers, students, and builders working on difficult reasoning, coding, and multimodal tasks.",
-   "api_available": "yes",
+   "api_available": "no",
    "open_source_or_open_weight": "no",
-   "pricing": "At the March 2025 launch, Gemini 2.5 Pro Experimental was available in Google AI Studio and to Gemini Advanced users, with Vertex AI planned. Google’s API catalog, checked October 9, 2026, lists gemini-2.5-pro but limits 2.5 model access to users who actively used them in the past. It says these models are not deprecated; new projects should use its current recommended models. API access does not establish access through a Gemini consumer subscription.",
+   "pricing": "Gemini 2.5 Pro Experimental launched in Google AI Studio and the Gemini app for Advanced subscribers. Google shut down the experimental API name on June 26, 2025. The availability fields refer to that version.",
    "what_launched": "Google launched Gemini 2.5 Pro Experimental as a thinking model focused on reasoning, coding, multimodal analysis, and long-context work.",
    "sources": [
     "Google DeepMind launch post: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/",
     "Gemini API release notes: https://ai.google.dev/gemini-api/docs/changelog",
-    "Gemini model docs: https://ai.google.dev/gemini-api/docs/models"
+    "Gemini model docs: https://ai.google.dev/gemini-api/docs/models",
+    "Google model retirement and routing | https://aistudio.google.com/docs/deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 3,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 4,
    "excerpt": "Google launched Gemini 2.5 Pro Experimental as a thinking model focused on reasoning, coding, multimodal analysis, and long-context work."
   },
   {
@@ -13844,17 +13978,20 @@
    "who_it_is_for": "Designers, marketers, educators, creators, small businesses, product teams, and ChatGPT users making useful visual assets, diagrams, ads, or social content.",
    "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "Available through ChatGPT image generation access and OpenAI product rules; limits and availability vary by plan and product surface.",
+   "pricing": "Free accounts have limited image creation in ChatGPT. Developers can still generate images through the API. OpenAI retired gpt-image-1, the original model for this launch, on October 23, 2026.",
    "what_launched": "OpenAI added advanced image generation to GPT-4o, emphasizing prompt following, text rendering, photorealism, visual editing, and image creation from chat context.",
    "sources": [
     "OpenAI launch post: https://openai.com/index/introducing-4o-image-generation/",
-    "OpenAI Help Center: https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+    "OpenAI Help Center: https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+    "Original 4o image model in the API | https://openai.com/index/image-generation-api/",
+    "OpenAI API shutdown dates | https://developers.openai.com/api/docs/deprecations",
+    "Current image generation and editing guide | https://developers.openai.com/api/docs/guides/image-generation"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 2,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
+   "source_count": 5,
    "excerpt": "OpenAI added advanced image generation to GPT-4o, emphasizing prompt following, text rendering, photorealism, visual editing, and image creation from chat context."
   },
   {
@@ -14034,9 +14171,9 @@
     "OpenAI API deprecations: https://developers.openai.com/api/docs/deprecations"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 4,
    "excerpt": "OpenAI released GPT-4.5 as a research preview of its strongest GPT chat model, emphasizing broader knowledge, creativity, and natural collaboration."
   },
@@ -14310,9 +14447,9 @@
     "OpenAI Help Center: https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 2,
    "excerpt": "OpenAI launched deep research in ChatGPT as an agentic research capability that plans, searches the public web, analyzes sources, and synthesizes cited reports for complex questions."
   },
@@ -15147,9 +15284,9 @@
     "OpenAI Help Center: https://help.openai.com/en/articles/9237897-chatgpt-search"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-15",
    "source_count": 2,
    "excerpt": "OpenAI launched ChatGPT search, adding timely web answers with source links inside ChatGPT conversations and making search a native assistant workflow."
   },
@@ -16355,9 +16492,9 @@
     "GitHub Copilot Extensions sunset notice: https://github.blog/changelog/2025-09-24-deprecate-github-copilot-extensions-github-apps/"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
    "source_count": 2,
    "excerpt": "GitHub introduced Copilot Extensions so partners and developer tools could connect into Copilot Chat experiences."
   },
@@ -16383,6 +16520,7 @@
     "Students"
    ],
    "attributes": [
+    "API Available",
     "Beginner-Friendly",
     "Business-Friendly",
     "Clear Use Case",
@@ -16392,21 +16530,22 @@
    ],
    "official_url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/",
    "who_it_is_for": "General ChatGPT users, students, creators, developers, and teams that need a stronger everyday multimodal assistant.",
-   "api_available": "no",
+   "api_available": "yes",
    "open_source_or_open_weight": "no",
-   "pricing": "GPT-4o launched in free and paid ChatGPT plans with separate API pricing. ChatGPT retired it in 2026, and the May 2024 API snapshot shut down October 23, 2026; other API snapshots have separate deadlines.",
+   "pricing": "OpenAI bills GPT-4o API usage separately from ChatGPT. OpenAI lists January 14, 2027 as the shutdown date for gpt-4o, gpt-4o-2024-08-06 and gpt-4o-2024-11-20.",
    "what_launched": "OpenAI introduced GPT-4o as a flagship multimodal model for ChatGPT with faster GPT-4-level intelligence across text, vision, and voice-oriented experiences.",
    "sources": [
     "Official source: https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/",
     "Supporting source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models",
-    "https://developers.openai.com/api/docs/deprecations"
+    "https://developers.openai.com/api/docs/deprecations",
+    "GPT-4o model versions | https://developers.openai.com/api/docs/models/gpt-4o"
    ],
    "trust_status": "verified",
-   "trust_label": "Recheck due",
-   "evidence_state": "recheck_due",
-   "last_verified": "2026-06-08",
-   "source_count": 4,
+   "trust_label": "Source-verified",
+   "evidence_state": "source_verified",
+   "last_verified": "2026-12-14",
+   "source_count": 5,
    "excerpt": "OpenAI introduced GPT-4o as a flagship multimodal model for ChatGPT with faster GPT-4-level intelligence across text, vision, and voice-oriented experiences."
   },
   {

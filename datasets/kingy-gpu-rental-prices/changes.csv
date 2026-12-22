@@ -73,3 +73,19 @@ snapshot_date,provider,gpu,sku,pricing_type,previous_usd_per_gpu_hour,previous_s
 2026-12-16,Vast.ai,H200,H200 (marketplace median),marketplace,4.7363,2026-12-15,4.6732,-1.33,https://vast.ai/pricing
 2026-12-16,Vast.ai,B200,B200 (marketplace median),marketplace,8.1266,2026-12-15,8.1258,-0.01,https://vast.ai/pricing
 2026-12-16,Vast.ai,B300,B300 (marketplace median),marketplace,9.7503,2026-12-15,9.5002,-2.57,https://vast.ai/pricing
+2026-12-18,Vast.ai,H100,H100 SXM (marketplace median),marketplace,2.1622,2026-12-16,3.371,55.91,https://vast.ai/pricing
+2026-12-18,Vast.ai,H200,H200 (marketplace median),marketplace,4.6732,2026-12-16,4.6399,-0.71,https://vast.ai/pricing
+2026-12-18,Vast.ai,B200,B200 (marketplace median),marketplace,8.1258,2026-12-16,7.9695,-1.92,https://vast.ai/pricing
+2026-12-18,Vast.ai,B300,B300 (marketplace median),marketplace,9.5002,2026-12-16,9.4382,-0.65,https://vast.ai/pricing
+2026-12-20,Vast.ai,H100,H100 SXM (marketplace median),marketplace,3.371,2026-12-18,3.2152,-4.62,https://vast.ai/pricing
+2026-12-20,Vast.ai,H200,H200 (marketplace median),marketplace,4.6399,2026-12-18,4.6721,0.69,https://vast.ai/pricing
+2026-12-20,Vast.ai,B200,B200 (marketplace median),marketplace,7.9695,2026-12-18,7.5017,-5.87,https://vast.ai/pricing
+2026-12-20,Vast.ai,B300,B300 (marketplace median),marketplace,9.4382,2026-12-18,9.7516,3.32,https://vast.ai/pricing
+2026-12-21,Vast.ai,H100,H100 SXM (marketplace median),marketplace,3.2152,2026-12-20,3.4013,5.79,https://vast.ai/pricing
+2026-12-21,Vast.ai,H200,H200 (marketplace median),marketplace,4.6721,2026-12-20,4.3786,-6.28,https://vast.ai/pricing
+2026-12-21,Vast.ai,B200,B200 (marketplace median),marketplace,7.5017,2026-12-20,7.657,2.07,https://vast.ai/pricing
+2026-12-21,Vast.ai,B300,B300 (marketplace median),marketplace,9.7516,2026-12-20,9.5654,-1.91,https://vast.ai/pricing
+2026-12-22,Vast.ai,H100,H100 SXM (marketplace median),marketplace,3.4013,2026-12-21,2.3696,-30.33,https://vast.ai/pricing
+2026-12-22,Vast.ai,H200,H200 (marketplace median),marketplace,4.3786,2026-12-21,4.3794,0.02,https://vast.ai/pricing
+2026-12-22,Vast.ai,B200,B200 (marketplace median),marketplace,7.657,2026-12-21,7.5013,-2.03,https://vast.ai/pricing
+2026-12-22,Vast.ai,B300,B300 (marketplace median),marketplace,9.5654,2026-12-21,9.6571,0.96,https://vast.ai/pricing
