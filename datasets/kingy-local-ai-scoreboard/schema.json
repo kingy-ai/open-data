@@ -47,7 +47,7 @@
    "job_<id>": "job score: share of hidden checks passed, averaged over three runs (job ids are in jobs.csv)",
    "writing_time_hours": "total time of the model requests that got a reply in the 27 runs, timed by our test program from sending each request to getting the full reply (includes reading the prompt and, for models running on a different machine from the test program, the connection)",
    "tokens_per_second": "tokens written divided by the time spent writing them, from llama.cpp timing (reading the prompt left out); not tokens divided by writing_time_hours; job set 0.2 rows also count replies from set-aside attempts that were run again, job set 0.3 rows do not",
-   "replies": "model replies in the 27 runs",
+   "replies": "Legacy count for the 27 runs. For gpt-oss-20b on the M4 Pro MacBook Pro this counts 107 requests, including one failure. Use completed_replies for the cutoff denominator where available.",
    "replies_cut_off": "replies that hit the length limit before finishing",
    "card_memory_peak_gib / card_memory_total_gib": "rented RTX 5080 and RTX 4070 Ti, and Qwen4 35B A3B on the rented RTX 4090 and RTX 5090, only: peak graphics memory used (nvidia-smi) and the card's total",
    "source_url": "the page to cite",
@@ -59,7 +59,11 @@
    "total_run_seconds": "December 4 pair only. Total elapsed seconds over 27 trials including tools, repairs and grading. writing_time_hours is blank on these two rows.",
    "engine_name": "Software running the model. Independent of the model file distributor.",
    "engine_version": "Exact recorded version, build number, release tag or commit. Read as text.",
-   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources."
+   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.",
+   "requests": "Recorded calls, including failures. Blank or null means unverified.",
+   "completed_replies": "Calls that returned a reply, including replies cut off at the token limit. Blank or null means unverified.",
+   "timed_replies": "Replies with recorded generation timing. Blank or null means unverified.",
+   "failed_requests": "Calls that failed without a reply. Blank or null means unverified."
   },
   "runs.csv": {
    "job_set / model / model_id / machine / machine_id": "as in scores.csv",
@@ -89,7 +93,7 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-22-r1",
+ "edition": "v2-js0.3-2026-12-22-r2",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",

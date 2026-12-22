@@ -1,6 +1,12 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-22-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-22-r2` · CC BY 4.0
+
+## MacBook Pro reply counts
+
+On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed before returning a reply. One of the 106 timed replies reached the 16,384-token limit. Generation averaged 70.1 tokens per second. The score remains 89.5.
+
+The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
 Kingy measured these results from November 14 to December 7, 2026 UTC. This reanalysis uses the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
@@ -161,7 +167,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `job_<id>` — job score: share of hidden checks passed, averaged over three runs (job ids are in jobs.csv)
 - `writing_time_hours` — total time of the model requests that got a reply in the 27 runs, timed by our test program from sending each request to getting the full reply (includes reading the prompt and, for models running on a different machine from the test program, the connection)
 - `tokens_per_second` — tokens written divided by the time spent writing them, from llama.cpp timing (reading the prompt left out); not tokens divided by writing_time_hours; job set 0.2 rows also count replies from set-aside attempts that were run again, job set 0.3 rows do not
-- `replies` — model replies in the 27 runs
+- `replies` — Legacy count for the 27 runs. For gpt-oss-20b on the M4 Pro MacBook Pro this counts 107 requests, including one failure. Use completed_replies for the cutoff denominator where available.
 - `replies_cut_off` — replies that hit the length limit before finishing
 - `card_memory_peak_gib / card_memory_total_gib` — rented RTX 5080 and RTX 4070 Ti, and Qwen4 35B A3B on the rented RTX 4090 and RTX 5090, only: peak graphics memory used (nvidia-smi) and the card's total
 - `source_url` — the page to cite

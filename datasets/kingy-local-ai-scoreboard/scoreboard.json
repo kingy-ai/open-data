@@ -49,7 +49,7 @@
    }
   ],
   "disclosure": "Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop and the two Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Curtis Pyke picks the best creative results without knowing which model made them.",
-  "edition": "v2-js0.3-2026-12-22-r1",
+  "edition": "v2-js0.3-2026-12-22-r2",
   "correction": "https://kingy.ai/corrections/#local-ai-scoreboard-rescore-2026-12-11",
   "grading_editions": {
    "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
@@ -238,7 +238,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12611",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -283,7 +287,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -328,7 +336,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -373,7 +385,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "commit 74e7f44",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -418,7 +434,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "12458",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -463,7 +483,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -508,7 +532,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -553,7 +581,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -598,7 +630,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -643,7 +679,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -688,7 +728,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12611",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -733,7 +777,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -778,7 +826,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -823,7 +875,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -868,7 +924,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -913,7 +973,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -958,7 +1022,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_path_audit"
+   "engine_source": "server_path_audit",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1003,7 +1071,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1048,7 +1120,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1093,7 +1169,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1138,7 +1218,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1183,7 +1267,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1228,7 +1316,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1273,7 +1365,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1318,7 +1414,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1363,7 +1463,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1408,7 +1512,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1453,7 +1561,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12823",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1498,7 +1610,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "commit 74e7f44",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1543,7 +1659,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1588,7 +1708,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12823",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1633,7 +1757,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "commit 74e7f44",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1678,7 +1806,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "commit 74e7f44",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1723,7 +1855,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12823",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1768,7 +1904,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12823",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1813,7 +1953,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12611",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1858,7 +2002,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1903,7 +2051,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1948,7 +2100,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -1993,7 +2149,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2038,7 +2198,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2083,7 +2247,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2128,7 +2296,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2173,7 +2345,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2218,7 +2394,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2263,7 +2443,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2308,7 +2492,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "11538",
-   "engine_source": "server_record"
+   "engine_source": "server_record",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2353,7 +2541,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12199",
-   "engine_source": "launch_script"
+   "engine_source": "launch_script",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2398,7 +2590,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12199",
-   "engine_source": "launch_script"
+   "engine_source": "launch_script",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2443,7 +2639,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12199",
-   "engine_source": "launch_script"
+   "engine_source": "launch_script",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2488,7 +2688,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12199",
-   "engine_source": "launch_script"
+   "engine_source": "launch_script",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2533,7 +2737,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "b12199",
-   "engine_source": "launch_script"
+   "engine_source": "launch_script",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2578,7 +2786,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "12359",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": 107,
+   "completed_replies": 106,
+   "timed_replies": 106,
+   "failed_requests": 1
   },
   {
    "job_set": "0.3",
@@ -2623,7 +2835,11 @@
    "total_run_seconds": "",
    "engine_name": "llama.cpp",
    "engine_version": "12359",
-   "engine_source": "version_log"
+   "engine_source": "version_log",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2668,7 +2884,11 @@
    "total_run_seconds": "4265.71",
    "engine_name": "llama.cpp",
    "engine_version": "b12973",
-   "engine_source": "test_receipt"
+   "engine_source": "test_receipt",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   },
   {
    "job_set": "0.3",
@@ -2713,7 +2933,11 @@
    "total_run_seconds": "2873.05",
    "engine_name": "llama.cpp",
    "engine_version": "b12973",
-   "engine_source": "test_receipt"
+   "engine_source": "test_receipt",
+   "requests": null,
+   "completed_replies": null,
+   "timed_replies": null,
+   "failed_requests": null
   }
  ],
  "runs": [

@@ -1,4 +1,14 @@
-# v2-js0.3-2026-12-22-r1
+# v2-js0.3-2026-12-22-r2
+
+## December 22 reply counts
+
+On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed before returning a reply. One of the 106 timed replies reached the 16,384-token limit. Generation averaged 70.1 tokens per second. The score remains 89.5.
+
+The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
+
+The previous release was `v2-js0.3-2026-12-22-r1`. Its run times and all original scores remain unchanged.
+
+## Earlier release v2-js0.3-2026-12-22-r1
 
 ## December 22 run times
 
@@ -10,7 +20,7 @@ In four gpt-oss-20b file-search runs (`job_id` `tools`: run 1 on the MacBook Pro
 
 If the connection to the model dropped, our test program sent the same request again. Only the attempt that got a reply is timed. Runs that were set aside and run again are not included.
 
-Existing columns stay in order and the three new columns come last. The previous release is v2-js0.3-2026-12-20-r1.
+Existing columns stay in order and the three new columns come last. That release followed v2-js0.3-2026-12-20-r1.
 
 ## December 20 file-search correction
 
