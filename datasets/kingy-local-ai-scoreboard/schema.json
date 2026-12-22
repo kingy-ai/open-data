@@ -71,7 +71,10 @@
    "grading_edition": "Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.",
    "engine_name": "Software running the model. Independent of the model file distributor.",
    "engine_version": "Exact recorded version, build number, release tag or commit. Read as text.",
-   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources."
+   "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.",
+   "reply_seconds": "seconds spent waiting for the model's replies in that run, added up over every try and tool step and timed by our test program from sending each request to getting the full reply (includes thinking, reading the prompt and, for models running on a different machine from the test program, the connection; leaves out our marking and requests that failed)",
+   "output_tokens": "tokens the model wrote in that run, thinking included, added up over every try and tool step",
+   "tries": "1 to 3: how many times the model wrote its answer. A second or third try follows only a problem a real user would see. Always 1 for the file search (job_id tools), whose tool steps are not counted here"
   },
   "jobs.csv": {
    "job_set / job_id / job / group": "job id, name and kind (Build, Think, Create)",
@@ -86,7 +89,7 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-20-r1",
+ "edition": "v2-js0.3-2026-12-22-r1",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",

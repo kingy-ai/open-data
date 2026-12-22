@@ -1,14 +1,24 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-20-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-22-r1` · CC BY 4.0
 
 Kingy measured these results from November 14 to December 7, 2026 UTC. This reanalysis uses the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+
+## December 22 run times
+
+`runs.csv` and its JSON equivalent now include `reply_seconds`, `output_tokens` and `tries` for all 1,512 local and rented runs. They come from the saved logs of the same runs. No scores, checks, engine versions or summary figures changed, and there were no new model calls. Cloud runs do not have these fields.
+
+To get the average wait per job shown on the [Scoreboard](https://kingy.ai/local-ai-scoreboard/), average `reply_seconds` over a configuration's 27 runs and divide by 60. Times depend on the machine and the engine version, so check both before comparing. The December 4 pair used separate settings, so keep its times apart too.
+
+In four gpt-oss-20b file-search runs (`job_id` `tools`: run 1 on the MacBook Pro and all three on the rented RTX 4090), the model server stopped with an error partway because it could not read a tool call the model wrote. These runs count in the scores as they ended. Their time and tokens cover only the replies before the error, so they look shorter than a full run.
+
+If the connection to the model dropped, our test program sent the same request again. Only the attempt that got a reply is timed. Runs that were set aside and run again are not included.
 
 ## December 20 file-search correction
 
 The grader now accepts a labelled service total following the week range and a zero-padded opening time with the correct effective date. The search task still has 17 counted checks. We checked the saved results of all 240 file searches in the December 11 group. Two run scores change, both for gpt-oss-20b MXFP4 on the 24 GB M6 Mac mini (Thinking · Medium requested). Runs 1 and 3 rise from 14 to 15 and 15 to 16 out of 17. The job rises from 90.2 to 94.1 and the nine-job score from 90.6 to 91.0. The folder contained 38 files. The separate December 4 laptop comparison retains its original rules and scores. No new generation, timing change or change to the tie line.
 
-The grading date identifies the common rules used to review the 80 configurations. Existing measurement dates stay intact. The previous release is v2-js0.3-2026-12-18-r1.
+The grading date identifies the common rules used to review the 80 configurations. Existing measurement dates stay intact. The December 20 release followed v2-js0.3-2026-12-18-r1.
 
 ## December 18 engine versions
 
@@ -177,6 +187,9 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `engine_name` — Software running the model. Independent of the model file distributor.
 - `engine_version` — Exact recorded version, build number, release tag or commit. Read as text.
 - `engine_source` — Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.
+- `reply_seconds` — seconds spent waiting for the model's replies in that run, added up over every try and tool step and timed by our test program from sending each request to getting the full reply (includes thinking, reading the prompt and, for models running on a different machine from the test program, the connection; leaves out our marking and requests that failed)
+- `output_tokens` — tokens the model wrote in that run, thinking included, added up over every try and tool step
+- `tries` — 1 to 3: how many times the model wrote its answer. A second or third try follows only a problem a real user would see. Always 1 for the file search (job_id tools), whose tool steps are not counted here
 
 ### jobs.csv
 
