@@ -1,8 +1,18 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-23-r2` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-23-r3` · CC BY 4.0
 
-## December 23 Glimmer 1.5 results
+## December 23 Glimmer 1.5 results on two Mac minis
+
+This edition adds ISTA-DASLab's 12.6 GB IQ3_XXS file of Glimmer 1.5 30B on the 16 GB and 24 GB M6 Mac minis. It is the same file as on the Lucy, on the same llama.cpp release (b13633), with the same settings. That is 54 more runs, all measured on December 23, 2026 UTC. Both setups score 99.3, against 99.5 on the Lucy. No reply was cut off.
+
+The checks for these two setups ran on each Mac mini. For the earlier Mac mini setups they ran on the Lucy. The check files are the same (same job fingerprints).
+
+gpt-oss-20b failed to fit on the 16 GB Mac mini on an older llama.cpp build (11538). It has not been tried again there on b13633, so the two results do not compare the files alone.
+
+All earlier rows, the tie line (10.5 points) and the Lucy groups are unchanged.
+
+## December 23 Glimmer 1.5 results on the Lucy
 
 Two new setups on the Lucy AI Studio: Meta's Glimmer 1.5 30B as ISTA-DASLab's 12.6 GB IQ3_XXS file and as Meta's own 15.7 GB INT4 Q4_K file. They add 54 runs, all measured on December 23, 2026 UTC on llama.cpp release b13633, with extra-high (xhigh) reasoning requested, Meta's default. The scores are 99.5 and 99.3.
 
@@ -10,7 +20,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 58 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 1,412 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier scores and timings are unchanged.
+[Settings](settings.csv) covers all 60 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 1,466 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier scores and timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -60,7 +70,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-20 | Lucy, four rented cards, two Mac minis, five gaming laptop configurations and two MacBook Pro configurations | 56 | 1,512 |
+| 2026-12-20 | Lucy, four rented cards, two Mac minis, five gaming laptop configurations and two MacBook Pro configurations | 58 | 1,566 |
 | 2026-12-20 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -104,7 +114,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 58 local and rented configurations and 1,566 runs |
+| scores.csv and runs.csv | 60 local and rented configurations and 1,620 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
@@ -127,7 +137,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - No single winner. The top nine are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458; Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090; Glimmer 1.5 30B ran on release b13633 on the Lucy; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458; Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090; Glimmer 1.5 30B ran on release b13633 on the Lucy and both Mac minis; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all four main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 on the Lucy, and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).

@@ -1,3 +1,17 @@
+# v2-js0.3-2026-12-23-r3
+
+## December 23 Glimmer 1.5 results on two Mac minis
+
+This edition adds ISTA-DASLab's 12.6 GB IQ3_XXS file of Glimmer 1.5 30B on the 16 GB and 24 GB M6 Mac minis. It is the same file as on the Lucy, on the same llama.cpp release (b13633), with the same settings. That is 54 more runs, all measured on December 23, 2026 UTC. Both setups score 99.3, against 99.5 on the Lucy. No reply was cut off.
+
+The checks for these two setups ran on each Mac mini. For the earlier Mac mini setups they ran on the Lucy. The check files are the same (same job fingerprints).
+
+gpt-oss-20b failed to fit on the 16 GB Mac mini on an older llama.cpp build (11538). It has not been tried again there on b13633, so the two results do not compare the files alone.
+
+All earlier rows, the tie line (10.5 points) and the Lucy groups are unchanged.
+
+Previous edition
+
 # v2-js0.3-2026-12-23-r2
 
 ## December 23 Glimmer 1.5 results
