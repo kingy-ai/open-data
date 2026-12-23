@@ -1,4 +1,58 @@
 machine_id,model_id,job_version,run,context_tokens,context_source,reply_limit_tokens,seed,threads,threads_source,harness,job_hash,reasoning_replies,matched_replies,prompt_tokens_by_reply,over_limit_request_tokens,failure_note,job_id
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,5,1379 / 1960 / 3993 / 5316 / 5659,,,tools
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,6,1379 / 1958 / 3845 / 4372 / 5316 / 5667,,,tools
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1379 / 1962 / 4114 / 5160 / 5647 / 5914,,,tools
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,2,2,1969 / 5937,,,videocut
+lucy-ai-studio,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1379 / 1962 / 3164 / 4173 / 5257 / 5711 / 5988,,,tools
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,6,1379 / 1957 / 3737 / 4882 / 5662 / 5807,,,tools
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1379 / 1965 / 3856 / 4656 / 5577 / 5850,,,tools
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,3,3,1969 / 5479 / 9708,,,videocut
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+lucy-ai-studio,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
 lucy-ai-studio,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
 lucy-ai-studio,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
 lucy-ai-studio,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
