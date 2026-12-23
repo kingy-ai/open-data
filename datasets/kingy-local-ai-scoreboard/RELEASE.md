@@ -1,3 +1,11 @@
+# v2-js0.3-2026-12-23-r1
+
+## Context and reproducibility
+
+[Settings](settings.csv) covers all 56 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 1,358 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. This edition keeps all existing scores, timings and grading editions.
+
+Previous edition
+
 # v2-js0.3-2026-12-22-r2
 
 ## December 22 reply counts

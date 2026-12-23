@@ -63,7 +63,11 @@
    "requests": "Recorded calls, including failures. Blank or null means unverified.",
    "completed_replies": "Calls that returned a reply, including replies cut off at the token limit. Blank or null means unverified.",
    "timed_replies": "Replies with recorded generation timing. Blank or null means unverified.",
-   "failed_requests": "Calls that failed without a reply. Blank or null means unverified."
+   "failed_requests": "Calls that failed without a reply. Blank or null means unverified.",
+   "context_tokens": "Window per slot in tokens. See attempt-settings.csv for provenance.",
+   "context_evidence": "Source coverage for the setup across nine jobs.",
+   "server_log": "Attempts matching saved sessions.",
+   "launch_record": "Attempts supported by dated launches."
   },
   "runs.csv": {
    "job_set / model / model_id / machine / machine_id": "as in scores.csv",
@@ -78,7 +82,13 @@
    "engine_source": "Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.",
    "reply_seconds": "seconds spent waiting for the model's replies in that run, added up over every try and tool step and timed by our test program from sending each request to getting the full reply (includes thinking, reading the prompt and, for models running on a different machine from the test program, the connection; leaves out our marking and requests that failed)",
    "output_tokens": "tokens the model wrote in that run, thinking included, added up over every try and tool step",
-   "tries": "1 to 3: how many times the model wrote its answer. A second or third try follows only a problem a real user would see. Always 1 for the file search (job_id tools), whose tool steps are not counted here"
+   "tries": "1 to 3: how many times the model wrote its answer. A second or third try follows only a problem a real user would see. Always 1 for the file search (job_id tools), whose tool steps are not counted here",
+   "context_tokens": "Window per slot in tokens.",
+   "context_source": "server_log or launch_record, as defined in SETTINGS.md.",
+   "reply_limit_tokens": "Limit per reply in tokens.",
+   "seed": "Scoring script seed where recorded.",
+   "threads": "CPU threads where recorded.",
+   "threads_source": "Evidence for the thread count."
   },
   "jobs.csv": {
    "job_set / job_id / job / group": "job id, name and kind (Build, Think, Create)",
@@ -93,7 +103,7 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-22-r2",
+ "edition": "v2-js0.3-2026-12-23-r1",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",
@@ -106,5 +116,11 @@
   "launch_script": "Version in the launch script only",
   "test_receipt": "Recorded runner in the December 4 laptop test",
   "server_capture": "Matching server versions before and after the run batch"
+ },
+ "settings_files": {
+  "settings.csv": "One row per machine_id and model_id.",
+  "attempt-settings.csv": "One row per machine_id, model_id, job_id and run.",
+  "settings.json": "The same two tables as settings and attempt_settings.",
+  "SETTINGS.md": "Field definitions and evidence limits."
  }
 }
