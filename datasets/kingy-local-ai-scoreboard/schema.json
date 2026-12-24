@@ -103,7 +103,7 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-24-r2",
+ "edition": "v2-js0.3-2026-12-24-r3",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",

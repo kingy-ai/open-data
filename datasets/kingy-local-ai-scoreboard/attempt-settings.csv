@@ -192,8 +192,8 @@ lucy-ai-studio,flint-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,
 lucy-ai-studio,flint-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,496,,,landing
 lucy-ai-studio,flint-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,496,,,landing
 lucy-ai-studio,flint-q4km,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1129,,,tracker
-lucy-ai-studio,flint-q4km,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1129,,,tracker
-lucy-ai-studio,flint-q4km,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1129,,,tracker
+lucy-ai-studio,flint-q4km,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,2,2,1129 / 5130,,,tracker
+lucy-ai-studio,flint-q4km,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,2,2,1129 / 4933,,,tracker
 lucy-ai-studio,flint-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,753,,,game
 lucy-ai-studio,flint-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,753,,,game
 lucy-ai-studio,flint-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,753,,,game
@@ -206,14 +206,14 @@ lucy-ai-studio,flint-q4km,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,
 lucy-ai-studio,flint-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10079,,,longdoc
 lucy-ai-studio,flint-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10079,,,longdoc
 lucy-ai-studio,flint-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10079,,,longdoc
-lucy-ai-studio,flint-q4km,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,4,12,826 / 1327 / 1691 / 1872 / 2054 / 2234 / 2637 / 2791 / 3016 / 3217 / 3387 / 3466,,,tools
-lucy-ai-studio,flint-q4km,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,9,826 / 1327 / 1629 / 1869 / 2272 / 2636 / 3006 / 3326 / 3533,,,tools
-lucy-ai-studio,flint-q4km,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,3,9,826 / 1327 / 1518 / 1758 / 2060 / 2463 / 2918 / 3302 / 3441,,,tools
+lucy-ai-studio,flint-q4km,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,4,8,826 / 1327 / 1688 / 2271 / 2635 / 3005 / 3308 / 3431,,,tools
+lucy-ai-studio,flint-q4km,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,2,10,826 / 1327 / 1755 / 1971 / 2214 / 2457 / 2821 / 3109 / 3324 / 3427,,,tools
+lucy-ai-studio,flint-q4km,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,3,10,826 / 1327 / 1574 / 1921 / 2101 / 2342 / 2769 / 3020 / 3316 / 3442,,,tools
 lucy-ai-studio,flint-q4km,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,776,,,motion
-lucy-ai-studio,flint-q4km,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,776 / 840,,,motion
+lucy-ai-studio,flint-q4km,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,776,,,motion
 lucy-ai-studio,flint-q4km,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,1,1,776,,,motion
 lucy-ai-studio,flint-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1812,,,videocut
-lucy-ai-studio,flint-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1812,,,videocut
+lucy-ai-studio,flint-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,3,3,1812 / 3096 / 4476,,,videocut
 lucy-ai-studio,flint-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1812,,,videocut
 lucy-ai-studio,gemma4-31b-q4km,0.2,1,49152,server_log,16384,,16,server_log,board-0.2,2278ce47bfe27722,0,1,556,,,landing
 lucy-ai-studio,gemma4-31b-q4km,0.2,2,49152,server_log,16384,,16,server_log,board-0.2,2278ce47bfe27722,0,1,556,,,landing

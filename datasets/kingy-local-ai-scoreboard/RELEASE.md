@@ -1,3 +1,24 @@
+# v2-js0.3-2026-12-24-r3
+
+## December 24 update (r3): Flint 40B A2.5B re-tested on the Lucy
+
+This edition replaces one row: Flint 40B A2.5B on the Lucy AI Studio. Kingy ran all nine jobs again, three times each, on December 24, 2026 UTC, with the same model file (same SHA-256), jobs, context, reply limit and sampling settings. The llama.cpp version changed from build 12458 to release b13633, the version that Flint v1.1 ran on, so the two Lucy rows can now be compared on the same version. The Lucy's graphics driver was also updated between the two tests. This is a new test of the same model file, not a change to the model.
+
+| Flint 40B A2.5B on the Lucy | November 19 to 24, build 12458 | December 24, b13633 |
+|---|---:|---:|
+| Score | 93.9 | 94.5 |
+| Tokens a second | 53.6 | 62.4 |
+| Average wait per job | 5.4 min | 5.0 min |
+| Replies cut off | 1 of 55 | 1 of 56 |
+
+The score gap is far inside the tie line, so it is not a real difference in quality. Single jobs moved more, in both directions.
+
+The tie rule is unchanged. It is calculated from the runs of every Lucy file, so replacing these runs moves the tie line from 10.5 to 10.0 points. No file changed group: the same eleven files are tied at the top. `jobs.csv` has the recalculated gaps and swings. No other row changed.
+
+The folder `evidence/flint-q4km-lucy-2026-12-24` has the count of checks passed and the timing for all 27 runs (reply_seconds is waiting for replies; attempt_seconds is the whole attempt, without grading), the speed of every reply, and the November row and runs that this edition replaces. As with the rest of this dataset, it leaves out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-24-r2
 
 ## December 24 update: eight new results and a marking correction

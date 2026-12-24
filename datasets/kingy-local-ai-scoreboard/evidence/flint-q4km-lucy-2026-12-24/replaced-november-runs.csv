@@ -1,0 +1,28 @@
+job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_passed,checks_total,run_score,grading_edition,engine_name,engine_version,engine_source,reply_seconds,output_tokens,tries,context_tokens,context_source,reply_limit_tokens,seed,threads,threads_source
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,1,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,214.1,12036,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,2,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,235.9,13204,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,3,15,16,93.75,2026-12-23,llama.cpp,12458,server_path_audit,254.6,14201,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,1,47,47,100.00,2026-12-23,llama.cpp,12458,server_path_audit,489.3,25870,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,2,47,47,100.00,2026-12-23,llama.cpp,12458,server_path_audit,430.5,23000,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,3,41,47,87.23,2026-12-23,llama.cpp,12458,server_path_audit,549.6,28812,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,1,28,28,100.00,2026-12-23,llama.cpp,12458,server_path_audit,398.0,21451,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,2,27,28,96.43,2026-12-23,llama.cpp,12458,server_path_audit,320.7,17558,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,3,28,28,100.00,2026-12-23,llama.cpp,12458,server_path_audit,466.9,24876,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,1,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,64.3,3674,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,2,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,94.0,5375,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,3,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,218.7,12193,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00,2026-12-23,llama.cpp,12458,server_path_audit,340.8,18501,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00,2026-12-23,llama.cpp,12458,server_path_audit,326.5,17818,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,3,7,29,24.14,2026-12-23,llama.cpp,12458,server_path_audit,265.4,14634,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,1,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,171.9,8643,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,2,15,16,93.75,2026-12-23,llama.cpp,12458,server_path_audit,183.5,9651,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,3,16,16,100.00,2026-12-23,llama.cpp,12458,server_path_audit,193.4,10156,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,1,16,17,94.12,2026-12-23,llama.cpp,12458,server_path_audit,65.3,3398,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,2,16,17,94.12,2026-12-23,llama.cpp,12458,server_path_audit,57.7,2989,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,3,16,17,94.12,2026-12-23,llama.cpp,12458,server_path_audit,61.0,3209,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,1,18,19,94.74,2026-12-23,llama.cpp,12458,server_path_audit,443.7,23707,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,2,19,19,100.00,2026-12-23,llama.cpp,12458,server_path_audit,872.9,46177,2,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,3,16,19,84.21,2026-12-23,llama.cpp,12458,server_path_audit,360.2,19605,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,1,15,15,100.00,2026-12-23,llama.cpp,12458,server_path_audit,587.6,30492,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,2,15,15,100.00,2026-12-23,llama.cpp,12458,server_path_audit,616.1,31860,1,49152,server_log,32768,,16,server_log
+0.3,Flint 40B A2.5B,flint-q4km,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,3,12,15,80.00,2026-12-23,llama.cpp,12458,server_path_audit,536.3,28092,1,49152,server_log,32768,,16,server_log
