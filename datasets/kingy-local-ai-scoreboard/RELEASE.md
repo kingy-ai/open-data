@@ -1,3 +1,31 @@
+# v2-js0.3-2026-12-24-r1
+
+## December 23 results on a 64 GB Mac mini
+
+This edition adds a tenth machine: a Mac mini with Apple's M5 Pro chip and 64 GB of shared memory. Five model files ran all nine jobs three times, which is 135 more runs. Four finished on December 23, 2026 UTC. Glimmer 1.5 finished early on December 24 UTC.
+
+| Model | Thinking | Score | Same file on the Lucy | Tokens a second | Engine version |
+|---|---|---:|---:|---:|---|
+| Glimmer 1.5 30B (3-bit) | on | 99.3 | 99.5 | 19.0 | llama.cpp b13633 |
+| Gemma 4 31B | on | 97.6 | 92.5, with thinking off | 12.9 | llama.cpp build 11538 |
+| Qwen4 35B A3B | on | 95.7 | 95.3 | 55.8 | llama.cpp b13633 |
+| gpt-oss-20b | medium | 93.2 | 88.1 | 77.0 | llama.cpp build 11538 |
+| Flint 40B A2.5B | on | 91.5 | 93.7 | 62.9 | llama.cpp build 12458 |
+
+All five scores are within the 10.5-point tie line of each other, so they are not ranked.
+
+Three things to check before comparing rows:
+
+- Gemma 4 31B ran with thinking on here and off on the Lucy. Both rows use the model_id gemma4-31b-q4km. Use the thinking column to tell them apart, and do not read the gap as a machine difference.
+- Qwen4 35B A3B used llama.cpp release b13633 here and commit 74e7f44 on the Lucy.
+- The checks for Glimmer 1.5, Qwen4 and gpt-oss-20b ran on the Mac mini itself. The checks for Flint and Gemma 4 31B ran on the Lucy, as for most earlier rows. The checks are the same, with the two checks dropped on December 11 left out.
+
+Two runs were interrupted. gpt-oss-20b stopped once and picked up again. Gemma's first file search stopped partway because of memory pressure. Its first 15 replies were kept and the unanswered request was sent again. The failed request and about 33 minutes of downtime are not timed.
+
+All earlier rows, the tie line (10.5 points) and the Lucy groups are unchanged.
+
+Previous edition
+
 # v2-js0.3-2026-12-23-r3
 
 ## December 23 Glimmer 1.5 results on two Mac minis
