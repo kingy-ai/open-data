@@ -19,7 +19,7 @@ ea1c4f7badb9394956e5d19cf54b6b8a2660f679547e8ac7a0131e546b8a3735  evidence/flint
 12bf7bc07e95804e8c88cee6469d21c6fd5250afdcf2319e58f8fa76795ba9ff  evidence/glimmer1.5-30b-meta-q4k-rtx4090-2026-12-24/results.json
 a1fe9c91d4b58503df66ebd0d8cc3718a3581ea31496d645ca35d1d97b5a498e  evidence/glimmer1.5-30b-meta-q4k-rtx4090-2026-12-24/setup.json
 bcfb9a5335be40f39fde3b998d2bc32b94185adf70deb9e1e75d4d12cec6ecd1  evidence/glimmer1.5-30b-meta-q4k-rtx4090-2026-12-24/timings.csv
-d28c769783f73ff97db52a5b3bee2cf49a38775261ee74df4ab05c18d8c01d4d  job-set-0.2/MANIFEST.sha256
+35b80d89c37df9acb7924bdae79101fbf9068dee82c54e540a0ccbfb0bd6bf92  job-set-0.2/MANIFEST.sha256
 f781ff27b26eb53ec783a8c1d4c741e5d60230bd26787e22eeb1c5402134cd94  job-set-0.2/README.md
 3bf11e83cd2e055465c866ad85b0e721e4655bd2baeb378b91c1e6f2116e0a84  job-set-0.2/blender.csv
 2e17871f4929f985d94593de9d59d2b30f50a86f7458fbb5080631aa83635611  job-set-0.2/jobs.csv
