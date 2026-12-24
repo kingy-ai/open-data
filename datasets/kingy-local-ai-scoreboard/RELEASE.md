@@ -1,3 +1,31 @@
+# v2-js0.3-2026-12-24-r5
+
+## December 24 update (r5): five more home-machine results
+
+This edition adds five setups (135 runs), tested on December 23 and 24, 2026 UTC on llama.cpp release b13633. Each test ran every job three times. The machine that ran the model also ran the checks, with the same check files (same job fingerprints) as the earlier rows.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off |
+|---|---|---:|---:|---:|---:|---:|
+| Glimmer 1.5 30B (4-bit) | Mac mini (24 GB) | 99.3 | 99.3 | 8.7 | 25.2 min | 0 of 43 |
+| Flint v1.1 40B A2.5B | Mac mini (64 GB) | 91.3 | 92.3 | 63.6 | 6.7 min | 2 of 52 |
+| Inkling 2 Mini | Gaming laptop | 99.1 | 98.7 | 24.7 | 12.9 min | 2 of 53 |
+| LFM2.5 24B A2B | Gaming laptop | 70.1 | 76.0 | 65.2 | 4.6 min | 8 of 63 |
+| Qwen4 35B A3B (2-bit, IQ2_XXS) | Lucy AI Studio | 94.1 | this row | 63.0 | 5.7 min | 8 of 49 |
+
+The four files that also ran on the Lucy score within 10.2 points, the tie line, of their Lucy rows, so we do not read those gaps as real.
+
+Check these before comparing rows:
+
+- The new Lucy row is Unsloth's UD-IQ2_XXS file of Qwen4 35B A3B (23.4 GB in two parts). The Lucy's other Qwen4 row is the 35.2 GB UD-Q4_K_M file, which ran on llama.cpp commit 74e7f44. Their scores (94.1 and 95.3) are a tie. The llama.cpp version differs as well as the file, so the speeds do not compare the files alone.
+- On the laptop, Inkling 2 Mini and LFM2.5 24B A2B ran on b13633. On the Lucy they ran on b12611 and build 11538.
+- Some tries have no complete answer and scored only what they earned: one budget tracker and one video cut from LFM2.5 on the laptop, and one video cut from Qwen4 on the Lucy.
+
+The tie rule is unchanged, but it is calculated from every Lucy file. With 22 files instead of 21, the pooled standard deviation moves from 5.0 to 5.1 points and the tie line from 10.0 to 10.2. Twelve Lucy files are now tied at the top instead of eleven. No earlier score, timing or group changed. `jobs.csv` has the recalculated gaps and swings.
+
+Five folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-24-r4
 
 ## December 24 update (r4): Glimmer 1.5 30B on a rented 24 GB graphics card

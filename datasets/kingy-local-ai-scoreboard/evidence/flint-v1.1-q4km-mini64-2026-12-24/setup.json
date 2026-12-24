@@ -1,0 +1,20 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "Flint-v1.1-Q4_K_M.gguf",
+ "model_file_sha256": "fc382a81e3be5b848eb2d38e90037ee334ec3f7ffcaaffef2988f858ca09c637",
+ "hugging_face_repo": "ggml-org/Flint-v1.1-GGUF",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T03:32:00+00:00",
+ "finished_utc": "2026-12-24T06:47:04+00:00"
+}

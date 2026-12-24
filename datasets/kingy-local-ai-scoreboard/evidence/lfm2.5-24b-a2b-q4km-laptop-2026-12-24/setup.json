@@ -1,0 +1,19 @@
+{
+ "machine": "Gaming laptop (RTX 5070 Laptop, v0.3 files)",
+ "model_file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+ "model_file_sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d",
+ "hugging_face_repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 0.1,
+  "top_k": 50,
+  "repeat_penalty": 1.05
+ },
+ "cpu_threads": 24,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T04:37:30+00:00",
+ "finished_utc": "2026-12-24T07:04:29+00:00"
+}
