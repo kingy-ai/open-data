@@ -1,0 +1,24 @@
+{
+ "card": "NVIDIA GeForce RTX 4090",
+ "card_memory_mib": 24564,
+ "rented_from": "RunPod secure cloud",
+ "model_file": "Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf",
+ "model_file_sha256": "744d7b43e7b256047920671588dc3e6ad6fb23b99f5cc68e512cfc856c620762",
+ "llama_cpp": "release b13633, commit e251ff1fd3fb062bd2c7dda9d0c228039f1b06b8, built for NVIDIA",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0,
+  "chat_template_kwargs": {
+   "reasoning_effort": "xhigh"
+  }
+ },
+ "cpu_threads": 8,
+ "checks_ran_on": "Lucy AI Studio",
+ "started_utc": "2026-12-24T16:03:00+00:00",
+ "finished_utc": "2026-12-24T17:30:24+00:00"
+}

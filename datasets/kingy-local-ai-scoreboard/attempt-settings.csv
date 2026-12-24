@@ -917,6 +917,33 @@ rented-rtx-5090,qwen3.8-27b-q80,0.3,3,49152,server_log,32768,,128,server_log,boa
 rented-rtx-5090,qwen3.8-27b-q80,0.2,1,49152,server_log,32768,,128,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
 rented-rtx-5090,qwen3.8-27b-q80,0.2,2,49152,server_log,32768,,128,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
 rented-rtx-5090,qwen3.8-27b-q80,0.2,3,49152,server_log,32768,,128,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.5,1,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1379 / 1960 / 3046 / 4208 / 5009 / 5588 / 5964,,,tools
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.5,2,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1379 / 1958 / 4127 / 5203 / 5510 / 5860,,,tools
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.5,3,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,6,8,1379 / 1959 / 2847 / 3549 / 4174 / 4794 / 5400 / 5881,,,tools
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+rented-rtx-4090,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,2,2,1969 / 5549,,,videocut
 rented-rtx-4090,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
 rented-rtx-4090,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
 rented-rtx-4090,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
@@ -944,6 +971,33 @@ rented-rtx-4090,inkling2-mini-q4km,0.3,3,49152,server_log,32768,,8,server_log,bo
 rented-rtx-4090,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,2,2,2195 / 2237,,,videocut
 rented-rtx-4090,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,2,2,2195 / 2237,,,videocut
 rented-rtx-4090,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,1,1,2195,,,videocut
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,68684e616e2b13ee,1,1,1291,,,tracker
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,b865f67bf7a46dac,1,1,908,,,game
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,e3c732b54ec4b081,1,1,963,,,bugfix
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1350 / 3446,,,chart
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1350,,,chart
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,59b02a3c7b17f493,1,1,10344,,,longdoc
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.5,1,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,6,7,1379 / 1960 / 2980 / 4153 / 5241 / 5747 / 6021,,,tools
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.5,2,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,5,6,1379 / 1960 / 3709 / 5181 / 5471 / 5806,,,tools
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.5,3,49152,server_log,32768,,8,server_log,board-0.3,e5fc8d20bca0d36c,5,5,1379 / 1956 / 4228 / 5297 / 5724,,,tools
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,1,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,2,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.3,3,49152,server_log,32768,,8,server_log,board-0.3,493393b371b216d6,1,1,927,,,motion
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,1,1,1969,,,videocut
+rented-rtx-4090,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,9675ef69cb4b21dc,2,2,1969 / 6747,,,videocut
 rented-rtx-4090,qwen4-35b-a3b-ud-iq2-xs,0.2,1,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,553,,,landing
 rented-rtx-4090,qwen4-35b-a3b-ud-iq2-xs,0.2,2,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,553,,,landing
 rented-rtx-4090,qwen4-35b-a3b-ud-iq2-xs,0.2,3,49152,server_log,32768,,8,server_log,board-0.3,81e07044c044c0fc,1,1,553,,,landing

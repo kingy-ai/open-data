@@ -1,3 +1,22 @@
+# v2-js0.3-2026-12-24-r4
+
+## December 24 update (r4): Glimmer 1.5 30B on a rented 24 GB graphics card
+
+This edition adds two setups (54 runs): the 3-bit and 4-bit files of Glimmer 1.5 30B on an NVIDIA GeForce RTX 4090 (24 GB), rented by the hour from RunPod's secure cloud. Both ran on December 24, 2026 UTC. The model files (same SHA-256), jobs, checks, context, reply limit, sampling settings and llama.cpp release (b13633) are the same as in the Lucy rows. The card used a build for NVIDIA with 8 processor threads. The rented machine only ran the model; the checks ran on the Lucy.
+
+| Model file | Score, RTX 4090 | Score, Lucy | Tokens a second, RTX 4090 | Tokens a second, Lucy | Average wait per job, RTX 4090 | Average wait per job, Lucy | Replies cut off, RTX 4090 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Glimmer 1.5 30B (3-bit), 12.6 GB | 99.1 | 99.8 | 71.8 | 18.6 | 3.0 min | 10.9 min | 0 of 44 |
+| Glimmer 1.5 30B (4-bit), 15.7 GB | 99.8 | 99.3 | 53.2 | 14.0 | 4.4 min | 16.1 min | 0 of 46 |
+
+All four scores are inside the 10.0-point tie line, so we do not rank them. What changed is speed. Peak card memory, from nvidia-smi samples about every 10 seconds, was 10.9 GiB for the 3-bit file and 15.3 GiB for the 4-bit file.
+
+The folders `evidence/glimmer1.5-30b-ista-iq3xxs-rtx4090-2026-12-24` and `evidence/glimmer1.5-30b-meta-q4k-rtx4090-2026-12-24` have the count of checks passed and the timing for all 27 runs of each file (reply_seconds is waiting for replies; attempt_seconds is the whole attempt, without grading), the speed of every reply, the card memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+This edition also corrects two summary fields in `scoreboard.json`: edition r3 still gave the tie line there as 10.5 points and the pooled standard deviation as 5.2. The right values, already used everywhere else in r3, are 10.0 and 5.0. No earlier score, group or timing changed.
+
+Previous edition
+
 # v2-js0.3-2026-12-24-r3
 
 ## December 24 update (r3): Flint 40B A2.5B re-tested on the Lucy
@@ -178,4 +197,4 @@ Of 1,971 existing runs, 438 have revised check totals for landing page and file 
 
 All existing CSV columns retain their positions. The score and run tables append grading_edition. The local summary also appends second_file_sha256_first12 and total_run_seconds. The job table appends dec4_laptop_hidden_checks. Use the checks_total in each individual run. The JSON export adds cloud_runs. Existing task IDs are unchanged.
 
-The [December 7 archive](editions/2026-12-07.zip) contains this host’s original 19 files unchanged, including the original manifest. The current manifest covers the archived ZIP as a whole.
+The [December 7 archive](editions/2026-12-07.zip) contains this host’s original 19 files. On December 24, 2026, one disclosure sentence in four of them was changed to name a role instead of a person, and the archive’s own checksums were recalculated. No result in it changed. The current manifest covers the archived ZIP as a whole.
