@@ -1,3 +1,53 @@
+# v2-js0.3-2026-12-24-r2
+
+## December 24 update: eight new results and a marking correction
+
+This edition adds eight setups (216 runs) and an eleventh machine, a Mac mini with Apple's M6 chip and 32 GB of shared memory. All eight ran on December 23 and 24, 2026 UTC. Each test ran every job three times, and the machine that ran the model also marked it, with the same check files (same job fingerprints).
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---|
+| Glimmer 1.5 30B (4-bit) | Mac mini (32 GB) | 99.6 | 99.3 | 9.0 | 0 of 45 | llama.cpp b13633 |
+| gpt-oss-20b | Mac mini (32 GB) | 95.2 | 88.3 | 47.2 | 1 of 114 | llama.cpp build 11538 |
+| Qwen3 4B | Mac mini (32 GB) | 47.7 | 51.9 | 37.0 | 5 of 50 | llama.cpp build 11538 |
+| Glimmer 1.5 30B (3-bit) | Gaming laptop | 99.3 | 99.8 | 9.6 | 0 of 41 | llama.cpp b13633 |
+| Flint v1.1 40B A2.5B | Gaming laptop | 93.0 | 92.3 | 48.7 | 4 of 50 | llama.cpp b13633 |
+| Qwen3.6 35B A3B (Unsloth) | Gaming laptop | 92.3 | not tested there | 49.3 | 1 of 47 | llama.cpp b13633 |
+| Mistral 5 Nano | Lucy AI Studio | 96.0 | this row | 31.5 | 8 of 48 | llama.cpp b13633 |
+| Flint v1.1 40B A2.5B | Lucy AI Studio | 92.3 | this row | 61.8 | 2 of 52 | llama.cpp b13633 |
+
+Check these before comparing rows:
+
+- The laptop's Qwen3.6 35B A3B is Unsloth's UD-Q4_K_M file. The Lucy row (85.7) is Ollama's Q4_K_M file. They have different fingerprints and different model_id values, so the gap is not a machine difference.
+- Flint v1.1 (flint-v1.1-q4km) is a newer model than Flint 40B A2.5B (flint-q4km). They are separate rows.
+- The three new laptop setups ran on llama.cpp b13633. The five earlier laptop setups in the main group ran on b12199.
+- Three of the eight tests stopped and picked up again: Mistral 5 Nano once, Qwen3 4B on the 32 GB Mac mini once, and Glimmer 1.5 on the laptop twice. Every counted reply is in the server log. Downtime is not timed.
+- Other work read files on the laptop's disk during part of its Flint v1.1 test, so that speed may be slightly low.
+
+### Budget tracker correction
+
+Three budget tracker checks refused a correct price when an app showed the date straight after it with no space, for example "$1,250.002026-12-02". The price was right, so the checks now accept it. Kingy re-marked every saved budget tracker run under the main rules, from the notes each check had saved, with no new model calls. That covers 63 local or rented setups and 25 cloud models. The other cloud model, Claude Opus 5.5, already had full marks in all three runs. Eleven run scores went up and none went down. Ten nine-job scores change:
+
+| Model | Machine | Before | After |
+|---|---|---:|---:|
+| Glimmer 1.5 30B (3-bit) | Lucy AI Studio | 99.5 | 99.8 |
+| Qwen3.8 27B (2-bit) | Lucy AI Studio | 96.3 | 96.8 |
+| Flint 40B A2.5B | Lucy AI Studio | 93.7 | 93.9 |
+| gpt-oss-20b | Lucy AI Studio | 88.1 | 88.3 |
+| gpt-oss-20b | Rented RTX 5080 | 95.0 | 95.2 |
+| Qwen3 8B | Rented RTX 5080 | 73.9 | 74.1 |
+| Glimmer 1.5 30B (3-bit) | Mac mini (16 GB) | 99.3 | 99.6 |
+| Glimmer 1.5 30B (3-bit) | Mac mini (24 GB) | 99.3 | 99.6 |
+| gpt-oss-20b | Mac mini (24 GB) | 91.0 | 91.3 |
+| gpt-oss-20b | Mac mini (64 GB) | 93.2 | 93.3 |
+
+No cloud score changed. The December 4 laptop pair keeps its original rules and scores.
+
+### Tie line and groups
+
+The tie rule is unchanged. It is calculated from every Lucy file, now 21, and still comes to 10.5 points. Mistral 5 Nano and Flint v1.1 join the top group on the Lucy, so eleven files are tied there. No earlier file changed group. The correction moved two pairs of Lucy files across the tie line: Inkling 2 Mini and gpt-oss-20b are now tied with each other (10.4 points apart), and the 2-bit and 5-bit files of Qwen3.8 27B no longer are (10.6 points apart). `jobs.csv` has the recalculated gaps and swings.
+
+Previous edition
+
 # v2-js0.3-2026-12-24-r1
 
 ## December 23 results on a 64 GB Mac mini

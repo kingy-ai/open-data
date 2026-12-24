@@ -103,11 +103,12 @@
    "(unchanged)": "the separate Blender job, job set 0.2, eight models x 3 runs; never in the score. Fields as in job-set-0.2/README.md"
   }
  },
- "edition": "v2-js0.3-2026-12-24-r1",
+ "edition": "v2-js0.3-2026-12-24-r2",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",
-  "2026-12-20": "December 11 rules with two additional accepted answer formats for the file search. 54 local or rented and 26 cloud configurations at release, plus the four Glimmer 1.5 setups added December 23 and the five 64 GB Mac mini setups added December 24. Only two Mac mini run scores changed."
+  "2026-12-20": "December 11 rules with two additional accepted answer formats for the file search. 54 local or rented and 26 cloud configurations at release, plus the four Glimmer 1.5 setups added December 23 and the five 64 GB Mac mini setups added December 24. Only two Mac mini run scores changed.",
+  "2026-12-23": "December 20 rules, with three budget tracker checks corrected: a correct price is no longer refused when the date follows it with no space. 71 local or rented and 26 cloud configurations. Eleven run scores changed, across ten local or rented configurations. No cloud score changed."
  },
  "engine_sources": {
   "server_record": "Saved server configuration or versioned executable path",

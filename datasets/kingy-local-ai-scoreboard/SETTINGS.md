@@ -1,14 +1,14 @@
 # Test settings and evidence
 
-Local AI Scoreboard, job set 0.3. Join settings by machine_id and model_id. Add job_id and run to join an attempt. The 65 setups cover 1,755 attempts. These settings do not cover the separate cloud leaderboard or job set 0.2.
+Local AI Scoreboard, job set 0.3. Join settings by machine_id and model_id. Add job_id and run to join an attempt. The 73 setups cover 1,971 attempts. These settings do not cover the separate cloud leaderboard or job set 0.2.
 
-Of 65 setups, 50 used a 49,152-token window and 15 used 32,768. The smaller window applied to Qwen3 4B and 8B and the December 4 laptop pair. Across all nine jobs, 1,601 attempts matched saved server sessions. For 154 attempts we used dated launch records. The seven affected setups include Nemotron on the 16 GB Mac mini. The separate Python bug-fix test needed launch records for only six setups. Twelve setups combine jobs from different batches. We checked the selected batch for each job.
+Of 73 setups, 57 used a 49,152-token window and 16 used 32,768. The smaller window applied to Qwen3 4B and 8B and the December 4 laptop pair. Across all nine jobs, 1,817 attempts matched saved server sessions. For 154 attempts we used dated launch records. The seven affected setups include Nemotron on the 16 GB Mac mini. The separate Python bug-fix test needed launch records for only six setups. Twelve setups combine jobs from different batches. We checked the selected batch for each job.
 
 On the rented RTX 4090, 4-bit Qwen3.8 27B had eight CPU threads specified in the first 23 attempts. The last four logged five threads after a restart. Five early attempts on the 24 GB Mac mini use original result totals and earlier server logs because the later reply sequences differ. These are the three Qwen3 4B landing pages and its first tracker, plus the first Qwen3 8B landing page. The corresponding reply details are blank. Four gpt-oss file searches stopped on a tool error. The replies before the error still count.
 
-The December 4 Qwen4 and MiniCPM5 scripts set three matching seeds for each job. The chart begins at 34100, the bug fix at 34200 and file search at 34900. No fixed seed was recovered for the other 63 setups. The pair used both system and graphics memory.
+The December 4 Qwen4 and MiniCPM5 scripts set three matching seeds for each job. The chart begins at 34100, the bug fix at 34200 and file search at 34900. No fixed seed was recovered for the other 71 setups. The pair used both system and graphics memory.
 
-The five Glimmer 1.5 setups requested extra-high reasoning (reasoning_effort xhigh), the default on Meta's model card. Four have short local names in model_file; the 64 GB Mac mini row has the published file name. hf_repo and hf_file in scores.csv give the published files, matched by SHA-256.
+The seven Glimmer 1.5 setups requested extra-high reasoning (reasoning_effort xhigh), the default on Meta's model card. Five have short local names in model_file; the 32 GB and 64 GB Mac mini rows have the published file name. hf_repo and hf_file in scores.csv give the published files, matched by SHA-256. Mistral 5 Nano requested high reasoning (reasoning_effort high), its default.
 
 ## Reading the files
 

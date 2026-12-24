@@ -1,10 +1,60 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-24-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-24-r2` · CC BY 4.0
 
-## December 23 results on a 64 GB Mac mini
+## December 24 update: eight new results and a marking correction
 
-This edition adds a tenth machine: a Mac mini with Apple's M5 Pro chip and 64 GB of shared memory. Five model files ran all nine jobs three times, which is 135 more runs. Four finished on December 23, 2026 UTC. Glimmer 1.5 finished early on December 24 UTC.
+This edition adds eight setups (216 runs) and an eleventh machine, a Mac mini with Apple's M6 chip and 32 GB of shared memory. All eight ran on December 23 and 24, 2026 UTC. Each test ran every job three times, and the machine that ran the model also marked it, with the same check files (same job fingerprints).
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---|
+| Glimmer 1.5 30B (4-bit) | Mac mini (32 GB) | 99.6 | 99.3 | 9.0 | 0 of 45 | llama.cpp b13633 |
+| gpt-oss-20b | Mac mini (32 GB) | 95.2 | 88.3 | 47.2 | 1 of 114 | llama.cpp build 11538 |
+| Qwen3 4B | Mac mini (32 GB) | 47.7 | 51.9 | 37.0 | 5 of 50 | llama.cpp build 11538 |
+| Glimmer 1.5 30B (3-bit) | Gaming laptop | 99.3 | 99.8 | 9.6 | 0 of 41 | llama.cpp b13633 |
+| Flint v1.1 40B A2.5B | Gaming laptop | 93.0 | 92.3 | 48.7 | 4 of 50 | llama.cpp b13633 |
+| Qwen3.6 35B A3B (Unsloth) | Gaming laptop | 92.3 | not tested there | 49.3 | 1 of 47 | llama.cpp b13633 |
+| Mistral 5 Nano | Lucy AI Studio | 96.0 | this row | 31.5 | 8 of 48 | llama.cpp b13633 |
+| Flint v1.1 40B A2.5B | Lucy AI Studio | 92.3 | this row | 61.8 | 2 of 52 | llama.cpp b13633 |
+
+Check these before comparing rows:
+
+- The laptop's Qwen3.6 35B A3B is Unsloth's UD-Q4_K_M file. The Lucy row (85.7) is Ollama's Q4_K_M file. They have different fingerprints and different model_id values, so the gap is not a machine difference.
+- Flint v1.1 (flint-v1.1-q4km) is a newer model than Flint 40B A2.5B (flint-q4km). They are separate rows.
+- The three new laptop setups ran on llama.cpp b13633. The five earlier laptop setups in the main group ran on b12199.
+- Three of the eight tests stopped and picked up again: Mistral 5 Nano once, Qwen3 4B on the 32 GB Mac mini once, and Glimmer 1.5 on the laptop twice. Every counted reply is in the server log. Downtime is not timed.
+- Other work read files on the laptop's disk during part of its Flint v1.1 test, so that speed may be slightly low.
+
+### Budget tracker correction
+
+Three budget tracker checks refused a correct price when an app showed the date straight after it with no space, for example "$1,250.002026-12-02". The price was right, so the checks now accept it. Kingy re-marked every saved budget tracker run under the main rules, from the notes each check had saved, with no new model calls. That covers 63 local or rented setups and 25 cloud models. The other cloud model, Claude Opus 5.5, already had full marks in all three runs. Eleven run scores went up and none went down. Ten nine-job scores change:
+
+| Model | Machine | Before | After |
+|---|---|---:|---:|
+| Glimmer 1.5 30B (3-bit) | Lucy AI Studio | 99.5 | 99.8 |
+| Qwen3.8 27B (2-bit) | Lucy AI Studio | 96.3 | 96.8 |
+| Flint 40B A2.5B | Lucy AI Studio | 93.7 | 93.9 |
+| gpt-oss-20b | Lucy AI Studio | 88.1 | 88.3 |
+| gpt-oss-20b | Rented RTX 5080 | 95.0 | 95.2 |
+| Qwen3 8B | Rented RTX 5080 | 73.9 | 74.1 |
+| Glimmer 1.5 30B (3-bit) | Mac mini (16 GB) | 99.3 | 99.6 |
+| Glimmer 1.5 30B (3-bit) | Mac mini (24 GB) | 99.3 | 99.6 |
+| gpt-oss-20b | Mac mini (24 GB) | 91.0 | 91.3 |
+| gpt-oss-20b | Mac mini (64 GB) | 93.2 | 93.3 |
+
+No cloud score changed. The December 4 laptop pair keeps its original rules and scores.
+
+### Tie line and groups
+
+The tie rule is unchanged. It is calculated from every Lucy file, now 21, and still comes to 10.5 points. Mistral 5 Nano and Flint v1.1 join the top group on the Lucy, so eleven files are tied there. No earlier file changed group. The correction moved two pairs of Lucy files across the tie line: Inkling 2 Mini and gpt-oss-20b are now tied with each other (10.4 points apart), and the 2-bit and 5-bit files of Qwen3.8 27B no longer are (10.6 points apart). `jobs.csv` has the recalculated gaps and swings.
+
+## Earlier December 23 additions
+
+The scores in these three notes are as first published. The table above lists the ones the budget tracker correction changed.
+
+### December 23 results on a 64 GB Mac mini
+
+The December 24 r1 edition added a tenth machine: a Mac mini with Apple's M5 Pro chip and 64 GB of shared memory. Five model files ran all nine jobs three times, which is 135 more runs. Four finished on December 23, 2026 UTC. Glimmer 1.5 finished early on December 24 UTC.
 
 | Model | Thinking | Score | Same file on the Lucy | Tokens a second | Engine version |
 |---|---|---:|---:|---:|---|
@@ -24,9 +74,9 @@ Three things to check before comparing rows:
 
 Two runs were interrupted. gpt-oss-20b stopped once and picked up again. Gemma's first file search stopped partway because of memory pressure. Its first 15 replies were kept and the unanswered request was sent again. The failed request and about 33 minutes of downtime are not timed.
 
-All earlier rows, the tie line (10.5 points) and the Lucy groups are unchanged.
+At that release, all earlier rows, the tie line (10.5 points) and the Lucy groups were unchanged.
 
-## December 23 Glimmer 1.5 results on two Mac minis
+### December 23 Glimmer 1.5 results on two Mac minis
 
 The December 23 r3 edition added ISTA-DASLab's 12.6 GB IQ3_XXS file of Glimmer 1.5 30B on the 16 GB and 24 GB M6 Mac minis. It is the same file as on the Lucy, on the same llama.cpp release (b13633), with the same settings. That is 54 more runs, all measured on December 23, 2026 UTC. Both setups score 99.3, against 99.5 on the Lucy. No reply was cut off.
 
@@ -34,9 +84,9 @@ The checks for these two setups ran on each Mac mini. For the earlier Mac mini s
 
 gpt-oss-20b failed to fit on the 16 GB Mac mini on an older llama.cpp build (11538). It has not been tried again there on b13633, so the two results do not compare the files alone.
 
-All earlier rows, the tie line (10.5 points) and the Lucy groups are unchanged.
+At that release, all earlier rows, the tie line (10.5 points) and the Lucy groups were unchanged.
 
-## December 23 Glimmer 1.5 results on the Lucy
+### December 23 Glimmer 1.5 results on the Lucy
 
 Two new setups on the Lucy AI Studio: Meta's Glimmer 1.5 30B as ISTA-DASLab's 12.6 GB IQ3_XXS file and as Meta's own 15.7 GB INT4 Q4_K file. They add 54 runs, all measured on December 23, 2026 UTC on llama.cpp release b13633, with extra-high (xhigh) reasoning requested, Meta's default. The scores are 99.5 and 99.3.
 
@@ -44,7 +94,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 65 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 1,601 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier scores and timings are unchanged.
+[Settings](settings.csv) covers all 73 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 1,817 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -68,7 +118,7 @@ If the connection to the model dropped, our test program sent the same request a
 
 The grader now accepts a labelled service total following the week range and a zero-padded opening time with the correct effective date. The search task still has 17 counted checks. We checked the saved results of all 240 file searches in the December 11 group. Two run scores change, both for gpt-oss-20b MXFP4 on the 24 GB M6 Mac mini (Thinking · Medium requested). Runs 1 and 3 rise from 14 to 15 and 15 to 16 out of 17. The job rises from 90.2 to 94.1 and the nine-job score from 90.6 to 91.0. The folder contained 38 files. The separate December 4 laptop comparison retains its original rules and scores. No new generation, timing change or change to the tie line.
 
-The grading date identifies the common rules used to review the 80 configurations. Existing measurement dates stay intact. The December 20 release followed v2-js0.3-2026-12-18-r1.
+That grading date identified the common rules used to review the 80 configurations. Existing measurement dates stay intact. The December 20 release followed v2-js0.3-2026-12-18-r1.
 
 ## December 18 engine versions
 
@@ -94,28 +144,30 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-20 | Lucy, four rented cards, three Mac minis, five gaming laptop configurations and two MacBook Pro configurations | 63 | 1,701 |
-| 2026-12-20 | Cloud models | 26 | 702 |
+| 2026-12-23 | Lucy, four rented cards, four Mac minis, eight gaming laptop configurations and two MacBook Pro configurations | 71 | 1,917 |
+| 2026-12-23 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
 Keep the December 4 pair separate. Both used the original 17 landing page and 18 file search checks, a 32,768-token context, 4,096 tokens per reply and thinking off. The 85.0 and 60.4 scores describe this head-to-head. It has its own elapsed time measure.
 
 ## Lucy AI Studio, 128 GB
 
-Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop and the three Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Curtis Pyke picks the best creative results without knowing which model made them.
+Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop and the four Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Curtis Pyke picks the best creative results without knowing which model made them.
 
 | Model | Score | Group | Model file | Writing time | Tokens a second | Engine version |
 |---|---:|---|---|---:|---:|---|
-| Glimmer 1.5 30B (3-bit) | 99.5 | Top group (tied) | IQ3_XXS (3-bit, ISTA-DASLab), 12.6 GB | 4.9 h | 18.6 | llama.cpp b13633 |
+| Glimmer 1.5 30B (3-bit) | 99.8 | Top group (tied) | IQ3_XXS (3-bit, ISTA-DASLab), 12.6 GB | 4.9 h | 18.6 | llama.cpp b13633 |
 | Glimmer 1.5 30B (4-bit) | 99.3 | Top group (tied) | INT4 Q4_K (4-bit, Meta), 15.7 GB | 7.3 h | 14.0 | llama.cpp b13633 |
 | Inkling 2 Mini | 98.7 | Top group (tied) | UD-Q4_K_M (4-bit), 16.6 GB | 8.1 h | 19.2 | llama.cpp b12611 |
 | gpt-oss-120b | 97.4 | Top group (tied) | MXFP4 experts (file named F16), 65.4 GB | 1.0 h | 33.8 | llama.cpp build 11538 |
-| Qwen3.8 27B (2-bit) | 96.3 | Top group (tied) | UD-IQ2_S (2-bit), 8.4 GB | 13.8 h | 18.8 | llama.cpp build 11538 |
+| Qwen3.8 27B (2-bit) | 96.8 | Top group (tied) | UD-IQ2_S (2-bit), 8.4 GB | 13.8 h | 18.8 | llama.cpp build 11538 |
+| Mistral 5 Nano | 96.0 | Top group (tied) | MXFP4, 53.4 GB | 5.6 h | 31.5 | llama.cpp b13633 |
 | Qwen4 35B A3B | 95.3 | Top group (tied) | UD-Q4_K_M (4-bit), 35.2 GB | 3.2 h | 45.4 | llama.cpp commit 74e7f44 |
-| Flint 40B A2.5B | 93.7 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.4 h | 53.6 | llama.cpp build 12458 |
+| Flint 40B A2.5B | 93.9 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.4 h | 53.6 | llama.cpp build 12458 |
 | Gemma 4 31B | 92.5 | Top group (tied) | Q4_K_M (4-bit), 18.7 GB | 1.3 h | 10.5 | llama.cpp build 11538 |
+| Flint v1.1 40B A2.5B | 92.3 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.8 h | 61.8 | llama.cpp b13633 |
 | Qwen3.8 27B (3-bit) | 91.7 | Top group (tied) | UD-Q3_K_XL (3-bit), 13.1 GB | 18.2 h | 14.2 | llama.cpp build 11538 |
-| gpt-oss-20b | 88.1 | Group 2 | MXFP4, 12.1 GB | 0.7 h | 60.1 | llama.cpp build 11538 |
+| gpt-oss-20b | 88.3 | Group 2 | MXFP4, 12.1 GB | 0.7 h | 60.1 | llama.cpp build 11538 |
 | Gemma 4 26B A4B | 87.4 | Group 2 | Q4_K_M (4-bit), 16.8 GB | 0.7 h | 51.8 | llama.cpp build 11538 |
 | Qwen3.8 27B (4-bit) | 87.2 | Group 2 | UD-Q4_K_M (4-bit), 16.5 GB | 25.7 h | 12.1 | llama.cpp build 11538 |
 | Ternary Bonsai 2.5 27B | 86.7 | Group 2 | Q2_0 (ternary), 7.7 GB | 11.8 h | 20.9 | llama.cpp b12611 |
@@ -126,7 +178,7 @@ Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on th
 | Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
 | Qwen3 4B | 51.9 | Group 4 | Q4_K_M (4-bit), 2.5 GB | 1.8 h | 52.9 | llama.cpp build 11538 |
 
-The top nine are tied. The tie line is 10.5 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
+The top eleven are tied. The tie line is 10.5 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
 
 ## How to reproduce the scores
 
@@ -138,7 +190,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 65 local and rented configurations and 1,755 runs |
+| scores.csv and runs.csv | 73 local and rented configurations and 1,971 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
@@ -158,10 +210,10 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - Kingy publishes what each job asks for, but not the checks or the answers. They are not in this dataset either.
 
 ### Limits
-- No single winner. The top nine are tied by the rule above, and their order could change on a re-run.
+- No single winner. The top eleven are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458 (also on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy and all three Mac minis; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on build 12458 (also on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis and the gaming laptop; Mistral 5 Nano ran on release b13633 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy and the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all five main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 on the Lucy, and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).
@@ -248,7 +300,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `job_set / job_id / job / group` — job id, name and kind (Build, Think, Create)
 - `job_version` — Version of the task. Use grading_edition to identify the checks.
 - `what_the_model_does` — the brief, in short
-- `hidden_checks` — Checks retained under the December 11 rules and December 20 correction.
+- `hidden_checks` — Checks retained under the December 11 rules and the December 20 and December 23 corrections.
 - `counted_in_score` — all nine count on job set 0.3
 - `best_to_worst_gap / normal_swing_between_runs / tells_the_lucy_files_apart` — whether the gap across the Lucy files is at least 10 points and at least twice the normal swing between a model's own runs
 - `dec4_laptop_hidden_checks` — Checks for the December 4 head-to-head only.
