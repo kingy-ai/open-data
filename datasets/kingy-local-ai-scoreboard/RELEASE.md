@@ -1,3 +1,26 @@
+# v2-js0.3-2026-12-25-r1
+
+## December 25 update (r1): Hy4.1 Flash on the Lucy
+
+This edition adds one setup (27 runs): Tencent's Hy4.1 Flash on the Lucy AI Studio, tested on December 24 and 25, 2026 UTC on llama.cpp release b13681. It ran every job three times, and the checks ran on the same machine with the same check files (same job fingerprints) as most earlier rows.
+
+| Model | Machine | Score | Tokens a second | Average wait per job | Replies cut off |
+|---|---|---:|---:|---:|---:|
+| Hy4.1 Flash | Lucy AI Studio | 96.2 | 15.2 | 31.8 min | 9 of 51 |
+
+Check these before comparing rows:
+
+- The file is the IQ4_XS version made by Xylolabs (122.6 GB in two parts), not a file from Tencent. We have not tested Tencent's own GGUF files.
+- The file is larger than the share of memory our fit rule allows on a 128 GB machine. It ran because one large table (per_layer_token_embd) was mapped from the SSD and kept out of graphics memory, with the options --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU. No other Lucy row used those options.
+- It ran on a newer llama.cpp release (b13681) than any other row.
+- One of the three game runs was cut off partway through the file and passed 4 of 28 checks. The other two passed all 28.
+
+The tie rule is unchanged, but it is calculated from every Lucy file. With 23 files instead of 22, the tie line is still 10.2 points (it moves from 10.17 to 10.21 before rounding). Thirteen Lucy files are now tied at the top instead of twelve. No earlier score, timing or group changed. `jobs.csv` has the recalculated swings.
+
+The folder `evidence/hy4.1-flash-iq4xs-lucy-2026-12-25` has the count of checks passed and the timing for all 27 runs, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, it leaves out the checks and the model's answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-24-r5
 
 ## December 24 update (r5): five more home-machine results

@@ -1,0 +1,21 @@
+{
+ "machine": "Lucy AI Studio",
+ "model_file": "Hy4.1-flash-IQ4_XS-00001-of-00002.gguf",
+ "model_file_sha256": "b4ff6caa4c7e1ad3c75bc8a0f7d80490f7a04e9ede94ddcffd6aa2cddc4fa2fd",
+ "second_file_sha256": "8162019e0e7ed4ee74157c704f2179a333ffc55ea8a1b0afdc9fe0efebe552e9",
+ "hugging_face_repo": "Xylolabs/Hy4.1-flash-GGUF",
+ "llama_cpp": "release b13681",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0 --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 0.9,
+  "top_p": 1.0,
+  "top_k": 0,
+  "min_p": 0
+ },
+ "cpu_threads": 16,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T19:21:41+00:00",
+ "finished_utc": "2026-12-25T09:47:38+00:00"
+}

@@ -134,6 +134,33 @@ job_set,model,model_id,machine,machine_id,job,job_id,job_version,run,checks_pass
 0.3,Qwen3.8 27B (2-bit),qwen3.8-27b-iq2s,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,1,15,15,100.00,2026-12-23,llama.cpp,11538,server_path_audit,3810.4,69864,3,49152,server_log,32768,,16,server_log
 0.3,Qwen3.8 27B (2-bit),qwen3.8-27b-iq2s,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,2,15,15,100.00,2026-12-23,llama.cpp,11538,server_path_audit,4193.0,77754,3,49152,server_log,32768,,16,server_log
 0.3,Qwen3.8 27B (2-bit),qwen3.8-27b-iq2s,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,3,15,15,100.00,2026-12-23,llama.cpp,11538,server_path_audit,1398.9,26105,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,1,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,1002.2,15952,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,2,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,1080.6,17336,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,3,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,1351.2,21352,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,1,47,47,100.00,2026-12-23,llama.cpp,b13681,server_record,3690.4,55606,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,2,47,47,100.00,2026-12-23,llama.cpp,b13681,server_record,2176.1,32387,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Budget tracker,tracker,0.3,3,47,47,100.00,2026-12-23,llama.cpp,b13681,server_record,3771.6,56296,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,1,4,28,14.29,2026-12-23,llama.cpp,b13681,server_record,2203.5,32768,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,2,28,28,100.00,2026-12-23,llama.cpp,b13681,server_record,4146.2,62280,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bean Catch game,game,0.2,3,28,28,100.00,2026-12-23,llama.cpp,b13681,server_record,1789.3,27404,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,1,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,682.4,11053,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,2,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,572.4,9387,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Bug fix,bugfix,0.2,3,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,258.2,4334,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,1,29,29,100.00,2026-12-23,llama.cpp,b13681,server_record,3989.5,59853,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,2,29,29,100.00,2026-12-23,llama.cpp,b13681,server_record,2127.8,31803,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Messy spreadsheet to chart,chart,0.3,3,29,29,100.00,2026-12-23,llama.cpp,b13681,server_record,1597.1,24655,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,1,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,402.2,5638,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,2,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,266.2,4166,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Long report questions,longdoc,0.2,3,16,16,100.00,2026-12-23,llama.cpp,b13681,server_record,344.2,5370,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,1,16,17,94.12,2026-12-23,llama.cpp,b13681,server_record,168.9,2371,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,2,16,17,94.12,2026-12-23,llama.cpp,b13681,server_record,343.8,5222,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Find facts in 38 files,tools,0.5,3,16,17,94.12,2026-12-23,llama.cpp,b13681,server_record,229.2,3336,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,1,19,19,100.00,2026-12-23,llama.cpp,b13681,server_record,3686.2,55342,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,2,19,19,100.00,2026-12-23,llama.cpp,b13681,server_record,3934.9,60420,3,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Animated title,motion,0.3,3,19,19,100.00,2026-12-23,llama.cpp,b13681,server_record,3974.2,60011,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,1,15,15,100.00,2026-12-23,llama.cpp,b13681,server_record,2105.4,31241,1,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,2,15,15,100.00,2026-12-23,llama.cpp,b13681,server_record,3977.3,59446,2,49152,server_log,32768,,16,server_log
+0.3,Hy4.1 Flash,hy4.1-flash-iq4xs,Lucy AI Studio,lucy-ai-studio,Video cut,videocut,0.2,3,15,15,100.00,2026-12-23,llama.cpp,b13681,server_record,1599.0,24488,1,49152,server_log,32768,,16,server_log
 0.3,Mistral 5 Nano,mistral5-nano-mxfp4,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,1,16,16,100.00,2026-12-23,llama.cpp,b13633,server_record,238.4,7589,1,49152,server_log,32768,,16,server_log
 0.3,Mistral 5 Nano,mistral5-nano-mxfp4,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,2,16,16,100.00,2026-12-23,llama.cpp,b13633,server_record,345.8,11063,1,49152,server_log,32768,,16,server_log
 0.3,Mistral 5 Nano,mistral5-nano-mxfp4,Lucy AI Studio,lucy-ai-studio,Landing page,landing,0.2,3,16,16,100.00,2026-12-23,llama.cpp,b13633,server_record,422.0,13442,1,49152,server_log,32768,,16,server_log

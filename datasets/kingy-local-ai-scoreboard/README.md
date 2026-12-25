@@ -1,8 +1,27 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-24-r5` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-25-r1` · CC BY 4.0
 
-## December 24 update (r5): five more home-machine results
+## December 25 update (r1): Hy4.1 Flash on the Lucy
+
+This edition adds one setup (27 runs): Tencent's Hy4.1 Flash on the Lucy AI Studio, tested on December 24 and 25, 2026 UTC on llama.cpp release b13681. It ran every job three times, and the checks ran on the same machine with the same check files (same job fingerprints) as most earlier rows.
+
+| Model | Machine | Score | Tokens a second | Average wait per job | Replies cut off |
+|---|---|---:|---:|---:|---:|
+| Hy4.1 Flash | Lucy AI Studio | 96.2 | 15.2 | 31.8 min | 9 of 51 |
+
+Check these before comparing rows:
+
+- The file is the IQ4_XS version made by Xylolabs (122.6 GB in two parts), not a file from Tencent. We have not tested Tencent's own GGUF files.
+- The file is larger than the share of memory our fit rule allows on a 128 GB machine. It ran because one large table (per_layer_token_embd) was mapped from the SSD and kept out of graphics memory, with the options --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU. No other Lucy row used those options.
+- It ran on a newer llama.cpp release (b13681) than any other row.
+- One of the three game runs was cut off partway through the file and passed 4 of 28 checks. The other two passed all 28.
+
+The tie rule is unchanged, but it is calculated from every Lucy file. With 23 files instead of 22, the tie line is still 10.2 points (it moves from 10.17 to 10.21 before rounding). Thirteen Lucy files are now tied at the top instead of twelve. No earlier score, timing or group changed. `jobs.csv` has the recalculated swings.
+
+The folder `evidence/hy4.1-flash-iq4xs-lucy-2026-12-25` has the count of checks passed and the timing for all 27 runs, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, it leaves out the checks and the model's answers.
+
+## Earlier December 24 update (r5): five more home-machine results
 
 This edition adds five setups (135 runs), tested on December 23 and 24, 2026 UTC on llama.cpp release b13633. Each test ran every job three times. The machine that ran the model also ran the checks, with the same check files (same job fingerprints) as the earlier rows.
 
@@ -152,7 +171,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 80 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,006 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 81 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,033 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -160,7 +179,7 @@ On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed b
 
 The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
-Kingy measured these results from November 14 to December 24, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 25, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
 ## December 22 run times
 
@@ -202,7 +221,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-23 | Lucy, four rented cards, four Mac minis, ten gaming laptop configurations and two MacBook Pro configurations | 78 | 2,106 |
+| 2026-12-23 | Lucy, four rented cards, four Mac minis, ten gaming laptop configurations and two MacBook Pro configurations | 79 | 2,133 |
 | 2026-12-23 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -219,6 +238,7 @@ Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on th
 | Inkling 2 Mini | 98.7 | Top group (tied) | UD-Q4_K_M (4-bit), 16.6 GB | 8.1 h | 19.2 | llama.cpp b12611 |
 | gpt-oss-120b | 97.4 | Top group (tied) | MXFP4 experts (file named F16), 65.4 GB | 1.0 h | 33.8 | llama.cpp build 11538 |
 | Qwen3.8 27B (2-bit) | 96.8 | Top group (tied) | UD-IQ2_S (2-bit), 8.4 GB | 13.8 h | 18.8 | llama.cpp build 11538 |
+| Hy4.1 Flash | 96.2 | Top group (tied) | IQ4_XS (4-bit, Xylolabs), 122.6 GB | 14.3 h | 15.2 | llama.cpp b13681 |
 | Mistral 5 Nano | 96.0 | Top group (tied) | MXFP4, 53.4 GB | 5.6 h | 31.5 | llama.cpp b13633 |
 | Qwen4 35B A3B | 95.3 | Top group (tied) | UD-Q4_K_M (4-bit), 35.2 GB | 3.2 h | 45.4 | llama.cpp commit 74e7f44 |
 | Flint 40B A2.5B | 94.5 | Top group (tied) | Q4_K_M (4-bit), 23.4 GB | 2.3 h | 62.4 | llama.cpp b13633 |
@@ -237,7 +257,7 @@ Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on th
 | Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
 | Qwen3 4B | 51.9 | Group 4 | Q4_K_M (4-bit), 2.5 GB | 1.8 h | 52.9 | llama.cpp build 11538 |
 
-The top twelve are tied. The tie line is 10.2 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
+The top thirteen are tied. The tie line is 10.2 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
 
 ## How to reproduce the scores
 
@@ -249,31 +269,31 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 80 local and rented configurations and 2,160 runs |
+| scores.csv and runs.csv | 81 local and rented configurations and 2,187 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests and the five home-machine tests added in r5 |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24 and Hy4.1 Flash |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
 
 - A job score is the share of that job's hidden checks passed, averaged over three runs. 100 means every check passed every time.
 - The score is the average of the nine job scores.
-- Each model gets up to two more tries if its file shows a problem a real user would see (a script error, a crash, a failing public test, no file, a reply cut off at the length limit). Hidden check results are never shown to the model. The last try counts.
+- Each model gets up to two more tries if its file shows a problem a real user would see (a script error, a crash, a failing public test, no file, a reply cut off at the length limit). In five of the jobs (landing page, Bean Catch, bug fix, long report and video cut), a file cut off partway does not by itself earn another try, for any model. Hidden check results are never shown to the model. The last try counts.
 - The main board uses maker settings. The December 4 pair uses the separate settings above.
 - Tie rule: two models are tied when their scores are closer than 10.2 points, twice the pooled standard deviation (5.1) of a model's three full-pass scores on the Lucy AI Studio.
 - Jobs that did not change in job set 0.3 (landing page, game, bug fix, long report, video cut) carry over from the same model file's job set 0.2 runs on the same machine. For most files the find-facts job (version 0.5) comes from its own re-run on the same machine.
 - Kingy publishes what each job asks for, but not the checks or the answers. They are not in this dataset either.
 
 ### Limits
-- No single winner. The top twelve are tied by the rule above, and their order could change on a re-run.
+- No single winner. The top thirteen are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all six main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 for the Lucy's 4-bit file (the Lucy's 2-bit IQ2_XXS file had 8), and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).

@@ -134,6 +134,33 @@ lucy-ai-studio,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,16,server_log,boar
 lucy-ai-studio,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,16,server_log,board-0.2,,3,3,2202 / 2250 / 3168,,,videocut
 lucy-ai-studio,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,16,server_log,board-0.2,,3,3,2202 / 2250 / 3246,,,videocut
 lucy-ai-studio,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,16,server_log,board-0.2,,1,1,2202,,,videocut
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,525,,,landing
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,525,,,landing
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,525,,,landing
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,2,2,1167 / 1241,,,tracker
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1167,,,tracker
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,2,2,1167 / 4368,,,tracker
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,778,,,game
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,2,2,778 / 822,,,game
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,778,,,game
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,872,,,bugfix
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,872,,,bugfix
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,872,,,bugfix
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1228 / 1302,,,chart
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1228,,,chart
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1228,,,chart
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10275,,,longdoc
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10275,,,longdoc
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,10275,,,longdoc
+lucy-ai-studio,hy4.1-flash-iq4xs,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,6,891 / 1449 / 2231 / 2874 / 3397 / 3733,,,tools
+lucy-ai-studio,hy4.1-flash-iq4xs,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,6,891 / 1449 / 2559 / 3138 / 3625 / 3779,,,tools
+lucy-ai-studio,hy4.1-flash-iq4xs,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,5,6,891 / 1449 / 2212 / 2840 / 3651 / 3929,,,tools
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,796 / 3578,,,motion
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,3,3,796 / 870 / 3655,,,motion
+lucy-ai-studio,hy4.1-flash-iq4xs,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,796 / 870,,,motion
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1867,,,videocut
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,2,2,1867 / 1911,,,videocut
+lucy-ai-studio,hy4.1-flash-iq4xs,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,1867,,,videocut
 lucy-ai-studio,mistral5-nano-mxfp4,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,521,,,landing
 lucy-ai-studio,mistral5-nano-mxfp4,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,521,,,landing
 lucy-ai-studio,mistral5-nano-mxfp4,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,521,,,landing
