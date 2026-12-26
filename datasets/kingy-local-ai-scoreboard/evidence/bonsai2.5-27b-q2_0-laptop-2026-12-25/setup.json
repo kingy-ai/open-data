@@ -1,0 +1,21 @@
+{
+ "machine": "Gaming laptop (RTX 5070 Laptop, v0.3 files)",
+ "model_file": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+ "model_file_sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+ "hugging_face_repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 0.0
+ },
+ "cpu_threads": 24,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T19:38:43+00:00",
+ "finished_utc": "2026-12-25T21:25:48+00:00"
+}

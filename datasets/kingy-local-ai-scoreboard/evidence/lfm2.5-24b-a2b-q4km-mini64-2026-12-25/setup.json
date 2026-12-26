@@ -1,0 +1,19 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+ "model_file_sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d",
+ "hugging_face_repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+ "llama_cpp": "build 11538",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 0.1,
+  "top_k": 50,
+  "repeat_penalty": 1.05
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-25T10:45:20+00:00",
+ "finished_utc": "2026-12-25T12:24:05+00:00"
+}

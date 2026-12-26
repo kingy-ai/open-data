@@ -1,0 +1,23 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+ "model_file_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+ "hugging_face_repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0,
+  "chat_template_kwargs": {
+   "reasoning_effort": "xhigh"
+  }
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-25T12:24:13+00:00",
+ "finished_utc": "2026-12-25T18:15:32+00:00"
+}

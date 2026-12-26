@@ -1,3 +1,32 @@
+# v2-js0.3-2026-12-26-r1
+
+## December 26 update (r1): five more home-machine results
+
+This edition adds five setups (135 runs), tested from December 23 to 25, 2026 UTC. Each test ran every job three times. The machine that ran the model also ran the checks, with the same check files (same job fingerprints) as most earlier rows.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Glimmer 1.5 30B (4-bit) | Mac mini (64 GB) | 99.3 | 99.3 | 17.5 | 12.9 min | 0 of 43 | llama.cpp b13633 |
+| Qwen4 35B A3B (2-bit, IQ2_XXS) | Mac mini (24 GB) | 96.5 | 94.1 | 47.9 | 5.9 min | 3 of 43 | llama.cpp b13633 |
+| Qwen3.8 27B (3-bit) | Mac mini (32 GB) | 90.8 | 91.7 | 9.3 | 67.8 min | 18 of 58 | llama.cpp build 11538 |
+| Ternary Bonsai 2.5 27B | Gaming laptop | 90.5 | 86.7 | 9.3 | 57.0 min | 11 of 56 | llama.cpp b13633 |
+| LFM2.5 24B A2B | Mac mini (64 GB) | 65.9 | 76.0 | 110.3 | 2.9 min | 13 of 59 | llama.cpp build 11538 |
+
+All five score within 10.2 points, the tie line, of the same file on the Lucy, so we do not read those gaps as real. LFM2.5 24B A2B is the closest call: about 10 points below its Lucy row, just inside the line.
+
+Check these before comparing rows:
+
+- Qwen4 35B A3B is Unsloth's 23.4 GB UD-IQ2_XXS file. It ran on the 24 GB Mac mini because one large table (per_layer_token_embd) was mapped from the SSD and kept out of graphics memory, with the options --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU. The Lucy row for this file did not use those options.
+- Ternary Bonsai 2.5 27B ran on release b13633 on the laptop and b12611 on the Lucy. The other four files ran on the same llama.cpp version as their Lucy rows.
+- Some tries ended with no complete file and scored only what they earned: one video cut from Bonsai on the laptop, and one budget tracker and two video cuts from LFM2.5 on the 64 GB Mac mini.
+- In one budget tracker run from Bonsai on the laptop, our checker stopped early and reported 30 of the 47 checks. The missing checks count as failed, as in the other runs where this happened.
+
+The tie line, the Lucy groups and every earlier score and timing are unchanged. The tie line is calculated from Lucy files, and none of the new rows is on the Lucy.
+
+Five folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-25-r1
 
 ## December 25 update (r1): Hy4.1 Flash on the Lucy
