@@ -1673,6 +1673,33 @@ mac-mini-32gb,qwen3.8-27b-q3kxl,0.3,3,49152,server_log,32768,,2,server_log,board
 mac-mini-32gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2842 / 5714,,,videocut
 mac-mini-32gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
 mac-mini-32gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 1411,,,tracker
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 1411,,,tracker
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1301 / 1380,,,tracker
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,3,3,831 / 879 / 927,,,game
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,3,3,1399 / 1478 / 3932,,,chart
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-32gb,qwen3.8-27b-iq2s,0.5,1,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 2760 / 3661 / 4113 / 4820 / 5421,,,tools
+mac-mini-32gb,qwen3.8-27b-iq2s,0.5,2,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,8,8,1067 / 1813 / 2623 / 3346 / 3963 / 4459 / 4602 / 4949,,,tools
+mac-mini-32gb,qwen3.8-27b-iq2s,0.5,3,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,8,8,1067 / 1813 / 2623 / 3401 / 4352 / 4597 / 4925 / 5361,,,tools
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,3,3,866 / 945 / 1024,,,motion
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,3,3,866 / 3041 / 3120,,,motion
+mac-mini-32gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,3,3,866 / 945 / 1024,,,motion
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 3795,,,videocut
+mac-mini-32gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
 mac-mini-32gb,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,2,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
 mac-mini-32gb,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,2,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
 mac-mini-32gb,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,2,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing

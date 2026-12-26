@@ -1,0 +1,21 @@
+{
+ "machine": "Mac mini (32 GB)",
+ "model_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+ "model_file_sha256": "7897d2c5a5cee46aef50895141b2c8a0803c1185f3d03c4fda4cd137a7ad77fe",
+ "hugging_face_repo": "unsloth/Qwen3.8-27B-GGUF",
+ "llama_cpp": "build 11538",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 0.0
+ },
+ "cpu_threads": 2,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-25T06:15:39+00:00",
+ "finished_utc": "2026-12-26T07:00:57+00:00"
+}

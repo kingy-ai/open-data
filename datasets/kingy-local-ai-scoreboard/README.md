@@ -1,8 +1,26 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r2` · CC BY 4.0
 
-## December 26 update (r1): five more home-machine results
+## December 26 update (r2): Qwen3.8 27B 2-bit on the 32 GB Mac mini
+
+This edition adds one setup (27 runs), tested from December 25 to 26, 2026 UTC. The Mac mini ran the model and the checks, with the same check files (same job fingerprints) as most earlier rows.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Qwen3.8 27B (2-bit) | Mac mini (32 GB) | 83.7 | 96.8 | 12.5 | 54.8 min | 19 of 66 | llama.cpp build 11538 |
+
+The score is outside the tie line (10.2 points) of the same file on the Lucy. The same file also scored below that line on the 16 GB and 24 GB Mac minis (78.4 and 81.2). We do not know why.
+
+An earlier run of this file on the same Mac, on December 12 and 13, 2026, is not in this dataset. One of its 27 tries lost its connection to the model, so it has no full score. Counting that try as zero gives 91.7, and counting it as full marks gives 95.4. Both runs are in the results file linked from https://kingy.ai/blog/best-local-ai-models-32gb/.
+
+Three tries in this run ended with no answer and scored zero: two animated titles and one budget tracker.
+
+The tie line, the Lucy groups and every earlier score and timing are unchanged. The tie line is calculated from Lucy files, and the new row is not on the Lucy.
+
+One folder in `evidence/` has the count of checks passed and the timing for all 27 runs, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, it leaves out the checks and the model's answers.
+
+## Earlier December 26 update (r1): five more home-machine results
 
 This edition adds five setups (135 runs), tested from December 23 to 25, 2026 UTC. Each test ran every job three times. The machine that ran the model also ran the checks, with the same check files (same job fingerprints) as most earlier rows.
 
@@ -196,7 +214,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 86 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,168 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 87 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,195 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -246,7 +264,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations and two MacBook Pro configurations | 84 | 2,268 |
+| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations and two MacBook Pro configurations | 85 | 2,295 |
 | 2026-12-23 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -294,14 +312,14 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 86 local and rented configurations and 2,322 runs |
+| scores.csv and runs.csv | 87 local and rented configurations and 2,349 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash and the five home-machine tests added on December 26 |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash and the six home-machine tests added on December 26 |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
