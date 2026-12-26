@@ -1,3 +1,52 @@
+# v2-js0.3-2026-12-26-r4
+
+## December 26 update (r4): three more 64 GB Mac mini results, three repeats and a note on Qwen3.8 27B files
+
+This edition adds three setups (81 runs), tested on December 25 and 26, 2026 UTC on the 64 GB Mac mini. Each test ran every job three times, and the Mac mini ran the checks too.
+
+| Model | File | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Mistral 5 Nano (3-bit) | UD-IQ3_XXS (3-bit) | 99.3 | not tested | 40.5 | 9.4 min | 6 of 46 | llama.cpp b13633 |
+| Qwen3.8 27B (4-bit) | UD-Q4_K_M (4-bit) | 93.0 | 87.2 | 14.9 | 34.5 min | 13 of 53 | llama.cpp build 11538 |
+| Nemotron 3.5 Bolt E4B (December 4 file) | Q4_K_M (4-bit) | 79.3 | not tested | 60.9 | 1.9 min | 0 of 85 | llama.cpp build 11538 |
+
+- Mistral 5 Nano (3-bit) is Unsloth's 41.4 GB UD-IQ3_XXS file. It is not the 53.4 GB MXFP4 file behind the Lucy's 96.0, so the two scores do not compare the machines.
+- Nemotron 3.5 Bolt E4B (December 4 file) is the file NVIDIA uploaded on December 4, 2026 (SHA-256 starts 813360d24b7a). Every other Nemotron row used NVIDIA's earlier file (c8af2b8aea10). In one budget tracker run it left out two names the instructions required, so that run passed 3 of 47 checks.
+- Qwen3.8 27B (4-bit) finished the game in two of its three runs. In all six earlier runs of this file, on the Lucy and the RTX 4090, the game hit the reply limit.
+
+### Three repeats, not counted in the ranking
+
+We ran the 2-bit file of Qwen3.8 27B (UD-IQ2_S) again on three machines, with the same file, engine version and settings. The Mac minis marked their own repeats; the Lucy had marked the first tests. The published scores stay as they are, and the repeats are not rows in scores.csv or runs.csv.
+
+| Machine | Published score | Repeat | Change | Repeat tested | Replies cut off in the repeat |
+|---|---:|---:|---:|---|---:|
+| Lucy AI Studio | 96.8 | 84.9 | -11.9 | December 24 to 26, 2026 | 12 of 57 |
+| Mac mini (24 GB) | 81.2 | 93.6 | +12.4 | December 25 to 26, 2026 | 10 of 52 |
+| Mac mini (16 GB) | 78.4 | 79.5 | +1.1 | December 23 to 24, 2026 | 16 of 64 |
+
+Two of the three changes are larger than the tie line (10.2 points), in opposite directions; the 16 GB Mac mini scored almost the same twice. So two tests of this file on the same machine can differ by more than the tie line, and part of a gap between two machines may be the file's own swing. The Lucy repeat was paused and resumed once; one reply from the interrupted try, which had also hit the length limit, was discarded and that try was run again.
+
+### Qwen3.8 27B files replaced in November
+
+Unsloth replaced five of the six Qwen3.8 27B files we tested on its Hugging Face page (unsloth/Qwen3.8-27B-GGUF) on November 11 and 12, 2026 UTC. All our Qwen3.8 27B tests started after that, but used earlier copies of those five files. We have not tested the current ones, so we cannot say whether they score higher or lower. The 8-bit file has not changed. Checked December 26, 2026.
+
+| File | Rows here | Tested file (SHA-256 starts) | File on that page now | Replaced |
+|---|---:|---|---|---|
+| UD-IQ2_S | 5 | 7897d2c5a5ce | f213bf4ff7dd | November 11, 2026 |
+| UD-Q3_K_XL | 4 | 8c2a45ff85e7 | 7b20f0679da6 | November 12, 2026 |
+| UD-Q4_K_M | 3 | 322e194ff797 | 1bce504dfecd | November 11, 2026 |
+| UD-Q5_K_M | 1 | 2de73110cb25 | e2771d4c10c6 | November 11, 2026 |
+| UD-Q6_K | 1 | c9c206812fbe | 6cac55f87601 | November 11, 2026 |
+| Q8_0 | 1 | a680f44a0692 | a680f44a0692 | same file |
+
+The tie line, the Lucy groups and every earlier score and timing are unchanged. The tie line is calculated from the published Lucy rows, and neither the new rows nor the repeats are among them.
+
+This edition also adds `cloud_providers.csv`: which companies answered the 26 cloud models' requests through OpenRouter. It is the same file as in the separate download on the Scoreboard page. No cloud score changed.
+
+Six folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup and each repeat, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-26-r3
 
 ## December 26 update (r3): a 6-bit Qwen3.8 27B and the first office PC result

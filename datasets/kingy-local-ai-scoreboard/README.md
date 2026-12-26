@@ -1,8 +1,53 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r3` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r4` · CC BY 4.0
 
-## December 26 update (r3): a 6-bit Qwen3.8 27B and the first office PC result
+## December 26 update (r4): three more 64 GB Mac mini results, three repeats and a note on Qwen3.8 27B files
+
+This edition adds three setups (81 runs), tested on December 25 and 26, 2026 UTC on the 64 GB Mac mini. Each test ran every job three times, and the Mac mini ran the checks too.
+
+| Model | File | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Mistral 5 Nano (3-bit) | UD-IQ3_XXS (3-bit) | 99.3 | not tested | 40.5 | 9.4 min | 6 of 46 | llama.cpp b13633 |
+| Qwen3.8 27B (4-bit) | UD-Q4_K_M (4-bit) | 93.0 | 87.2 | 14.9 | 34.5 min | 13 of 53 | llama.cpp build 11538 |
+| Nemotron 3.5 Bolt E4B (December 4 file) | Q4_K_M (4-bit) | 79.3 | not tested | 60.9 | 1.9 min | 0 of 85 | llama.cpp build 11538 |
+
+- Mistral 5 Nano (3-bit) is Unsloth's 41.4 GB UD-IQ3_XXS file. It is not the 53.4 GB MXFP4 file behind the Lucy's 96.0, so the two scores do not compare the machines.
+- Nemotron 3.5 Bolt E4B (December 4 file) is the file NVIDIA uploaded on December 4, 2026 (SHA-256 starts 813360d24b7a). Every other Nemotron row used NVIDIA's earlier file (c8af2b8aea10). In one budget tracker run it left out two names the instructions required, so that run passed 3 of 47 checks.
+- Qwen3.8 27B (4-bit) finished the game in two of its three runs. In all six earlier runs of this file, on the Lucy and the RTX 4090, the game hit the reply limit.
+
+### Three repeats, not counted in the ranking
+
+We ran the 2-bit file of Qwen3.8 27B (UD-IQ2_S) again on three machines, with the same file, engine version and settings. The Mac minis marked their own repeats; the Lucy had marked the first tests. The published scores stay as they are, and the repeats are not rows in scores.csv or runs.csv.
+
+| Machine | Published score | Repeat | Change | Repeat tested | Replies cut off in the repeat |
+|---|---:|---:|---:|---|---:|
+| Lucy AI Studio | 96.8 | 84.9 | -11.9 | December 24 to 26, 2026 | 12 of 57 |
+| Mac mini (24 GB) | 81.2 | 93.6 | +12.4 | December 25 to 26, 2026 | 10 of 52 |
+| Mac mini (16 GB) | 78.4 | 79.5 | +1.1 | December 23 to 24, 2026 | 16 of 64 |
+
+Two of the three changes are larger than the tie line (10.2 points), in opposite directions; the 16 GB Mac mini scored almost the same twice. So two tests of this file on the same machine can differ by more than the tie line, and part of a gap between two machines may be the file's own swing. The Lucy repeat was paused and resumed once; one reply from the interrupted try, which had also hit the length limit, was discarded and that try was run again.
+
+### Qwen3.8 27B files replaced in November
+
+Unsloth replaced five of the six Qwen3.8 27B files we tested on its Hugging Face page (unsloth/Qwen3.8-27B-GGUF) on November 11 and 12, 2026 UTC. All our Qwen3.8 27B tests started after that, but used earlier copies of those five files. We have not tested the current ones, so we cannot say whether they score higher or lower. The 8-bit file has not changed. Checked December 26, 2026.
+
+| File | Rows here | Tested file (SHA-256 starts) | File on that page now | Replaced |
+|---|---:|---|---|---|
+| UD-IQ2_S | 5 | 7897d2c5a5ce | f213bf4ff7dd | November 11, 2026 |
+| UD-Q3_K_XL | 4 | 8c2a45ff85e7 | 7b20f0679da6 | November 12, 2026 |
+| UD-Q4_K_M | 3 | 322e194ff797 | 1bce504dfecd | November 11, 2026 |
+| UD-Q5_K_M | 1 | 2de73110cb25 | e2771d4c10c6 | November 11, 2026 |
+| UD-Q6_K | 1 | c9c206812fbe | 6cac55f87601 | November 11, 2026 |
+| Q8_0 | 1 | a680f44a0692 | a680f44a0692 | same file |
+
+The tie line, the Lucy groups and every earlier score and timing are unchanged. The tie line is calculated from the published Lucy rows, and neither the new rows nor the repeats are among them.
+
+This edition also adds `cloud_providers.csv`: which companies answered the 26 cloud models' requests through OpenRouter. It is the same file as in the separate download on the Scoreboard page. No cloud score changed.
+
+Six folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup and each repeat, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+## Earlier December 26 update (r3): a 6-bit Qwen3.8 27B and the first office PC result
 
 This edition adds two setups (54 runs): one more file size on the Lucy and the first result from our office PC. Each test ran every job three times.
 
@@ -236,7 +281,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 89 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,249 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 92 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,330 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -286,7 +331,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 87 | 2,349 |
+| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 90 | 2,430 |
 | 2026-12-23 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -335,14 +380,15 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 89 local and rented configurations and 2,403 runs |
+| scores.csv and runs.csv | 92 local and rented configurations and 2,484 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
+| cloud_providers.csv | Which companies answered the cloud requests, one row per model and company |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash and the eight tests added on December 26 |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26 and the three Qwen3.8 27B repeats |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
@@ -359,7 +405,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - No single winner. The top thirteen are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199, the office PC used b12611 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy and the 64 GB Mac mini; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199, the office PC used b12611 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all seven main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 for the Lucy's 4-bit file (the Lucy's 2-bit IQ2_XXS file had 8), and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).
@@ -387,6 +433,14 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `checks_passed / checks_total / run_score` — as in runs.csv
 - `grading_edition` — Date identifying the grading rules. See grading_editions. This is independent of job_set, job_version and the test date.
 - `job_set` — Job set 0.3.
+
+### cloud_providers.csv
+
+- `model / maker / openrouter_id / score` — as in cloud.csv
+- `provider` — company that answered, spelled as in OpenRouter's log for Kingy's account, read December 26, 2026. The log does not say which copy of the model the company ran
+- `requests` — how many of the model's requests that company answered
+- `requests_in_log` — all of the model's requests in the log
+- `answered_requests_in_run_files` — requests Kingy's saved run files show as answered (Mistral Large 4 has 63 in the log and 61 saved; the other 2 were not traced)
 
 ### scores.csv
 

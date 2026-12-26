@@ -1,0 +1,18 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+ "model_file_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+ "hugging_face_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+ "llama_cpp": "build 11538",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-26T10:47:53+00:00",
+ "finished_utc": "2026-12-26T11:52:58+00:00"
+}

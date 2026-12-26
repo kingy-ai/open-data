@@ -1,0 +1,63 @@
+model,maker,openrouter_id,score,provider,requests,requests_in_log,answered_requests_in_run_files
+Claude Opus 5.5,Anthropic,anthropic/claude-opus-5.5,100.0,Claude Platform on AWS,41,41,41
+Claude Sonnet 5.5,Anthropic,anthropic/claude-sonnet-5.5,100.0,Claude Platform on AWS,35,35,35
+GPT-6.2 Astra,OpenAI,openai/gpt-6.2-astra,100.0,OpenAI,40,40,40
+GPT-6.2 Sol,OpenAI,openai/gpt-6.2-sol,100.0,OpenAI,41,41,41
+Claude Fable 5.1,Anthropic,anthropic/claude-fable-5.1,99.8,Azure,23,44,44
+Claude Fable 5.1,Anthropic,anthropic/claude-fable-5.1,99.8,Anthropic,11,44,44
+Claude Fable 5.1,Anthropic,anthropic/claude-fable-5.1,99.8,Google Vertex,10,44,44
+GPT-6 Luna,OpenAI,openai/gpt-6-luna,99.8,OpenAI,42,42,42
+GPT-6.1 Sol,OpenAI,openai/gpt-6.1-sol,99.8,OpenAI,78,78,78
+Gemini 3.8 Flash,Google,google/gemini-3.8-flash,99.8,Google Vertex,60,60,60
+Gemini 4 Argon,Google,google/gemini-4-argon,99.8,Google Vertex,37,37,37
+Gemini 4 Hydrogen,Google,google/gemini-4-hydrogen,99.8,Google Vertex,42,42,42
+Gemini 4 Neon,Google,google/gemini-4-neon,99.8,Google Vertex,38,40,40
+Gemini 4 Neon,Google,google/gemini-4-neon,99.8,Google AI Studio,2,40,40
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,inference.net,22,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Reka AI,8,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,DigitalOcean,4,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Modal,2,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Parasail,2,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Wafer,2,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Baseten,1,42,42
+Kimi K3.1 Pro,Moonshot AI,moonshotai/kimi-k3.1-pro,99.8,Doubleword,1,42,42
+Gemini 4 Carbon,Google,google/gemini-4-carbon,99.6,Google Vertex,35,42,42
+Gemini 4 Carbon,Google,google/gemini-4-carbon,99.6,Google AI Studio,7,42,42
+GPT-5.4 mini,OpenAI,openai/gpt-5.4-mini,99.4,OpenAI,46,46,46
+Mistral Large 4,Mistral AI,mistralai/mistral-large-4-0,99.3,Mistral,63,63,61
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Cohere,14,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,inference.net,6,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Fireworks,4,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Ionstream,4,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Relace,4,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Reka AI,2,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,River,2,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Wafer,2,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Baseten,1,40,40
+DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,99.2,Together,1,40,40
+Grok 4.7,xAI,x-ai/grok-4.7,99.2,SpaceXSI,41,41,41
+GPT-6.1 Terra,OpenAI,openai/gpt-6.1-terra,99.0,OpenAI,36,36,36
+Qwen4-Max,Alibaba Qwen,qwen/qwen4-max,98.9,Alibaba Cloud Int.,45,45,45
+Claude Haiku 5.5,Anthropic,anthropic/claude-haiku-5.5,98.7,Claude Platform on AWS,36,36,36
+Muse Spark 1.3,Meta,meta/muse-spark-1.3,97.0,Meta,30,49,49
+Muse Spark 1.3,Meta,meta/muse-spark-1.3,97.0,Google Vertex,19,49,49
+Claude Fable 5.2,Anthropic,anthropic/claude-fable-5.2,96.8,Google Vertex,19,42,42
+Claude Fable 5.2,Anthropic,anthropic/claude-fable-5.2,96.8,Azure,13,42,42
+Claude Fable 5.2,Anthropic,anthropic/claude-fable-5.2,96.8,Anthropic,10,42,42
+MiniMax M3,MiniMax,minimax/minimax-m3,92.4,CoreWeave,41,45,45
+MiniMax M3,MiniMax,minimax/minimax-m3,92.4,Venice,2,45,45
+MiniMax M3,MiniMax,minimax/minimax-m3,92.4,MiniMax,1,45,45
+MiniMax M3,MiniMax,minimax/minimax-m3,92.4,Parasail,1,45,45
+Mistral Small 4,Mistral AI,mistralai/mistral-small-2603,89.5,Mistral,60,60,60
+Qwen3.8-Max,Alibaba Qwen,qwen/qwen3.8-max-0902,81.0,Alibaba Cloud Int.,61,61,61
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,River,21,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Wafer,14,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,CoreWeave,11,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Decart,11,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Relace,9,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Together,2,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Cohere,1,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Crusoe,1,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Inceptron,1,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Makora,1,73,73
+GLM-5.3,Z.ai,z-ai/glm-5.3,73.9,Parasail,1,73,73

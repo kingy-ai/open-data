@@ -1,0 +1,26 @@
+{
+ "machine": "Lucy AI Studio",
+ "model_file": "Qwen3.8-27B-UD-IQ2_S.gguf",
+ "model_file_sha256": "7897d2c5a5cee46aef50895141b2c8a0803c1185f3d03c4fda4cd137a7ad77fe",
+ "hugging_face_repo": "unsloth/Qwen3.8-27B-GGUF",
+ "llama_cpp": "build 11538",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 0.0
+ },
+ "cpu_threads": 16,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T16:07:03+00:00",
+ "finished_utc": "2026-12-26T15:14:55+00:00",
+ "repeat_of": "the published Lucy AI Studio row for the same file, tested 2026-11-14 to 2026-11-20",
+ "published_score": 96.8,
+ "repeat_score": 84.9,
+ "counted_in_the_ranking": false,
+ "interruption": "Paused and resumed once. One reply from the interrupted try was discarded and that try was run again."
+}
