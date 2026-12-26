@@ -1,0 +1,23 @@
+{
+ "machine": "Lucy AI Studio",
+ "model_file": "Qwen3.8-27B-UD-Q6_K.gguf",
+ "model_file_sha256": "c9c206812fbe4ac7b76a729e25928b63f2ae89d37f69da7a71c20aec763cd436",
+ "hugging_face_repo": "unsloth/Qwen3.8-27B-GGUF",
+ "llama_cpp": "build 11538",
+ "llama_cpp_version_source": "server_path_audit",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "time_limit_per_reply_seconds": 5400,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 0.0
+ },
+ "cpu_threads": 16,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-11-25T04:18:28+00:00",
+ "finished_utc": "2026-11-26T10:09:36+00:00"
+}

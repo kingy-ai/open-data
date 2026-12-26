@@ -1,3 +1,29 @@
+# v2-js0.3-2026-12-26-r3
+
+## December 26 update (r3): a 6-bit Qwen3.8 27B and the first office PC result
+
+This edition adds two setups (54 runs): one more file size on the Lucy and the first result from our office PC. Each test ran every job three times.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Stopped at the 90-minute limit | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| Qwen3.8 27B (6-bit) | Lucy AI Studio | 83.5 | this row | 9.4 | 66 min | 0 of 27 runs | 20 of 61 | llama.cpp build 11538 |
+| Qwen3 4B | Office PC | 30.7 | 51.9 | 2.6 | at least 77 min | 14 of 27 runs | 0 of 33 | llama.cpp b12611 |
+
+Our test program waits up to 90 minutes for one reply, on every machine (60 minutes in the December 4 laptop pair). On the office PC some replies were still being written when that time ran out. Those runs keep the marks they had earned by then, which was usually none, so its score measures the machine's speed as well as the model.
+
+Check these before comparing rows:
+
+- `reply_seconds`, `writing_time_hours` and `tokens_per_second` cover finished replies only. A run that hit the limit on its first reply shows 0 seconds and 0 tokens. The office PC wait in the table above counts 90 minutes for each stopped reply, so it is a minimum. `failed_requests` in scores.csv counts the stopped replies, and `failure_note` in attempt-settings.csv marks the runs.
+- For the office PC row, `replies` counts finished replies.
+- The office PC ran release b12611. The Lucy row for the same file ran on build 11538.
+- Each machine checked its own replies.
+
+The tie rule is unchanged, but it is calculated from every Lucy file. With 24 files instead of 23, the tie line is still 10.2 points (it moves from 10.21 to 10.16 before rounding). Qwen3.8 27B (6-bit) joins Group 2. No earlier score, timing or group changed. `jobs.csv` has the recalculated swings.
+
+Two folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every finished reply and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-26-r2
 
 ## December 26 update (r2): Qwen3.8 27B 2-bit on the 32 GB Mac mini

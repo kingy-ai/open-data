@@ -1,8 +1,30 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r2` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r3` · CC BY 4.0
 
-## December 26 update (r2): Qwen3.8 27B 2-bit on the 32 GB Mac mini
+## December 26 update (r3): a 6-bit Qwen3.8 27B and the first office PC result
+
+This edition adds two setups (54 runs): one more file size on the Lucy and the first result from our office PC. Each test ran every job three times.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Stopped at the 90-minute limit | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| Qwen3.8 27B (6-bit) | Lucy AI Studio | 83.5 | this row | 9.4 | 66 min | 0 of 27 runs | 20 of 61 | llama.cpp build 11538 |
+| Qwen3 4B | Office PC | 30.7 | 51.9 | 2.6 | at least 77 min | 14 of 27 runs | 0 of 33 | llama.cpp b12611 |
+
+Our test program waits up to 90 minutes for one reply, on every machine (60 minutes in the December 4 laptop pair). On the office PC some replies were still being written when that time ran out. Those runs keep the marks they had earned by then, which was usually none, so its score measures the machine's speed as well as the model.
+
+Check these before comparing rows:
+
+- `reply_seconds`, `writing_time_hours` and `tokens_per_second` cover finished replies only. A run that hit the limit on its first reply shows 0 seconds and 0 tokens. The office PC wait in the table above counts 90 minutes for each stopped reply, so it is a minimum. `failed_requests` in scores.csv counts the stopped replies, and `failure_note` in attempt-settings.csv marks the runs.
+- For the office PC row, `replies` counts finished replies.
+- The office PC ran release b12611. The Lucy row for the same file ran on build 11538.
+- Each machine checked its own replies.
+
+The tie rule is unchanged, but it is calculated from every Lucy file. With 24 files instead of 23, the tie line is still 10.2 points (it moves from 10.21 to 10.16 before rounding). Qwen3.8 27B (6-bit) joins Group 2. No earlier score, timing or group changed. `jobs.csv` has the recalculated swings.
+
+Two folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every finished reply and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+## Earlier December 26 update (r2): Qwen3.8 27B 2-bit on the 32 GB Mac mini
 
 This edition adds one setup (27 runs), tested from December 25 to 26, 2026 UTC. The Mac mini ran the model and the checks, with the same check files (same job fingerprints) as most earlier rows.
 
@@ -214,7 +236,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 87 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,195 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 89 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,249 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -222,13 +244,13 @@ On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed b
 
 The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
-Kingy measured these results from November 14 to December 25, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 26, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
 ## December 22 run times
 
 `runs.csv` and its JSON equivalent now include `reply_seconds`, `output_tokens` and `tries` for all 1,512 local and rented runs. They come from the saved logs of the same runs. No scores, checks, engine versions or summary figures changed, and there were no new model calls. Cloud runs do not have these fields.
 
-To get the average wait per job shown on the [Scoreboard](https://kingy.ai/local-ai-scoreboard/), average `reply_seconds` over a configuration's 27 runs and divide by 60. Times depend on the machine and the engine version, so check both before comparing. The December 4 pair used separate settings, so keep its times apart too.
+To get the average wait per job shown on the [Scoreboard](https://kingy.ai/local-ai-scoreboard/), average `reply_seconds` over a configuration's 27 runs and divide by 60. For the office PC row, first add 5,400 seconds for each run marked in `failure_note`; the result is a minimum. Times depend on the machine and the engine version, so check both before comparing. The December 4 pair used separate settings, so keep its times apart too.
 
 In four gpt-oss-20b file-search runs (`job_id` `tools`: run 1 on the MacBook Pro and all three on the rented RTX 4090), the model server stopped with an error partway because it could not read a tool call the model wrote. These runs count in the scores as they ended. Their time and tokens cover only the replies before the error, so they look shorter than a full run.
 
@@ -264,7 +286,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations and two MacBook Pro configurations | 85 | 2,295 |
+| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 87 | 2,349 |
 | 2026-12-23 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -272,7 +294,7 @@ Keep the December 4 pair separate. Both used the original 17 landing page and 18
 
 ## Lucy AI Studio, 128 GB
 
-Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop and the four Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Kingy AI's editor picks the best creative results without knowing which model made them.
+Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on the Kingy AI YouTube channel. They did not pay for this scoreboard, do not see results before they are published, and have no say in them. Kingy AI bought the Mac, the laptop, the office PC and the four Mac minis. Kingy AI also rents the RTX 4070 Ti, RTX 5080, RTX 4090 and RTX 5090 by the hour from RunPod and pays for them itself. Claude, an AI made by Anthropic, runs the tests. Kingy AI also pays for the cloud runs itself, through OpenRouter. 5 of the 26 cloud models we compare (Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, Claude Haiku 5.5 and Claude Fable 5.2) are made by Anthropic, the company behind Claude; they get the same jobs and the same code checks as every other model, and Anthropic has no say in the results. Scores come from fixed code checks, and Kingy AI's editor picks the best creative results without knowing which model made them.
 
 | Model | Score | Group | Model file | Writing time | Tokens a second | Engine version |
 |---|---:|---|---|---:|---:|---|
@@ -295,6 +317,7 @@ Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on th
 | Ternary Bonsai 2.5 27B | 86.7 | Group 2 | Q2_0 (ternary), 7.7 GB | 11.8 h | 20.9 | llama.cpp b12611 |
 | Qwen3.8 27B (5-bit) | 86.2 | Group 2 | UD-Q5_K_M (5-bit), 19.8 GB | 27.8 h | 10.3 | llama.cpp build 11538 |
 | Qwen3.6 35B A3B | 85.7 | Group 2 | Q4_K_M (4-bit, Ollama file), 21.7 GB | 1.4 h | 62.0 | llama.cpp build 11538 |
+| Qwen3.8 27B (6-bit) | 83.5 | Group 2 | UD-Q6_K (6-bit), 22.0 GB | 29.7 h | 9.4 | llama.cpp build 11538 |
 | LFM2.5 24B A2B | 76.0 | Group 3 | Q4_K_M (4-bit), 14.5 GB | 1.4 h | 96.7 | llama.cpp build 11538 |
 | Nemotron 3.5 Bolt E4B | 72.7 | Group 3 | Q4_K_M (4-bit), 6.2 GB | 1.1 h | 51.3 | llama.cpp build 11538 |
 | Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
@@ -312,14 +335,14 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 87 local and rented configurations and 2,349 runs |
+| scores.csv and runs.csv | 89 local and rented configurations and 2,403 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | jobs.csv | Nine job descriptions and both sets of check counts |
 | scoreboard.json | The same tables, including cloud runs, plus metadata and Blender results |
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash and the six home-machine tests added on December 26 |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash and the eight tests added on December 26 |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
@@ -336,7 +359,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - No single winner. The top thirteen are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199, the office PC used b12611 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all seven main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 for the Lucy's 4-bit file (the Lucy's 2-bit IQ2_XXS file had 8), and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).

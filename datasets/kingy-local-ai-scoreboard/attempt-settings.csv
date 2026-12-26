@@ -512,6 +512,33 @@ lucy-ai-studio,qwen3.6-35b-a3b-q4km,0.3,3,49152,server_log,32768,,16,server_log,
 lucy-ai-studio,qwen3.6-35b-a3b-q4km,0.2,1,49152,server_log,32768,,16,server_log,board-0.2,,1,1,2164,,,videocut
 lucy-ai-studio,qwen3.6-35b-a3b-q4km,0.2,2,49152,server_log,32768,,16,server_log,board-0.2,,1,1,2164,,,videocut
 lucy-ai-studio,qwen3.6-35b-a3b-q4km,0.2,3,49152,server_log,32768,,16,server_log,board-0.2,,1,1,2164,,,videocut
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,1,1,1253,,,tracker
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 8300,,,tracker
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,3,3,831 / 879 / 927,,,game
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,b865f67bf7a46dac,3,3,831 / 879 / 927,,,game
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,e3c732b54ec4b081,2,2,929 / 977,,,bugfix
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+lucy-ai-studio,qwen3.8-27b-q6k,0.5,1,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 3452 / 3771 / 4219 / 5128,,,tools
+lucy-ai-studio,qwen3.8-27b-q6k,0.5,2,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 2760 / 3570 / 4021 / 4630 / 4881,,,tools
+lucy-ai-studio,qwen3.8-27b-q6k,0.5,3,49152,server_log,32768,,16,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 2839 / 3882 / 4446 / 4773 / 5253,,,tools
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,1,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,2,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,866 / 1152,,,motion
+lucy-ai-studio,qwen3.8-27b-q6k,0.3,3,49152,server_log,32768,,16,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,1,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,2,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 3235,,,videocut
+lucy-ai-studio,qwen3.8-27b-q6k,0.2,3,49152,server_log,32768,,16,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
 lucy-ai-studio,lfm2.5-24b-a2b-q4km,0.2,1,49152,server_log,16384,,16,server_log,board-0.3,81e07044c044c0fc,2,2,530 / 1533,,,landing
 lucy-ai-studio,lfm2.5-24b-a2b-q4km,0.2,2,49152,server_log,16384,,16,server_log,board-0.3,81e07044c044c0fc,1,1,530,,,landing
 lucy-ai-studio,lfm2.5-24b-a2b-q4km,0.2,3,49152,server_log,16384,,16,server_log,board-0.3,81e07044c044c0fc,1,1,530,,,landing
@@ -2240,6 +2267,33 @@ gaming-laptop,lfm2.5-24b-a2b-q4km,0.3,3,49152,server_log,16384,,24,server_log,bo
 gaming-laptop,lfm2.5-24b-a2b-q4km,0.2,1,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,3,3,1859 / 3027 / 4243,,,videocut
 gaming-laptop,lfm2.5-24b-a2b-q4km,0.2,2,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,1,1,1859,,,videocut
 gaming-laptop,lfm2.5-24b-a2b-q4km,0.2,3,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,3,3,1859 / 1902 / 1945,,,videocut
+office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-4b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1194 / 3899 / 6586,,,tracker
+office-pc,qwen3-4b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,2,2,1194 / 3856,,stopped at the 90-minute limit for one reply,tracker
+office-pc,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1194 / 4180 / 7126,,,tracker
+office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,774,,,game
+office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,0,0,,,stopped at the 90-minute limit for one reply,game
+office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,0,0,,,stopped at the 90-minute limit for one reply,game
+office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,2,2,844 / 1263,,,bugfix
+office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,3,3,844 / 1325 / 1806,,,bugfix
+office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,844,,stopped at the 90-minute limit for one reply,bugfix
+office-pc,qwen3-4b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-4b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,0,0,,,stopped at the 90-minute limit for one reply,longdoc
+office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,0,0,,,stopped at the 90-minute limit for one reply,longdoc
+office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,0,0,,,stopped at the 90-minute limit for one reply,longdoc
+office-pc,qwen3-4b-q4km,0.5,1,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,3,3,889 / 1595 / 3067,,,tools
+office-pc,qwen3-4b-q4km,0.5,2,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,8,8,889 / 1595 / 1712 / 1798 / 1884 / 1972 / 2058 / 2615,,,tools
+office-pc,qwen3-4b-q4km,0.5,3,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,2,2,889 / 1595,,,tools
+office-pc,qwen3-4b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,1,1,813,,,motion
+office-pc,qwen3-4b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,1,1,813,,,motion
+office-pc,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,0,0,,,stopped at the 90-minute limit for one reply,motion
+office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
+office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
+office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
 macbook-pro,gpt-oss-20b-mxfp4,0.2,1,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 macbook-pro,gpt-oss-20b-mxfp4,0.2,2,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 macbook-pro,gpt-oss-20b-mxfp4,0.2,3,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing

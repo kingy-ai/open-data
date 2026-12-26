@@ -1,0 +1,22 @@
+{
+ "machine": "Office PC (Core i5-8500T)",
+ "model_file": "Qwen3-4B-Q4_K_M.gguf",
+ "model_file_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+ "hugging_face_repo": "Qwen/Qwen3-4B-GGUF",
+ "llama_cpp": "release b12611",
+ "llama_cpp_version_source": "server_record",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0",
+ "context_tokens": 32768,
+ "reply_limit_tokens": 20000,
+ "time_limit_per_reply_seconds": 5400,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-23T07:28:14+00:00",
+ "finished_utc": "2026-12-24T18:38:38+00:00"
+}
