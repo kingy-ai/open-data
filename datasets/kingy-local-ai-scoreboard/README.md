@@ -1,8 +1,17 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-26-r4` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-27-r1` · CC BY 4.0
 
-## December 26 update (r4): three more 64 GB Mac mini results, three repeats and a note on Qwen3.8 27B files
+## December 27 update (r1): cloud thinking column corrected
+
+This edition changes no score, cost, run or timing. It corrects one column of `cloud.csv` and adds a note to another.
+
+- `thinking` now says `on (requested)` for all 26 cloud models. Editions up to `v2-js0.3-2026-12-26-r4` said `maker default`, and the field list said "always the maker's default". That was wrong: every request asked for thinking to be on and set no effort level. Not every reply shows thinking; [the record of the thinking setting (ZIP)](https://kingy.ai/wp-content/uploads/kingy-tests/kingy-scoreboard-cloud-thinking-394dbe626e87/Kingy-Scoreboard-cloud-thinking.zip) has the count for each model. [Correction](https://kingy.ai/corrections/#local-ai-scoreboard-cloud-thinking-2026-12-26).
+- `reply_length_limit_tokens` is still 32768 for every cloud model. Its note now says that this is the limit our requests set, and that Grok 4.7's replies were not stopped at it: 17 of its 41 replies wrote more, thinking included. [Correction](https://kingy.ai/corrections/#local-ai-scoreboard-reply-limit-2026-12-26).
+
+The same 26 values changed in the `cloud` list of `scoreboard.json`. Rows for home machines and rented cards, `cloud_runs.csv` and `cloud_providers.csv` are unchanged. Seven home and rented rows (Inkling 2 Mini and Ternary Bonsai 2.5 27B) also say `maker default`; this correction does not cover them. The archived December 7 files in `editions/` are unchanged and still say `maker default`. Under "Method and limits", the line about maker settings now says it means the home and rented rows.
+
+## Earlier December 26 update (r4): three more 64 GB Mac mini results, three repeats and a note on Qwen3.8 27B files
 
 This edition adds three setups (81 runs), tested on December 25 and 26, 2026 UTC on the 64 GB Mac mini. Each test ran every job three times, and the Mac mini ran the checks too.
 
@@ -396,7 +405,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - A job score is the share of that job's hidden checks passed, averaged over three runs. 100 means every check passed every time.
 - The score is the average of the nine job scores.
 - Each model gets up to two more tries if its file shows a problem a real user would see (a script error, a crash, a failing public test, no file, a reply cut off at the length limit). In five of the jobs (landing page, Bean Catch, bug fix, long report and video cut), a file cut off partway does not by itself earn another try, for any model. Hidden check results are never shown to the model. The last try counts.
-- The main board uses maker settings. The December 4 pair uses the separate settings above.
+- The main board (home and rented rows) uses maker settings. The December 4 pair uses the separate settings above.
 - Tie rule: two models are tied when their scores are closer than 10.2 points, twice the pooled standard deviation (5.1) of a model's three full-pass scores on the Lucy AI Studio.
 - Jobs that did not change in job set 0.3 (landing page, game, bug fix, long report, video cut) carry over from the same model file's job set 0.2 runs on the same machine. For most files the find-facts job (version 0.5) comes from its own re-run on the same machine.
 - Kingy publishes what each job asks for, but not the checks or the answers. They are not in this dataset either.
@@ -416,8 +425,8 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 ### cloud.csv
 
 - `model / maker / openrouter_id` — cloud model, its maker and the OpenRouter model id used
-- `thinking` — always the maker's default
-- `reply_length_limit_tokens` — 32768 for every cloud model
+- `thinking` — what our requests asked for. `on (requested)` means thinking on, with no effort level set. Not every reply shows thinking: `cloud_thinking.csv` in https://kingy.ai/wp-content/uploads/kingy-tests/kingy-scoreboard-cloud-thinking-394dbe626e87/Kingy-Scoreboard-cloud-thinking.zip has the count for each model. Editions up to v2-js0.3-2026-12-26-r4 said "maker default" here, which was wrong: https://kingy.ai/corrections/#local-ai-scoreboard-cloud-thinking-2026-12-26
+- `reply_length_limit_tokens` — the reply limit our requests set: 32768 for every cloud model. Grok 4.7's replies were not stopped at it (17 of its 41 replies wrote more, thinking included): https://kingy.ai/corrections/#local-ai-scoreboard-reply-limit-2026-12-26
 - `score` — average of the nine job scores, as for the home rows
 - `job_<id>` — job score: share of hidden checks passed, averaged over three runs
 - `cost_all_27_runs_usd` — OpenRouter's own charge for all 27 runs, tool steps included

@@ -8,8 +8,8 @@
  "fields": {
   "cloud.csv": {
    "model / maker / openrouter_id": "cloud model, its maker and the OpenRouter model id used",
-   "thinking": "always the maker's default",
-   "reply_length_limit_tokens": "32768 for every cloud model",
+   "thinking": "what our requests asked for. on (requested) means thinking on, with no effort level set. Not every reply shows thinking: cloud_thinking.csv in https://kingy.ai/wp-content/uploads/kingy-tests/kingy-scoreboard-cloud-thinking-394dbe626e87/Kingy-Scoreboard-cloud-thinking.zip has the count for each model. Editions up to v2-js0.3-2026-12-26-r4 said \"maker default\" here, which was wrong: https://kingy.ai/corrections/#local-ai-scoreboard-cloud-thinking-2026-12-26",
+   "reply_length_limit_tokens": "the reply limit our requests set: 32768 for every cloud model. Grok 4.7's replies were not stopped at it (17 of its 41 replies wrote more, thinking included): https://kingy.ai/corrections/#local-ai-scoreboard-reply-limit-2026-12-26",
    "score": "average of the nine job scores, as for the home rows",
    "job_<id>": "job score: share of hidden checks passed, averaged over three runs",
    "cost_all_27_runs_usd": "OpenRouter's own charge for all 27 runs, tool steps included",
@@ -110,7 +110,7 @@
    "answered_requests_in_run_files": "requests Kingy's saved run files show as answered (Mistral Large 4 has 63 in the log and 61 saved; the other 2 were not traced)"
   }
  },
- "edition": "v2-js0.3-2026-12-26-r4",
+ "edition": "v2-js0.3-2026-12-27-r1",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",
