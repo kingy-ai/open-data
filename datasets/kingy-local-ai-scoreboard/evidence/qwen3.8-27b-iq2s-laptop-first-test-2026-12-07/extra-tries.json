@@ -1,0 +1,73 @@
+[
+ {
+  "job": "tracker",
+  "run": 2,
+  "finished_utc": "2026-12-07T07:51:50+00:00",
+  "stopped_at_time_limit": false,
+  "reply_seconds": 4911.5,
+  "output_tokens": 29361,
+  "checks_passed": 11,
+  "checks_total": 47
+ },
+ {
+  "job": "motion",
+  "run": 2,
+  "finished_utc": "2026-12-07T07:57:39+00:00",
+  "stopped_at_time_limit": true,
+  "reply_seconds": 0,
+  "output_tokens": 0,
+  "checks_passed": 0,
+  "checks_total": 19,
+  "note": "Sent while the tracker try was still running on a server that answers one request at a time. It waited about 82 minutes and wrote for about 8 before the 90-minute limit, so this stop does not show a slow reply."
+ },
+ {
+  "job": "game",
+  "run": 2,
+  "finished_utc": "2026-12-07T09:22:01+00:00",
+  "stopped_at_time_limit": false,
+  "reply_seconds": 5350.5,
+  "output_tokens": 30579,
+  "checks_passed": 28,
+  "checks_total": 28
+ },
+ {
+  "job": "chart",
+  "run": 1,
+  "finished_utc": "2026-12-07T10:52:01+00:00",
+  "stopped_at_time_limit": true,
+  "reply_seconds": 0,
+  "output_tokens": 0,
+  "checks_passed": 0,
+  "checks_total": 29
+ },
+ {
+  "job": "chart",
+  "run": 2,
+  "finished_utc": "2026-12-07T11:34:35+00:00",
+  "stopped_at_time_limit": false,
+  "reply_seconds": 2553.9,
+  "output_tokens": 18126,
+  "checks_passed": 29,
+  "checks_total": 29
+ },
+ {
+  "job": "motion",
+  "run": 2,
+  "finished_utc": "2026-12-07T12:28:10+00:00",
+  "stopped_at_time_limit": false,
+  "reply_seconds": 3209.8,
+  "output_tokens": 21160,
+  "checks_passed": 16,
+  "checks_total": 19
+ },
+ {
+  "job": "motion",
+  "run": 3,
+  "finished_utc": "2026-12-07T13:58:10+00:00",
+  "stopped_at_time_limit": true,
+  "reply_seconds": 0,
+  "output_tokens": 0,
+  "checks_passed": 0,
+  "checks_total": 19
+ }
+]

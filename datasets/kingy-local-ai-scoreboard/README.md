@@ -1,8 +1,62 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-27-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-27-r2` · CC BY 4.0
 
-## December 27 update (r1): cloud thinking column corrected
+## December 27 update (r2): animated title marking corrected, and a new laptop result
+
+Our animated title checks read the text a page asks the browser to draw, not the picture it makes. So a page could earn marks for a title, subtitle or countdown that nobody could see, such as black text on a black background. The checks now also look at the picture, every half second: the title from second 2 to second 8, the subtitle from 4 to 9 and the countdown from 2 to 8 (the countdown at two more moments as well, just before second 4 and at second 6.25, where the earlier checks already read it; no result depends on those two). A text counts as seen at one of those moments when at least a tenth of its letter area shows in the picture and its type is at least 22 pixels tall. A title, subtitle or countdown that can be seen at fewer than half of the moments where the page draws it earns none of its marks. One that cannot be seen at two half-second checks in a row loses the mark for being shown. That covers the eight checks on the title, subtitle and countdown; the other eleven checks are unchanged.
+
+We drew the saved animated title answers behind this download's job set 0.3 results again on a MacBook Pro (Chrome 159), with no new model calls: 357 of them, which is all 354 animated title runs that were already in `runs.csv` and `cloud_runs.csv` (not the three in the new laptop row below) except six that have no saved page and already had 0 marks, plus the nine repeat runs. For 80 of the 357 (71 published runs and the nine repeat runs) the page file itself was not kept, so we rebuilt the page from the model's saved reply; on all 71 of those published runs the checks as they were before this correction gave the same 19 results on the rebuilt page as the test machine had recorded. Six of the nine repeat runs matched in the same way; the other three differed on checks of darkness, movement or drawing speed, never on a text check. One of those three is the repeat run that lost five marks (below): the test machine's own record of it shows a black picture that never changed. The 84 animated title runs in `job-set-0.2/`, marked out of 16 by the earlier marker, were not drawn again. Eighteen home or rented runs lost 90 marks between them, and no run gained any. No cloud run changed. A mark was removed only under the two rules above. At the moments that counted against a text, nothing of it showed, or at most about 1% of it showed, or it was drawn in type about 10 pixels tall. In three of the runs that text could be seen at other judged moments: one countdown was missing at the first three checks (seconds 2 to 3), one countdown was missing for about the first half of the seconds judged, and one subtitle showed only at its last two checks. Every other animated title mark stays as the test machine first recorded it. Fifteen nine-job scores change, by 0.2 to 2.7 points:
+
+| Model | Machine | Score before | Score after | Animated title before | Animated title after | Marks removed |
+|---|---|---:|---:|---:|---:|---:|
+| Qwen3 4B | Rented RTX 5080 | 52.5 | 49.8 | 80.7 | 56.1 | 14 |
+| Qwen3 8B | Lucy AI Studio | 71.8 | 69.4 | 84.2 | 63.2 | 12 |
+| gpt-oss-20b | Mac mini (32 GB) | 95.2 | 93.6 | 93.0 | 78.9 | 8 |
+| Flint v1.1 40B A2.5B | Mac mini (64 GB) | 91.3 | 89.7 | 96.5 | 82.5 | 8 |
+| Qwen3 4B | Mac mini (24 GB) | 58.0 | 56.5 | 77.2 | 63.2 | 8 |
+| Qwen3 4B | Office PC | 30.7 | 29.2 | 52.6 | 38.6 | 8 |
+| Nemotron 3.5 Bolt E4B (December 4 file) | Mac mini (64 GB) | 79.3 | 77.9 | 80.7 | 68.4 | 7 |
+| LFM2.5 24B A2B | Mac mini (64 GB) | 65.9 | 64.6 | 93.0 | 80.7 | 7 |
+| Qwen3 8B | Mac mini (24 GB) | 67.4 | 66.1 | 84.2 | 71.9 | 7 |
+| Qwen3 8B | Gaming laptop | 62.8 | 62.0 | 82.5 | 75.4 | 4 |
+| LFM2.5 24B A2B | Lucy AI Studio | 76.0 | 75.6 | 94.7 | 91.2 | 2 |
+| Gemma 4 31B | Mac mini (64 GB) | 97.6 | 97.2 | 94.7 | 91.2 | 2 |
+| Nemotron 3.5 Bolt E4B | Lucy AI Studio | 72.7 | 72.5 | 84.2 | 82.5 | 1 |
+| Nemotron 3.5 Bolt E4B | Rented RTX 4070 Ti | 74.2 | 74.0 | 78.9 | 77.2 | 1 |
+| Qwen3 4B | Gaming laptop | 56.2 | 56.0 | 75.4 | 73.7 | 1 |
+
+The tie rule is unchanged, but it is calculated from every Lucy file, so the tie line moves from 10.16 to 10.01 points, shown as 10.0 (it was 10.2); the pooled standard deviation is now 5.0 points. No Lucy file changed group, and no file changed place among the files on its own machine. Thirteen files were tested on three or more machines. Comparing each with the same file on the Lucy gives 54 machine-and-file pairs before the new laptop row below: 49 are inside the tie line, the same count as before, but LFM2.5 24B A2B on the Mac mini (24 GB) moved inside it and LFM2.5 24B A2B on the Mac mini (64 GB) moved outside it.
+
+Between two files on the same machine, six pairs changed sides of the tie line, because the line is smaller or a score moved. Now inside it: gpt-oss-20b and Qwen3.8 27B (2-bit) on the Mac mini (32 GB) (11.51 points apart before, 9.95 now). Now outside it: Ternary Bonsai 2.5 27B and Qwen3.8 27B (2-bit) on the Lucy AI Studio (10.09 points apart before, 10.09 now); Gemma 4 26B A4B and gpt-oss-120b on the Lucy AI Studio (10.05 points apart before, 10.05 now); LFM2.5 24B A2B and Qwen3.6 35B A3B on the Lucy AI Studio (9.74 points apart before, 10.13 now); gpt-oss-20b and Qwen3.8 27B (2-bit) on the Mac mini (24 GB) (10.06 points apart before, 10.06 now); gpt-oss-20b and Qwen4 35B A3B (4-bit, IQ4_XS) on the rented RTX 4090 (10.04 points apart before, 10.04 now). None of these changed a Lucy group. Pairs across two machines other than against the same file on the Lucy, pairs of cloud models, and pairs of a cloud model with a home file are not listed here.
+
+`jobs.csv` has the recalculated gap and swing for the animated title (36.8 and 10.8; they were 36.8 and 9.8).
+
+The page's Kingy Verified rule gives a verdict per job (Verified: all three runs passed at least 90% of the checks; With limits: at least two of three passed 70%; Not yet: anything less). Applied to each file, four verdicts on the animated title change: LFM2.5 24B A2B on the Lucy AI Studio from Verified to With limits; Qwen3 8B on the Lucy AI Studio, Qwen3 4B on the Mac mini (24 GB) and Qwen3 4B on the rented RTX 5080 from With limits to Not yet. No cell of the page's Kingy Verified table changes, because each cell is the best verdict any file reached on that machine, and its "One model for everything" row stays the same.
+
+The three repeat tests of Qwen3.8 27B (2-bit) in `evidence/` are not rows in `scores.csv`. Their nine animated title pages were drawn again too, and one run in the Mac mini (16 GB) repeat lost five marks, for a title, subtitle and countdown that could not be seen, so that repeat's score is 78.5, not 79.5 (the published score there is 78.4). The other repeats did not change. Each repeat's `setup.json` has its score, and the table in the earlier note below shows the scores as first marked.
+
+The cut-offs are our own judgement. A text counts as seen when at least a tenth of its letter area shows. At the judged moments no text on any of the pages shows between 1.3% and 13% of its letter area, so any cut-off from 2% to 12% removes the same marks. Text that is partly off the picture or partly covered, but still shows at least a tenth, keeps its mark for being shown: where a text sits is still judged by the placement checks, and the way they judge it is unchanged. With a cut-off of half the letter area in place of a tenth, ten more runs would each lose one mark: five where 13% to 29% of the subtitle is on the picture, and five where the top of the countdown is off the picture, so that for one second only 43% to 48% of the number 7 shows. In all ten the test machine had already taken away the placement mark. Text that cannot be seen at one check only keeps its marks: it takes two half-second checks in a row, so text hidden for just under a second can keep them. The countdown is judged by the picture from second 2 to second 8 only, because the brief lets it fade with everything else at the very start and end. Without those two allowances (every moment checked, and the countdown from second 1 to second 9), eight more published runs and one more repeat run would each lose one mark. Any smallest type size from 11 to 40 pixels gives the same result as 22. One comparison depends on these choices. LFM2.5 24B A2B on the 24 GB Mac mini is inside the tie line of the same file on the Lucy by 0.02 points. With some of the stricter choices we tried (a letter-area cut-off of 45%, half, 60% or 75%, or both allowances removed), the tie line would be a little smaller and that pair would be just outside it. We tried no cut-off above 75%. Under every choice we tried, the Lucy's groups, the order on each machine, every other comparison of a file with the same file on the Lucy and every other pair of files on one machine come out as they do in this edition. Pairs of different files on different machines were not compared. The checks measure whether the text shows, not whether it is easy to read: faint text, text drawn over other text, text that is mostly covered and text in colours close to the background can still earn marks. Text is looked at every half second, so something that hides it between two of those moments is not seen by the checks. Each page that lost a mark was marked twice on the same MacBook Pro with the same corrected checks, and the two markings had to agree.
+
+The December 4 laptop pair keeps its own label and rules; its six animated title pages were drawn again too and none of them lost a mark. Notes on earlier editions below show scores, tie lines and gaps as they were first published. The table above lists every score this correction changed.
+
+In `runs.csv` the changed runs have a lower `checks_passed` and `run_score`; in `evidence/`, `counted_passed` is lower and `raw_passed` keeps the first count. Rows marked under the main rules now carry grading edition `2026-12-27` (it was `2026-12-23`): home, rented and cloud rows, although no cloud score changed. The checks and the models' answers are not in this dataset.
+
+### New result: Qwen3.8 27B (2-bit) on the gaming laptop
+
+This edition also adds one setup (27 runs), tested from December 25 to 27, 2026 UTC. The laptop marked its own runs. Its three animated title pages were marked again under the corrected checks and lost no marks.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine |
+|---|---|---:|---:|---:|---:|---:|---|
+| Qwen3.8 27B (2-bit) | Gaming laptop | 86.6 | 96.8 | 6.9 | 84 min | 17 of 57 | llama.cpp build 11538 |
+
+- The gap from the Lucy is 10.17 points before rounding, just outside the 10.01-point tie line. In the December repeat (see the r4 note below) the Lucy itself scored 84.9 with this file, so part of the gap may be the file's own swing.
+- With this row there are 55 machine-and-file pairs: 49 are inside the tie line and six are outside it. The tie line and the Lucy groups come from the Lucy rows only, so this row does not change them.
+- The Bean Catch game (4, 27 and 4 of 28 checks) and the video cut (14, 0 and 15 of 15) cost it the most marks.
+- No reply hit our 90-minute limit, but the longest took 89 minutes.
+- This was the laptop's second full test of this file. The first, from December 5 to 7, 2026 UTC, scored 64.9: in 8 of its 27 runs one reply took more than 90 minutes, and the run stopped there. It used llama.cpp b12199 (from the launch script), and the Lucy marked it. We ran the test again on build 11538, the build the other machines used for this file, and that second test is the row here. A reply that fills the 32,768-token limit takes this laptop close to 90 minutes (the 17 in the second test took 84 to 89), so a small slowdown is enough to hit the limit. That is the likely reason the first test lost so many runs; we have not proved it. On December 7 we ran six of the first test's runs again, one of them twice. Of those seven tries, two passed every check and three hit the limit, one of them because it had waited about 82 minutes behind another run. Two more attempts in the first test failed on December 6 because the connection dropped; we set them aside and ran them again. The first test and the seven tries count towards no score; the seven tries are shown as first marked. Their check counts and timings are in `evidence/qwen3.8-27b-iq2s-laptop-first-test-2026-12-07/`.
+
+## Earlier December 27 update (r1): cloud thinking column corrected
 
 This edition changes no score, cost, run or timing. It corrects one column of `cloud.csv` and adds a note to another.
 
@@ -290,7 +344,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 92 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,330 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 93 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,357 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -298,7 +352,7 @@ On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed b
 
 The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
-Kingy measured these results from November 14 to December 26, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 27, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
 ## December 22 run times
 
@@ -340,8 +394,8 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-23 | Lucy, four rented cards, four Mac minis, eleven gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 90 | 2,430 |
-| 2026-12-23 | Cloud models | 26 | 702 |
+| 2026-12-27 | Lucy, four rented cards, four Mac minis, twelve gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 91 | 2,457 |
+| 2026-12-27 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
 Keep the December 4 pair separate. Both used the original 17 landing page and 18 file search checks, a 32,768-token context, 4,096 tokens per reply and thinking off. The 85.0 and 60.4 scores describe this head-to-head. It has its own elapsed time measure.
@@ -372,12 +426,12 @@ Cephalon sent us the Lucy AI Studio for free and paid for an earlier video on th
 | Qwen3.8 27B (5-bit) | 86.2 | Group 2 | UD-Q5_K_M (5-bit), 19.8 GB | 27.8 h | 10.3 | llama.cpp build 11538 |
 | Qwen3.6 35B A3B | 85.7 | Group 2 | Q4_K_M (4-bit, Ollama file), 21.7 GB | 1.4 h | 62.0 | llama.cpp build 11538 |
 | Qwen3.8 27B (6-bit) | 83.5 | Group 2 | UD-Q6_K (6-bit), 22.0 GB | 29.7 h | 9.4 | llama.cpp build 11538 |
-| LFM2.5 24B A2B | 76.0 | Group 3 | Q4_K_M (4-bit), 14.5 GB | 1.4 h | 96.7 | llama.cpp build 11538 |
-| Nemotron 3.5 Bolt E4B | 72.7 | Group 3 | Q4_K_M (4-bit), 6.2 GB | 1.1 h | 51.3 | llama.cpp build 11538 |
-| Qwen3 8B | 71.8 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
+| LFM2.5 24B A2B | 75.6 | Group 3 | Q4_K_M (4-bit), 14.5 GB | 1.4 h | 96.7 | llama.cpp build 11538 |
+| Nemotron 3.5 Bolt E4B | 72.5 | Group 3 | Q4_K_M (4-bit), 6.2 GB | 1.1 h | 51.3 | llama.cpp build 11538 |
+| Qwen3 8B | 69.4 | Group 3 | Q4_K_M (4-bit), 5.0 GB | 2.4 h | 35.8 | llama.cpp build 11538 |
 | Qwen3 4B | 51.9 | Group 4 | Q4_K_M (4-bit), 2.5 GB | 1.8 h | 52.9 | llama.cpp build 11538 |
 
-The top thirteen are tied. The tie line is 10.2 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
+The top thirteen are tied. The tie line is 10.0 points, twice the pooled standard deviation of the three full passes on Lucy. Three runs per job give a limited estimate of variation. Small gaps can change on a repeat.
 
 ## How to reproduce the scores
 
@@ -389,7 +443,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 92 local and rented configurations and 2,484 runs |
+| scores.csv and runs.csv | 93 local and rented configurations and 2,511 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | cloud_providers.csv | Which companies answered the cloud requests, one row per model and company |
 | jobs.csv | Nine job descriptions and both sets of check counts |
@@ -397,7 +451,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26 and the three Qwen3.8 27B repeats |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26, the three Qwen3.8 27B repeats and the gaming laptop's two Qwen3.8 27B tests |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
@@ -406,7 +460,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - The score is the average of the nine job scores.
 - Each model gets up to two more tries if its file shows a problem a real user would see (a script error, a crash, a failing public test, no file, a reply cut off at the length limit). In five of the jobs (landing page, Bean Catch, bug fix, long report and video cut), a file cut off partway does not by itself earn another try, for any model. Hidden check results are never shown to the model. The last try counts.
 - The main board (home and rented rows) uses maker settings. The December 4 pair uses the separate settings above.
-- Tie rule: two models are tied when their scores are closer than 10.2 points, twice the pooled standard deviation (5.1) of a model's three full-pass scores on the Lucy AI Studio.
+- Tie rule: two models are tied when their scores are closer than 10.0 points, twice the pooled standard deviation (5.0) of a model's three full-pass scores on the Lucy AI Studio.
 - Jobs that did not change in job set 0.3 (landing page, game, bug fix, long report, video cut) carry over from the same model file's job set 0.2 runs on the same machine. For most files the find-facts job (version 0.5) comes from its own re-run on the same machine.
 - Kingy publishes what each job asks for, but not the checks or the answers. They are not in this dataset either.
 

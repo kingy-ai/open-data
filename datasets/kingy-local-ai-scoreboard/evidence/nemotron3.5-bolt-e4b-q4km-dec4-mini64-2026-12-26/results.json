@@ -326,7 +326,7 @@
   "rounds": 1,
   "raw_passed": 16,
   "raw_total": 19,
-  "counted_passed": 16,
+  "counted_passed": 15,
   "counted_total": 19
  },
  {
@@ -356,7 +356,7 @@
   "rounds": 1,
   "raw_passed": 16,
   "raw_total": 19,
-  "counted_passed": 16,
+  "counted_passed": 10,
   "counted_total": 19
  },
  {
