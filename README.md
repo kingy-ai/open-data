@@ -11,7 +11,7 @@ Current release: **2026-12** (data as of 2026-12-02). Files on the main branch c
 |---|---|---|
 | [Kingy AI Price Index](datasets/kingy-ai-price-index/README.md) | 36 editions through 2026-12, 666 rows. 663 verified entries have a source and checksum, 586 also have an archive link. 2 prices are absent and 1 tier assignment is withheld. | [https://kingy.ai/ai-price-index/](https://kingy.ai/ai-price-index/) |
 | [Kingy AI Launch Tracker](datasets/kingy-ai-launch-tracker/README.md) | 397 records. 272 have a launch date in 2026. The chart uses publication dates for 3 more, bringing its total to 275. Launch dates and company names can be missing. | [https://kingy.ai/ai-launches/](https://kingy.ai/ai-launches/) |
-| [Kingy AI Shutdowns and Deadlines](datasets/kingy-ai-shutdowns-and-deadlines/README.md) | 25 retained shutdown facts plus 488 lifecycle notices (457 dated, 31 undated), with separate direct/cloud routes, source evidence and review holds. | [https://kingy.ai/tools/ai-deadlines/](https://kingy.ai/tools/ai-deadlines/) |
+| [Kingy AI Shutdowns and Deadlines](datasets/kingy-ai-shutdowns-and-deadlines/README.md) | 25 retained shutdown facts plus 489 lifecycle notices (449 dated, 40 undated), with separate direct/cloud routes, source evidence and review holds. | [https://kingy.ai/tools/ai-deadlines/](https://kingy.ai/tools/ai-deadlines/) |
 | [Kingy Local AI Scoreboard](datasets/kingy-local-ai-scoreboard/README.md) | Job set 0.3 as of 2026-12-27. 93 local or rented setups (2,511 runs) and 26 cloud models (702 runs). Grade the December 4, 2026 laptop pair separately. Includes the December 7 archive and job set 0.2. | [https://kingy.ai/local-ai-scoreboard/](https://kingy.ai/local-ai-scoreboard/) |
 | [Kingy AI Robotics Benchmark Tracker](datasets/kingy-robotics-benchmarks/README.md) | Can general AI models run robots? Hand-checked RoboDojo (simulation), RoboArena (real robots, head-to-head) and RoboTwin 2.0 (robot-trained policies) results, each marked official, unranked, provisional, maker-run or paper-only, with the source and the text it was read from. | [https://kingy.ai/robotics-benchmarks/](https://kingy.ai/robotics-benchmarks/) |
 | [Kingy AI GPU Rental Price Tracker](datasets/kingy-gpu-rental-prices/README.md) | Hourly GPU rental offers with provider, price type, region and observation time. For live capacity or a binding quote, check with the provider. | [https://kingy.ai/gpu-prices/](https://kingy.ai/gpu-prices/) |
@@ -50,4 +50,4 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## Lifecycle correction — 2026-11-05
 
-The current lifecycle files track 488 notices. Reproduce and validate them with the scripts in `scripts/`; their own fetch/review timestamps remain intact. Other dataset snapshots retain their original dates.
+The current lifecycle files track 489 notices. Reproduce and validate them with the scripts in `scripts/`; their own fetch/review timestamps remain intact. Other dataset snapshots retain their original dates.
