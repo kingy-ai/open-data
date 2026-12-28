@@ -1,7 +1,7 @@
 {
   "title": "Kingy Open AI Data",
   "upload_type": "dataset",
-  "description": "Open datasets from Kingy AI about the AI industry: the Kingy AI Price Index (monthly list prices of frontier, mid-range and small models and consumer plans since January 2024), the Kingy AI Launch Tracker (dated launches with sources and evidence labels) and Kingy AI Shutdowns and Deadlines. Refreshed monthly. Canonical page: https://kingy.ai/data/",
+  "description": "Kingy AI publishes six datasets on AI prices, launches, shutdowns and deadlines, model tests, GPU rental prices and robotics. Monthly releases are fixed. Main-branch files can change between releases. CC BY 4.0 applies except where a record specifies other terms. AWS-derived summaries marked CC BY-SA 4.0 carry ShareAlike terms. Details and attribution at https://kingy.ai/data/",
   "creators": [
     {
       "name": "Kingy AI"

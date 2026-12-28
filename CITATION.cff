@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this data, please cite it as below and link the canonical tracker on kingy.ai."
+message: "Cite the dataset and link its Kingy tracker. Check each record for additional terms. AWS-derived summaries marked CC BY-SA 4.0 carry ShareAlike terms."
 title: "Kingy Open AI Data"
 type: dataset
 version: "2026-12"
