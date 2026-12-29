@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:45:41.701Z",
+  "generated_at": "2026-12-29T18:06:47+00:00",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/data/",
   "sections": {
@@ -105,8 +105,8 @@
       "tracker": "https://kingy.ai/ai-launches/",
       "figures": {
         "records": {
-          "value": 397,
-          "as_of": "2026-12-22",
+          "value": 402,
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Launch records on the tracker.",
           "unit": "records"
@@ -159,39 +159,39 @@
             },
             {
               "month": "2026-12",
-              "launches": 2
+              "launches": 7
             }
           ],
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per month by launch_date (falling back to the record's publish date).",
           "unit": "records per month"
         },
         "last_30_days": {
-          "value": 2,
-          "as_of": "2026-12-22",
+          "value": 7,
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
-          "how": "Records with a launch_date in the last 30 days.",
+          "how": "Records in the last 30 days by launch date, using publication dates when the day is missing.",
           "unit": "records"
         },
         "by_type": {
           "value": {
-            "Major Update": 119,
-            "New Product": 92,
-            "Model Release": 87,
-            "Open-Source Release": 31,
+            "Major Update": 123,
+            "New Product": 94,
+            "Model Release": 92,
+            "Open-Source Release": 29,
             "Funding": 9
           },
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Records per launch type (a record can carry several).",
           "unit": "records"
         },
         "top_companies": {
           "value": {
-            "OpenAI": 72,
-            "Google": 31,
-            "Anthropic": 31,
+            "OpenAI": 73,
+            "Anthropic": 33,
+            "Google": 32,
             "GitHub": 31,
             "Microsoft": 12,
             "Mistral AI": 11,
@@ -200,23 +200,23 @@
             "Amazon Web Services": 8,
             "Meta": 8
           },
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Companies with the most tracked records.",
           "unit": "records"
         },
         "open_weight_share": {
-          "value": 17.1,
-          "as_of": "2026-12-22",
+          "value": 14.7,
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
           "how": "Share of records whose open_source_or_open_weight field says yes.",
           "unit": "%"
         },
         "days_since_last_launch": {
-          "value": 11,
-          "as_of": "2026-12-22",
+          "value": 7,
+          "as_of": "2026-12-29",
           "source_url": "https://kingy.ai/ai-launches/",
-          "how": "Days since the most recent launch_date (2026-12-11).",
+          "how": "Days since the most recent launch_date (2026-12-22).",
           "unit": "days"
         }
       }

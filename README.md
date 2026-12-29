@@ -10,7 +10,7 @@ Current release: **2026-12** (data as of 2026-12-02). Files on the main branch c
 | Dataset | What it holds | Canonical tracker |
 |---|---|---|
 | [Kingy AI Price Index](datasets/kingy-ai-price-index/README.md) | 36 editions through 2026-12, 666 rows. 663 verified entries have a source and checksum, 586 also have an archive link. 2 prices are absent and 1 tier assignment is withheld. | [https://kingy.ai/ai-price-index/](https://kingy.ai/ai-price-index/) |
-| [Kingy AI Launch Tracker](datasets/kingy-ai-launch-tracker/README.md) | 397 records. 272 have a launch date in 2026. The chart uses publication dates for 3 more, bringing its total to 275. Launch dates and company names can be missing. | [https://kingy.ai/ai-launches/](https://kingy.ai/ai-launches/) |
+| [Kingy AI Launch Tracker](datasets/kingy-ai-launch-tracker/README.md) | 402 records. 277 have a launch date in 2026. The chart uses publication dates for 3 more, bringing its total to 280. Launch dates and company names can be missing. | [https://kingy.ai/ai-launches/](https://kingy.ai/ai-launches/) |
 | [Kingy AI Shutdowns and Deadlines](datasets/kingy-ai-shutdowns-and-deadlines/README.md) | 25 retained shutdown facts plus 493 lifecycle notices (451 dated, 42 undated), with separate direct/cloud routes, source evidence and review holds. | [https://kingy.ai/tools/ai-deadlines/](https://kingy.ai/tools/ai-deadlines/) |
 | [Kingy Local AI Scoreboard](datasets/kingy-local-ai-scoreboard/README.md) | Job set 0.3 as of 2026-12-29. 94 local or rented setups (2,538 runs) and 26 cloud models (702 runs). Grade the December 4, 2026 laptop pair separately. Includes the December 7 archive and job set 0.2. | [https://kingy.ai/local-ai-scoreboard/](https://kingy.ai/local-ai-scoreboard/) |
 | [Kingy AI Robotics Benchmark Tracker](datasets/kingy-robotics-benchmarks/README.md) | Can general AI models run robots? Hand-checked RoboDojo (simulation), RoboArena (real robots, head-to-head) and RoboTwin 2.0 (robot-trained policies) results, each marked official, unranked, provisional, maker-run or paper-only, with the source and the text it was read from. | [https://kingy.ai/robotics-benchmarks/](https://kingy.ai/robotics-benchmarks/) |
@@ -18,7 +18,7 @@ Current release: **2026-12** (data as of 2026-12-02). Files on the main branch c
 
 `datasets/stats.json` holds **AI by the Numbers**: 33 figures computed from these files, each with its value, as-of date, source URL and a one-line "how computed".
 
-**Interim update, December 22, 2026.** Main includes new launch records, GPU observations and Facts counts. See each figure’s own date. The [December 2 release](https://github.com/kingy-ai/open-data/tree/v2026-12) retains the original 395 launches and 399 deadlines.
+**Interim update, December 29, 2026.** The update adds launch records and GPU observations. Facts counts are from December 22. See each figure’s own date. The [December 2 release](https://github.com/kingy-ai/open-data/tree/v2026-12) retains the original 395 launches and 399 deadlines.
 
 ## Files
 

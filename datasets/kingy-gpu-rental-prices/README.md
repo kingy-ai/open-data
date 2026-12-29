@@ -6,7 +6,7 @@ Licence: **CC BY 4.0**.
 
 Cite as: "Kingy AI GPU Rental Price Tracker, https://kingy.ai/gpu-prices/" with a link.
 
-**Updated daily.** Every source is checked once a day and the files here are replaced with that day's check;
+**Target schedule: daily.** There are no snapshots for December 23–28, 2026. The next check was December 29.
 `observations.csv` keeps the full history since 2026-11-28.
 
 ## What it measures
