@@ -1,8 +1,27 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-27-r2` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-29-r1` · CC BY 4.0
 
-## December 27 update (r2): animated title marking corrected, and a new laptop result
+## December 29 update (r1): Unsloth's December 28 Qwen4 2-bit file on the 24 GB Mac mini
+
+This edition adds one setup (27 runs), tested on December 29, 2026 UTC on the 24 GB Mac mini: the version of Unsloth's Qwen4 35B A3B UD-IQ2_XXS file that Unsloth put up on December 28, 2026. It has the same file name as the version behind our two earlier IQ2_XXS rows, but a different fingerprint. The earlier rows stay as they were. No earlier score, group or timing changed.
+
+| File on the 24 GB Mac mini | First part, SHA-256 (first 12) | Score | Tokens a second | Average wait per job | Replies cut off | Output tokens, 27 runs |
+|---|---|---:|---:|---:|---:|---:|
+| December 7 version (tested December 25) | a3279790ac5e | 96.5 | 47.9 | 5.9 min | 3 of 43 | 452,293 |
+| December 28 version (tested December 29) | ec9685f94d5e | 91.6 | 46.1 | 9.4 min | 12 of 53 | 695,420 |
+
+- The two scores are inside the 10.0-point tie line, so we call them tied. This is one test of each file on one machine.
+- Both tests used llama.cpp release b13633, the same options, sampling settings, jobs and checks. The second part of the file is the same in both versions.
+- The new version wrote 54% more output tokens, thinking included, and its writing time was 60% longer.
+- Two runs cost it the most: one video cut (0 of 15 checks: all three of its tries hit the 32,768-token limit with no answer) and one Bean Catch game (4 of 28: the reply hit the limit part-way through the file). It scored higher than the earlier version on the spreadsheet chart (97.7 against 89.7) and the animated title (96.5 against 87.7).
+- At least 28% of the Mac's memory stayed free. The Mac mini marked its own runs, and the three animated title pages were marked again under the corrected checks and lost no marks.
+- We have not run this version on the Lucy, so the row has no Lucy comparison and is not one of the 55 machine-and-file pairs. The tie line and groups come from the Lucy rows only, so they do not change.
+- The new row's model_id is `qwen4-35b-a3b-ud-iq2xxs-dec28`. The published file is at Hugging Face revision `b068eeccbecff93347583944ec4d42bca763b8ce`.
+
+One folder in `evidence/` has the count of checks passed and the timing for all 27 runs, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, it leaves out the checks and the model's answers.
+
+## Earlier December 27 update (r2): animated title marking corrected, and a new laptop result
 
 Our animated title checks read the text a page asks the browser to draw, not the picture it makes. So a page could earn marks for a title, subtitle or countdown that nobody could see, such as black text on a black background. The checks now also look at the picture, every half second: the title from second 2 to second 8, the subtitle from 4 to 9 and the countdown from 2 to 8 (the countdown at two more moments as well, just before second 4 and at second 6.25, where the earlier checks already read it; no result depends on those two). A text counts as seen at one of those moments when at least a tenth of its letter area shows in the picture and its type is at least 22 pixels tall. A title, subtitle or countdown that can be seen at fewer than half of the moments where the page draws it earns none of its marks. One that cannot be seen at two half-second checks in a row loses the mark for being shown. That covers the eight checks on the title, subtitle and countdown; the other eleven checks are unchanged.
 
@@ -344,7 +363,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 93 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,357 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 94 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,384 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -352,7 +371,7 @@ On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed b
 
 The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
-Kingy measured these results from November 14 to December 27, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 29, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
 ## December 22 run times
 
@@ -394,7 +413,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-27 | Lucy, four rented cards, four Mac minis, twelve gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 91 | 2,457 |
+| 2026-12-27 | Lucy, four rented cards, four Mac minis, twelve gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 92 | 2,484 |
 | 2026-12-27 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -443,7 +462,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 93 local and rented configurations and 2,511 runs |
+| scores.csv and runs.csv | 94 local and rented configurations and 2,538 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | cloud_providers.csv | Which companies answered the cloud requests, one row per model and company |
 | jobs.csv | Nine job descriptions and both sets of check counts |
@@ -451,7 +470,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26, the three Qwen3.8 27B repeats and the gaming laptop's two Qwen3.8 27B tests |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26, the three Qwen3.8 27B repeats, the gaming laptop's two Qwen3.8 27B tests and the December 28 Qwen4 2-bit file |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits

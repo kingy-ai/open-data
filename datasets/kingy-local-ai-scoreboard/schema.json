@@ -110,13 +110,13 @@
    "answered_requests_in_run_files": "requests Kingy's saved run files show as answered (Mistral Large 4 has 63 in the log and 61 saved; the other 2 were not traced)"
   }
  },
- "edition": "v2-js0.3-2026-12-27-r2",
+ "edition": "v2-js0.3-2026-12-29-r1",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",
   "2026-12-20": "December 11 rules with two additional accepted answer formats for the file search. 54 local or rented and 26 cloud configurations at release, plus the four Glimmer 1.5 setups added December 23 and the five 64 GB Mac mini setups added December 24. Only two Mac mini run scores changed.",
   "2026-12-23": "December 20 rules, with three budget tracker checks corrected: a correct price is no longer refused when the date follows it with no space. 71 local or rented and 26 cloud configurations at release, plus the two Glimmer 1.5 setups on a rented RTX 4090 added December 24, the five home-machine setups added in edition r5 of December 24, Hy4.1 Flash on the Lucy added December 25, the six home-machine setups added in editions r1 and r2 of December 26, two setups (Lucy and office PC) added in edition r3, and three 64 GB Mac mini setups added in edition r4. Eleven run scores changed, across ten local or rented configurations. No cloud score changed.",
-  "2026-12-27": "December 23 rules, with the animated title checks corrected: a title, subtitle or countdown that the checks find can be seen at fewer than half of the moments checked earns none of its marks, and one that cannot be seen at two half-second checks in a row loses the mark for being shown. A text counts as seen when at least a tenth of its letter area shows and its type is at least 22 pixels tall. 91 local or rented and 26 cloud configurations. Eighteen run scores changed, across fifteen local or rented configurations. No cloud score changed."
+  "2026-12-27": "December 23 rules, with the animated title checks corrected: a title, subtitle or countdown that the checks find can be seen at fewer than half of the moments checked earns none of its marks, and one that cannot be seen at two half-second checks in a row loses the mark for being shown. A text counts as seen when at least a tenth of its letter area shows and its type is at least 22 pixels tall. 91 local or rented and 26 cloud configurations at release, plus one 24 GB Mac mini setup added in edition r1 of December 29. Eighteen run scores changed, across fifteen local or rented configurations. No cloud score changed."
  },
  "engine_sources": {
   "server_record": "Saved server configuration or versioned executable path",

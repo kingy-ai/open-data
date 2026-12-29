@@ -1,3 +1,26 @@
+# v2-js0.3-2026-12-29-r1
+
+## December 29 update (r1): Unsloth's December 28 Qwen4 2-bit file on the 24 GB Mac mini
+
+This edition adds one setup (27 runs), tested on December 29, 2026 UTC on the 24 GB Mac mini: the version of Unsloth's Qwen4 35B A3B UD-IQ2_XXS file that Unsloth put up on December 28, 2026. It has the same file name as the version behind our two earlier IQ2_XXS rows, but a different fingerprint. The earlier rows stay as they were. No earlier score, group or timing changed.
+
+| File on the 24 GB Mac mini | First part, SHA-256 (first 12) | Score | Tokens a second | Average wait per job | Replies cut off | Output tokens, 27 runs |
+|---|---|---:|---:|---:|---:|---:|
+| December 7 version (tested December 25) | a3279790ac5e | 96.5 | 47.9 | 5.9 min | 3 of 43 | 452,293 |
+| December 28 version (tested December 29) | ec9685f94d5e | 91.6 | 46.1 | 9.4 min | 12 of 53 | 695,420 |
+
+- The two scores are inside the 10.0-point tie line, so we call them tied. This is one test of each file on one machine.
+- Both tests used llama.cpp release b13633, the same options, sampling settings, jobs and checks. The second part of the file is the same in both versions.
+- The new version wrote 54% more output tokens, thinking included, and its writing time was 60% longer.
+- Two runs cost it the most: one video cut (0 of 15 checks: all three of its tries hit the 32,768-token limit with no answer) and one Bean Catch game (4 of 28: the reply hit the limit part-way through the file). It scored higher than the earlier version on the spreadsheet chart (97.7 against 89.7) and the animated title (96.5 against 87.7).
+- At least 28% of the Mac's memory stayed free. The Mac mini marked its own runs, and the three animated title pages were marked again under the corrected checks and lost no marks.
+- We have not run this version on the Lucy, so the row has no Lucy comparison and is not one of the 55 machine-and-file pairs. The tie line and groups come from the Lucy rows only, so they do not change.
+- The new row's model_id is `qwen4-35b-a3b-ud-iq2xxs-dec28`. The published file is at Hugging Face revision `b068eeccbecff93347583944ec4d42bca763b8ce`.
+
+One folder in `evidence/` has the count of checks passed and the timing for all 27 runs, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, it leaves out the checks and the model's answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-27-r2
 
 ## December 27 update (r2): animated title marking corrected, and a new laptop result
