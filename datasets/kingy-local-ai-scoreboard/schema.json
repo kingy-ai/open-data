@@ -67,7 +67,10 @@
    "context_tokens": "Window per slot in tokens. See attempt-settings.csv for provenance.",
    "context_evidence": "Source coverage for the setup across nine jobs.",
    "server_log": "Attempts matching saved sessions.",
-   "launch_record": "Attempts supported by dated launches."
+   "launch_record": "Attempts supported by dated launches.",
+   "runs_with_cut_off_min": "fewest of the 27 runs that can have had at least one cut-off reply. A run counts even if a later try finished, so this is not a count of failed runs. Compare only setups with the same reply_length_limit_tokens",
+   "runs_with_cut_off_max": "most of the 27 runs that can have had at least one cut-off reply. Equal to the min where the number is exact",
+   "runs_with_cut_off_basis": "reply_log (counted in the saved log of every reply), no_cut_offs (replies_cut_off is 0), one_cut_off (replies_cut_off is 1), worked_out (the totals, plus saved single-run logs for one Lucy setup, allow only one answer) or range (they allow more than one). See the December 29 r2 update"
   },
   "runs.csv": {
    "job_set / model / model_id / machine / machine_id": "as in scores.csv",
@@ -88,7 +91,9 @@
    "reply_limit_tokens": "Limit per reply in tokens.",
    "seed": "Scoring script seed where recorded.",
    "threads": "CPU threads where recorded.",
-   "threads_source": "Evidence for the thread count."
+   "threads_source": "Evidence for the thread count.",
+   "replies_cut_off_min": "fewest replies in this run that can have hit the length limit",
+   "replies_cut_off_max": "most replies in this run that can have hit the length limit. Equal to the min where the count is exact"
   },
   "jobs.csv": {
    "job_set / job_id / job / group": "job id, name and kind (Build, Think, Create)",
@@ -110,7 +115,7 @@
    "answered_requests_in_run_files": "requests Kingy's saved run files show as answered (Mistral Large 4 has 63 in the log and 61 saved; the other 2 were not traced)"
   }
  },
- "edition": "v2-js0.3-2026-12-29-r1",
+ "edition": "v2-js0.3-2026-12-29-r2",
  "grading_editions": {
   "2026-12-11": "Revised landing page and file search checks, 54 local or rented and 26 cloud configurations.",
   "2026-12-04": "Original Qwen4 and MiniCPM5 laptop comparison only. Separate settings and original checks.",

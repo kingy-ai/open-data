@@ -1,3 +1,19 @@
+# v2-js0.3-2026-12-29-r2
+
+## December 29 update (r2): runs with a cut-off reply
+
+This edition adds columns that show how many runs had a reply cut off at the length limit. No score, group, timing or other existing value changed, and there were no new model runs.
+
+- `scores.csv` has `runs_with_cut_off_min`, `runs_with_cut_off_max` and `runs_with_cut_off_basis`. Each setup has 27 runs. A run counts if any reply in it was cut off, even if a later try finished, so this is not a count of failed runs.
+- `runs.csv` has `replies_cut_off_min` and `replies_cut_off_max` for each run. The two are the same for 2,417 of the 2,538 runs.
+- When the min and max are the same, the number is exact. That is true for 83 of the 94 setups.
+- For 50 setups we counted the runs in the saved log of every reply. Another 13 had no cut-off replies, and 9 had exactly one.
+- For the other 22 we did not have the full log to hand, so we worked the number out from the published totals, plus saved logs of single runs for one setup. A cut-off reply uses exactly the length limit in tokens, and a finished reply uses fewer. This held for all 270 cut-off and 2,622 finished replies in the logs we checked. With each run's `output_tokens` and `tries`, and the setup's `replies` and `replies_cut_off`, 10 setups have only one possible answer. One more, Qwen3.8 27B (2-bit) on the Lucy, has 11 to 13 from the totals. Saved logs of 15 of its runs, matched on tokens, tries and time, settle it at 13. The other 11 have a range. The same kind of logs also narrowed three of the per-run counts for Qwen3 4B on the Lucy.
+- We tried the same method on the 50 setups with full logs. It was never wrong. Of the 29 with two or more cut-off replies, it gave the exact number for 12 and a range that included it for 17. The other 21 had one or none, where the answer is automatic.
+- The length limit is not the same for every setup, so compare these numbers only between setups with the same `reply_length_limit_tokens`.
+
+Previous edition
+
 # v2-js0.3-2026-12-29-r1
 
 ## December 29 update (r1): Unsloth's December 28 Qwen4 2-bit file on the 24 GB Mac mini

@@ -1,8 +1,20 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-29-r1` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-29-r2` · CC BY 4.0
 
-## December 29 update (r1): Unsloth's December 28 Qwen4 2-bit file on the 24 GB Mac mini
+## December 29 update (r2): runs with a cut-off reply
+
+This edition adds columns that show how many runs had a reply cut off at the length limit. No score, group, timing or other existing value changed, and there were no new model runs.
+
+- `scores.csv` has `runs_with_cut_off_min`, `runs_with_cut_off_max` and `runs_with_cut_off_basis`. Each setup has 27 runs. A run counts if any reply in it was cut off, even if a later try finished, so this is not a count of failed runs.
+- `runs.csv` has `replies_cut_off_min` and `replies_cut_off_max` for each run. The two are the same for 2,417 of the 2,538 runs.
+- When the min and max are the same, the number is exact. That is true for 83 of the 94 setups.
+- For 50 setups we counted the runs in the saved log of every reply. Another 13 had no cut-off replies, and 9 had exactly one.
+- For the other 22 we did not have the full log to hand, so we worked the number out from the published totals, plus saved logs of single runs for one setup. A cut-off reply uses exactly the length limit in tokens, and a finished reply uses fewer. This held for all 270 cut-off and 2,622 finished replies in the logs we checked. With each run's `output_tokens` and `tries`, and the setup's `replies` and `replies_cut_off`, 10 setups have only one possible answer. One more, Qwen3.8 27B (2-bit) on the Lucy, has 11 to 13 from the totals. Saved logs of 15 of its runs, matched on tokens, tries and time, settle it at 13. The other 11 have a range. The same kind of logs also narrowed three of the per-run counts for Qwen3 4B on the Lucy.
+- We tried the same method on the 50 setups with full logs. It was never wrong. Of the 29 with two or more cut-off replies, it gave the exact number for 12 and a range that included it for 17. The other 21 had one or none, where the answer is automatic.
+- The length limit is not the same for every setup, so compare these numbers only between setups with the same `reply_length_limit_tokens`.
+
+## Earlier December 29 update (r1): Unsloth's December 28 Qwen4 2-bit file on the 24 GB Mac mini
 
 This edition adds one setup (27 runs), tested on December 29, 2026 UTC on the 24 GB Mac mini: the version of Unsloth's Qwen4 35B A3B UD-IQ2_XXS file that Unsloth put up on December 28, 2026. It has the same file name as the version behind our two earlier IQ2_XXS rows, but a different fingerprint. The earlier rows stay as they were. No earlier score, group or timing changed.
 
@@ -560,6 +572,9 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `engine_name` — Software running the model. Independent of the model file distributor.
 - `engine_version` — Exact recorded version, build number, release tag or commit. Read as text.
 - `engine_source` — Evidence for the setup. Historical runs inherit this value from their configuration. See engine_sources.
+- `runs_with_cut_off_min` — fewest of the 27 runs that can have had at least one cut-off reply. A run counts even if a later try finished, so this is not a count of failed runs. Compare only setups with the same reply_length_limit_tokens
+- `runs_with_cut_off_max` — most of the 27 runs that can have had at least one cut-off reply. Equal to the min where the number is exact
+- `runs_with_cut_off_basis` — reply_log (counted in the saved log of every reply), no_cut_offs (replies_cut_off is 0), one_cut_off (replies_cut_off is 1), worked_out (the totals, plus saved single-run logs for one Lucy setup, allow only one answer) or range (they allow more than one). See the December 29 r2 update
 
 ### runs.csv
 
@@ -576,6 +591,8 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - `reply_seconds` — seconds spent waiting for the model's replies in that run, added up over every try and tool step and timed by our test program from sending each request to getting the full reply (includes thinking, reading the prompt and, for models running on a different machine from the test program, the connection; leaves out our marking and requests that failed)
 - `output_tokens` — tokens the model wrote in that run, thinking included, added up over every try and tool step
 - `tries` — 1 to 3: how many times the model wrote its answer. A second or third try follows only a problem a real user would see. Always 1 for the file search (job_id tools), whose tool steps are not counted here
+- `replies_cut_off_min` — fewest replies in this run that can have hit the length limit
+- `replies_cut_off_max` — most replies in this run that can have hit the length limit. Equal to the min where the count is exact
 
 ### jobs.csv
 
