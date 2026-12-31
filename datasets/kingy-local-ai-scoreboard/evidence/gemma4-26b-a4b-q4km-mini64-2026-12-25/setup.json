@@ -1,0 +1,24 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "gemma-4-26B-A4B-it-Q4_K_M.gguf",
+ "model_file_sha256": "e19514d9541344001cb7c8eaf88704b8bf2e5d8f4e9aac12402eed360cffdfc4",
+ "hugging_face_repo": "lmstudio-community/gemma-4-26B-A4B-it-GGUF",
+ "hugging_face_revision": "f6e6747823b2912661935db7e0009287c4838073",
+ "llama_cpp": "build 11538",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-25T18:15:44+00:00",
+ "finished_utc": "2026-12-25T18:52:55+00:00"
+}

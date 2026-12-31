@@ -1349,6 +1349,33 @@ mac-mini-16gb,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,2,server_log,board-0.3
 mac-mini-16gb,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2012 / 3131 / 21227,,,videocut
 mac-mini-16gb,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2012 / 3305 / 4078,,,videocut
 mac-mini-16gb,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2012 / 3217 / 4438,,,videocut
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,2,2,579 / 627,,,landing
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 3975,,,tracker
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,2,2,831 / 7220,,,game
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,3,3,831 / 879 / 927,,,game
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,3,3,1399 / 1478 / 3162,,,chart
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.5,1,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 2657 / 3958 / 4749 / 5553,,,tools
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.5,2,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 2536 / 3653 / 4557 / 4810,,,tools
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.5,3,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,5,5,1067 / 1813 / 3065 / 4717 / 4905,,,tools
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,3,3,866 / 5640 / 5719,,,motion
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,2,2,866 / 5931,,,motion
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
+mac-mini-16gb,qwen3.8-27b-iq2s-nov11,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 5153,,,videocut
 mac-mini-24gb,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-24gb,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-24gb,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
@@ -1646,6 +1673,33 @@ mac-mini-24gb,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,2,server_log,board-0.3
 mac-mini-24gb,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2012 / 2895 / 4097,,,videocut
 mac-mini-24gb,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2012 / 3386 / 4751,,,videocut
 mac-mini-24gb,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,2,server_log,board-0.3,9675ef69cb4b21dc,1,1,2012,,,videocut
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 5498,,,tracker
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.5,1,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 2591 / 3805 / 4478 / 4715 / 5376,,,tools
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.5,2,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 3354 / 3927 / 4745 / 5433 / 5764,,,tools
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.5,3,49152,server_log,32768,,2,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 3027 / 3953 / 4655 / 4861,,,tools
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,1,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,2,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.3,3,49152,server_log,32768,,2,server_log,board-0.3,493393b371b216d6,3,3,866 / 945 / 4195,,,motion
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
+mac-mini-24gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 5663,,,videocut
 mac-mini-32gb,glimmer1.5-30b-meta-q4k,0.2,1,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-32gb,glimmer1.5-30b-meta-q4k,0.2,2,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-32gb,glimmer1.5-30b-meta-q4k,0.2,3,49152,server_log,32768,,2,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
@@ -1862,6 +1916,33 @@ mac-mini-32gb,lfm2.5-24b-a2b-q4km,0.3,3,49152,server_log,16384,,2,server_log,boa
 mac-mini-32gb,lfm2.5-24b-a2b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,1,1,1859,,,videocut
 mac-mini-32gb,lfm2.5-24b-a2b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,1,1,1859,,,videocut
 mac-mini-32gb,lfm2.5-24b-a2b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,3,3,1859 / 1902 / 1945,,,videocut
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,2,server_log,board-0.3,68684e616e2b13ee,0,3,1232 / 12413 / 15463,,,tracker
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,2,server_log,board-0.3,68684e616e2b13ee,0,1,1232,,,tracker
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,2,server_log,board-0.3,68684e616e2b13ee,0,3,1232 / 4826 / 8482,,,tracker
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,b865f67bf7a46dac,0,3,807 / 3669 / 6689,,,game
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,b865f67bf7a46dac,0,2,807 / 3493,,,game
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,b865f67bf7a46dac,0,2,807 / 3595,,,game
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,2,server_log,board-0.3,8b2c5abbb3e8622e,0,1,1399,,,chart
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,2,server_log,board-0.3,8b2c5abbb3e8622e,0,1,1399,,,chart
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,2,server_log,board-0.3,8b2c5abbb3e8622e,0,2,1399 / 3989,,,chart
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.5,1,49152,server_log,16384,,2,server_log,board-0.3,e5fc8d20bca0d36c,0,28,780 / 1588 / 1673 / 1760 / 1844 / 1928 / 2012 / 2099 / 2183 / 2267 / 2353 / 2563 / 2778 / 2917 / 3049 / 3187 / 3263 / 3339 / 3415 / 3492 / 3601 / 3711 / 3824 / 3942 / 4051 / 4203 / 4341 / 4661,,,tools
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.5,2,49152,server_log,16384,,2,server_log,board-0.3,e5fc8d20bca0d36c,0,32,780 / 1588 / 1673 / 1705 / 1788 / 1872 / 2082 / 2297 / 2436 / 2568 / 2706 / 2782 / 2858 / 2934 / 3011 / 3120 / 3230 / 3343 / 3429 / 3567 / 3677 / 3764 / 3902 / 3988 / 4126 / 4212 / 4436 / 4651 / 4790 / 4877 / 5015 / 5277,,,tools
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.5,3,49152,server_log,16384,,2,server_log,board-0.3,e5fc8d20bca0d36c,1,31,780 / 1588 / 1672 / 1756 / 1842 / 1927 / 2014 / 2098 / 2182 / 2266 / 2353 / 2563 / 2595 / 2806 / 2945 / 3077 / 3215 / 3291 / 3367 / 3443 / 3520 / 3629 / 3742 / 3852 / 3961 / 4070 / 4193 / 4331 / 4440 / 4578 / 4896,,,tools
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,2,server_log,board-0.3,493393b371b216d6,0,2,841 / 3029,,,motion
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,2,server_log,board-0.3,493393b371b216d6,0,1,841,,,motion
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,2,server_log,board-0.3,493393b371b216d6,0,1,841,,,motion
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,0,2,2201 / 15421,,,videocut
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
+mac-mini-32gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,2,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
 mac-mini-64gb,glimmer1.5-30b-ista-iq3xxs,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-64gb,glimmer1.5-30b-ista-iq3xxs,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
 mac-mini-64gb,glimmer1.5-30b-ista-iq3xxs,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,649,,,landing
@@ -2213,6 +2294,114 @@ mac-mini-64gb,bonsai2.5-27b-q2_0,0.3,3,49152,server_log,32768,,6,server_log,boar
 mac-mini-64gb,bonsai2.5-27b-q2_0,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 6829,,,videocut
 mac-mini-64gb,bonsai2.5-27b-q2_0,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 2250,,,videocut
 mac-mini-64gb,bonsai2.5-27b-q2_0,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
+mac-mini-64gb,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
+mac-mini-64gb,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
+mac-mini-64gb,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,575,,,landing
+mac-mini-64gb,inkling2-mini-q4km,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,1,1,1259,,,tracker
+mac-mini-64gb,inkling2-mini-q4km,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,1,1,1259,,,tracker
+mac-mini-64gb,inkling2-mini-q4km,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,2,2,1259 / 7243,,,tracker
+mac-mini-64gb,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,838,,,game
+mac-mini-64gb,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,838,,,game
+mac-mini-64gb,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,838,,,game
+mac-mini-64gb,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,1040,,,bugfix
+mac-mini-64gb,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,1040,,,bugfix
+mac-mini-64gb,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,1040,,,bugfix
+mac-mini-64gb,inkling2-mini-q4km,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1334,,,chart
+mac-mini-64gb,inkling2-mini-q4km,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1334,,,chart
+mac-mini-64gb,inkling2-mini-q4km,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,3,3,1334 / 4779 / 8369,,,chart
+mac-mini-64gb,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11001,,,longdoc
+mac-mini-64gb,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11001,,,longdoc
+mac-mini-64gb,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11001,,,longdoc
+mac-mini-64gb,inkling2-mini-q4km,0.5,1,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,8,10,934 / 1590 / 2412 / 3068 / 3573 / 4059 / 4436 / 4683 / 5144 / 5169,,,tools
+mac-mini-64gb,inkling2-mini-q4km,0.5,2,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,6,8,934 / 1590 / 2412 / 2917 / 3664 / 4114 / 4539 / 4579,,,tools
+mac-mini-64gb,inkling2-mini-q4km,0.5,3,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,7,8,934 / 1590 / 2412 / 2917 / 3403 / 3899 / 4487 / 4536,,,tools
+mac-mini-64gb,inkling2-mini-q4km,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,1,1,847,,,motion
+mac-mini-64gb,inkling2-mini-q4km,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,1,1,847,,,motion
+mac-mini-64gb,inkling2-mini-q4km,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,1,1,847,,,motion
+mac-mini-64gb,inkling2-mini-q4km,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,2,2,2195 / 5565,,,videocut
+mac-mini-64gb,inkling2-mini-q4km,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2195 / 4306 / 10148,,,videocut
+mac-mini-64gb,inkling2-mini-q4km,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,2,2,2195 / 2237,,,videocut
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 1411,,,tracker
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 4501,,,tracker
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1399,,,chart
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-iq2s,0.5,1,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 3158 / 4230 / 4565 / 5012,,,tools
+mac-mini-64gb,qwen3.8-27b-iq2s,0.5,2,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 3673 / 4246 / 4646 / 5012,,,tools
+mac-mini-64gb,qwen3.8-27b-iq2s,0.5,3,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,7,7,1067 / 1813 / 2817 / 4000 / 4663 / 4783 / 5040,,,tools
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,2,2,866 / 4514,,,motion
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,1,1,866,,,motion
+mac-mini-64gb,qwen3.8-27b-iq2s,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
+mac-mini-64gb,qwen3.8-27b-iq2s,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,2,2,2202 / 5291,,,videocut
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,0,1,556,,,landing
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,0,2,1232 / 8951,,,tracker
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,0,3,1232 / 17820 / 20824,,,tracker
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,0,1,1232,,,tracker
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,0,1,807,,,game
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,0,1,807,,,game
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,0,1,807,,,game
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,0,1,985,,,bugfix
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,2,1399 / 3834,,,chart
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,1,1399,,,chart
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,1,1399,,,chart
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,0,1,11200,,,longdoc
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.5,1,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,0,30,780 / 1588 / 1672 / 1756 / 1842 / 1927 / 2014 / 2098 / 2182 / 2266 / 2353 / 2440 / 2650 / 2865 / 3004 / 3136 / 3274 / 3350 / 3426 / 3502 / 3579 / 3688 / 3801 / 3911 / 4017 / 4105 / 4214 / 4300 / 4510 / 4826,,,tools
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.5,2,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,0,31,780 / 1588 / 1673 / 1760 / 1844 / 1928 / 2012 / 2099 / 2183 / 2267 / 2353 / 2563 / 2778 / 2917 / 3049 / 3187 / 3263 / 3339 / 3415 / 3492 / 3601 / 3714 / 3824 / 3898 / 4007 / 4107 / 4245 / 4455 / 4670 / 4809 / 4847,,,tools
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.5,3,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,0,31,780 / 1588 / 1672 / 1756 / 1842 / 1927 / 2014 / 2098 / 2182 / 2266 / 2353 / 2563 / 2778 / 2917 / 3049 / 3187 / 3263 / 3339 / 3415 / 3492 / 3601 / 3711 / 3824 / 3942 / 4051 / 4275 / 4490 / 4629 / 4706 / 4824 / 4924,,,tools
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,0,2,841 / 2908,,,motion
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,0,1,841,,,motion
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,0,1,841,,,motion
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
+mac-mini-64gb,gemma4-26b-a4b-q4km,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,0,2,2201 / 5164,,,videocut
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,81e07044c044c0fc,1,1,579,,,landing
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,1,1,1253,,,tracker
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,2,2,1253 / 1332,,,tracker
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1253 / 1332 / 7316,,,tracker
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,831,,,game
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,929,,,bugfix
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,3,3,1399 / 1478 / 1557,,,chart
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1399 / 1478,,,chart
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11354,,,longdoc
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.5,1,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 3578 / 4433 / 4755 / 5192,,,tools
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.5,2,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,6,6,1067 / 1813 / 2788 / 3628 / 3742 / 4216,,,tools
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.5,3,49152,server_log,32768,,6,server_log,board-0.3,e5fc8d20bca0d36c,5,5,1067 / 1813 / 2819 / 4278 / 4821,,,tools
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,1,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,3,3,866 / 945 / 1024,,,motion
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,2,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,2,2,866 / 945,,,motion
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.3,3,49152,server_log,32768,,6,server_log,board-0.3,493393b371b216d6,2,2,866 / 1286,,,motion
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,1,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,2,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,1,1,2202,,,videocut
+mac-mini-64gb,qwen3.8-27b-q3kxl,0.2,3,49152,server_log,32768,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2202 / 2250 / 2298,,,videocut
 gaming-laptop,gpt-oss-20b-mxfp4,0.2,1,49152,server_log,16384,,24,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 gaming-laptop,gpt-oss-20b-mxfp4,0.2,2,49152,server_log,16384,,24,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 gaming-laptop,gpt-oss-20b-mxfp4,0.2,3,49152,server_log,16384,,24,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
@@ -2564,6 +2753,60 @@ office-pc,qwen3-4b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,493
 office-pc,qwen3-4b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
 office-pc,qwen3-4b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
 office-pc,qwen3-4b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,1,1,554,,,landing
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,1,1,554,,,landing
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,81e07044c044c0fc,1,1,554,,,landing
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,1,1,1230,,,tracker
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1230 / 6930 / 12760,,,tracker
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1230 / 6350 / 11096,,,tracker
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,805,,,game
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,3,3,805 / 4003 / 7264,,,game
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,805,,,game
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,983,,,bugfix
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,983,,,bugfix
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,e3c732b54ec4b081,2,2,983 / 1760,,,bugfix
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1397,,,chart
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1397 / 4200,,,chart
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,8b2c5abbb3e8622e,2,2,1397 / 4539,,,chart
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11198,,,longdoc
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11198,,,longdoc
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11198,,,longdoc
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.5,1,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,16,16,778 / 1593 / 1725 / 1834 / 1972 / 2085 / 2161 / 2237 / 2307 / 2384 / 2460 / 2670 / 2885 / 3024 / 3108 / 3405,,,tools
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.5,2,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,17,17,778 / 1593 / 1725 / 1935 / 2150 / 2289 / 2398 / 2536 / 2612 / 2688 / 2764 / 2841 / 2925 / 3038 / 3116 / 3186 / 3503,,,tools
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.5,3,49152,server_log,16384,,6,server_log,board-0.3,e5fc8d20bca0d36c,22,22,778 / 1593 / 1725 / 1809 / 1893 / 1969 / 2055 / 2164 / 2249 / 2336 / 2420 / 2558 / 2634 / 2710 / 2786 / 2996 / 3211 / 3350 / 3420 / 3497 / 3816 / 4115,,,tools
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,1,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,1,1,839,,,motion
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,2,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,1,1,839,,,motion
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.3,3,49152,server_log,16384,,6,server_log,board-0.3,493393b371b216d6,1,1,839,,,motion
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,1,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,1,1,2199,,,videocut
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,2,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,2,2,2199 / 3414,,,videocut
+office-pc,nemotron3.5-bolt-e4b-q4km-dec4,0.2,3,49152,server_log,16384,,6,server_log,board-0.3,9675ef69cb4b21dc,3,3,2199 / 6251 / 9128,,,videocut
+office-pc,qwen3-8b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-8b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-8b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,81e07044c044c0fc,1,1,519,,,landing
+office-pc,qwen3-8b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1194 / 3686 / 6181,,,tracker
+office-pc,qwen3-8b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,3,3,1194 / 3773 / 6351,,,tracker
+office-pc,qwen3-8b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,68684e616e2b13ee,0,0,,,stopped at the 90-minute limit for one reply,tracker
+office-pc,qwen3-8b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,0,0,,,stopped at the 90-minute limit for one reply,game
+office-pc,qwen3-8b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,1,1,774,,,game
+office-pc,qwen3-8b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,b865f67bf7a46dac,0,0,,,stopped at the 90-minute limit for one reply,game
+office-pc,qwen3-8b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,2,2,844 / 1320,,,bugfix
+office-pc,qwen3-8b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,2,2,844 / 1265,,,bugfix
+office-pc,qwen3-8b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,e3c732b54ec4b081,1,1,844,,,bugfix
+office-pc,qwen3-8b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-8b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-8b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,8b2c5abbb3e8622e,0,0,,,stopped at the 90-minute limit for one reply,chart
+office-pc,qwen3-8b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11092,,,longdoc
+office-pc,qwen3-8b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11092,,,longdoc
+office-pc,qwen3-8b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,59b02a3c7b17f493,1,1,11092,,,longdoc
+office-pc,qwen3-8b-q4km,0.5,1,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,16,16,889 / 1595 / 1731 / 1854 / 1943 / 2029 / 2177 / 2390 / 2478 / 2696 / 2775 / 2854 / 2932 / 3049 / 3119 / 3519,,,tools
+office-pc,qwen3-8b-q4km,0.5,2,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,15,15,889 / 1595 / 1681 / 1767 / 1855 / 2068 / 2286 / 2428 / 2564 / 2643 / 2722 / 2801 / 2879 / 2995 / 3330,,,tools
+office-pc,qwen3-8b-q4km,0.5,3,32768,server_log,20000,,6,server_log,board-0.3,e5fc8d20bca0d36c,10,10,889 / 1595 / 1681 / 1767 / 1855 / 1943 / 2032 / 2245 / 2463 / 2801,,,tools
+office-pc,qwen3-8b-q4km,0.3,1,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,0,0,,,stopped at the 90-minute limit for one reply,motion
+office-pc,qwen3-8b-q4km,0.3,2,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,0,0,,,stopped at the 90-minute limit for one reply,motion
+office-pc,qwen3-8b-q4km,0.3,3,32768,server_log,20000,,6,server_log,board-0.3,493393b371b216d6,1,1,813,,,motion
+office-pc,qwen3-8b-q4km,0.2,1,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
+office-pc,qwen3-8b-q4km,0.2,2,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
+office-pc,qwen3-8b-q4km,0.2,3,32768,server_log,20000,,6,server_log,board-0.3,9675ef69cb4b21dc,0,0,,,stopped at the 90-minute limit for one reply,videocut
 macbook-pro,gpt-oss-20b-mxfp4,0.2,1,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 macbook-pro,gpt-oss-20b-mxfp4,0.2,2,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
 macbook-pro,gpt-oss-20b-mxfp4,0.2,3,49152,server_log,16384,,10,server_log,board-0.3,81e07044c044c0fc,1,1,568,,,landing
@@ -2699,3 +2942,30 @@ gaming-laptop,gemma4-31b-unsloth-q4km,0.3,3,49152,server_log,16384,,24,server_lo
 gaming-laptop,gemma4-31b-unsloth-q4km,0.2,1,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
 gaming-laptop,gemma4-31b-unsloth-q4km,0.2,2,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
 gaming-laptop,gemma4-31b-unsloth-q4km,0.2,3,49152,server_log,16384,,24,server_log,board-0.3,9675ef69cb4b21dc,0,1,2201,,,videocut
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,1,49152,server_log,32768,,24,server_log,board-0.3,81e07044c044c0fc,2,2,553 / 5006,,,landing
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,2,49152,server_log,32768,,24,server_log,board-0.3,81e07044c044c0fc,1,1,553,,,landing
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,3,49152,server_log,32768,,24,server_log,board-0.3,81e07044c044c0fc,1,1,553,,,landing
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,1,49152,server_log,32768,,24,server_log,board-0.3,68684e616e2b13ee,1,1,1227,,,tracker
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,2,49152,server_log,32768,,24,server_log,board-0.3,68684e616e2b13ee,2,2,1227 / 2855,,,tracker
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,3,49152,server_log,32768,,24,server_log,board-0.3,68684e616e2b13ee,1,1,1227,,,tracker
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,1,49152,server_log,32768,,24,server_log,board-0.3,b865f67bf7a46dac,1,1,805,,,game
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,2,49152,server_log,32768,,24,server_log,board-0.3,b865f67bf7a46dac,1,1,805,,,game
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,3,49152,server_log,32768,,24,server_log,board-0.3,b865f67bf7a46dac,1,1,805,,,game
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,1,49152,server_log,32768,,24,server_log,board-0.3,e3c732b54ec4b081,1,1,903,,,bugfix
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,2,49152,server_log,32768,,24,server_log,board-0.3,e3c732b54ec4b081,1,1,903,,,bugfix
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,3,49152,server_log,32768,,24,server_log,board-0.3,e3c732b54ec4b081,1,1,903,,,bugfix
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,1,49152,server_log,32768,,24,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1373,,,chart
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,2,49152,server_log,32768,,24,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1373,,,chart
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,3,49152,server_log,32768,,24,server_log,board-0.3,8b2c5abbb3e8622e,1,1,1373,,,chart
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,1,49152,server_log,32768,,24,server_log,board-0.3,59b02a3c7b17f493,1,1,11328,,,longdoc
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,2,49152,server_log,32768,,24,server_log,board-0.3,59b02a3c7b17f493,1,1,11328,,,longdoc
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,3,49152,server_log,32768,,24,server_log,board-0.3,59b02a3c7b17f493,1,1,11328,,,longdoc
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.5,1,49152,server_log,32768,,24,server_log,board-0.3,e5fc8d20bca0d36c,4,6,931 / 1672 / 2524 / 3733 / 4619 / 4755,,,tools
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.5,2,49152,server_log,32768,,24,server_log,board-0.3,e5fc8d20bca0d36c,5,6,931 / 1672 / 2881 / 3613 / 4401 / 4866,,,tools
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.5,3,49152,server_log,32768,,24,server_log,board-0.3,e5fc8d20bca0d36c,5,5,931 / 1672 / 3039 / 3858 / 4531,,,tools
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,1,49152,server_log,32768,,24,server_log,board-0.3,493393b371b216d6,2,2,840 / 2343,,,motion
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,2,49152,server_log,32768,,24,server_log,board-0.3,493393b371b216d6,2,2,840 / 917,,,motion
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.3,3,49152,server_log,32768,,24,server_log,board-0.3,493393b371b216d6,2,2,840 / 917,,,motion
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,1,49152,server_log,32768,,24,server_log,board-0.3,9675ef69cb4b21dc,3,3,2176 / 2222 / 2268,,,videocut
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,2,49152,server_log,32768,,24,server_log,board-0.3,9675ef69cb4b21dc,3,3,2176 / 2222 / 2268,,,videocut
+gaming-laptop,qwen4-35b-a3b-ud-iq2xxs,0.2,3,49152,server_log,32768,,24,server_log,board-0.3,9675ef69cb4b21dc,3,3,2176 / 6268 / 10328,,,videocut

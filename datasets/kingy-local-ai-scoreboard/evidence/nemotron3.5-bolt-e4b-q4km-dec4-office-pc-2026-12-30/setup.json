@@ -1,0 +1,19 @@
+{
+ "machine": "Office PC (Core i5-8500T)",
+ "model_file": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+ "model_file_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+ "hugging_face_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+ "hugging_face_revision": "f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+ "llama_cpp": "release b12611",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-29T22:16:27+00:00",
+ "finished_utc": "2026-12-30T12:01:22+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+ "model_file_sha256": "78fcedcf93c5d1bfe83e225513b71392bb52259be0eaa5f8899c856a2e5834ae",
+ "hugging_face_repo": "unsloth/Inkling-2-Mini-GGUF",
+ "hugging_face_revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+ "llama_cpp": "release b12611",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "min_p": 0
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T06:47:16+00:00",
+ "finished_utc": "2026-12-24T15:48:06+00:00"
+}

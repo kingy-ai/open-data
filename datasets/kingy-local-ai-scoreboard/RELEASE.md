@@ -1,3 +1,36 @@
+# v2-js0.3-2026-12-31-r1
+
+## December 31 update (r1): ten more home-machine results
+
+This edition adds ten setups (270 runs), tested from December 24 to 31, 2026 UTC. Each test ran every job three times, and the machine that ran the model also ran the checks. No earlier score, group or timing changed.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Qwen3.8 27B (2-bit, November 11 file) | Mac mini (16 GB) | 84.7 | not tested there | 12.2 | 48.7 min | 15 of 60 | llama.cpp build 11538 |
+| Ternary Bonsai 2.5 27B | Mac mini (24 GB) | 95.2 | 86.7 | 13.3 | 36.6 min | 10 of 55 | llama.cpp b12611 |
+| Gemma 4 26B A4B | Mac mini (32 GB) | 86.8 | 87.4 | 44.0 | 1.5 min | 0 of 126 | llama.cpp build 11538 |
+| Inkling 2 Mini | Mac mini (64 GB) | 95.5 | 98.7 | 19.0 | 19.8 min | 3 of 57 | llama.cpp b12611 |
+| Qwen3.8 27B (2-bit) | Mac mini (64 GB) | 90.7 | 96.8 | 19.9 | 23.5 min | 9 of 52 | llama.cpp build 11538 |
+| Gemma 4 26B A4B | Mac mini (64 GB) | 88.7 | 87.4 | 66.8 | 0.9 min | 1 of 122 | llama.cpp build 11538 |
+| Qwen3.8 27B (3-bit) | Mac mini (64 GB) | 79.2 | 91.7 | 16.2 | 38.9 min | 19 of 56 | llama.cpp build 11538 |
+| Qwen4 35B A3B (2-bit, IQ2_XXS) | Gaming laptop | 87.1 | 94.1 | 59.1 | 6.8 min | 11 of 52 | llama.cpp b13633 |
+| Nemotron 3.5 Bolt E4B (December 4 file) | Office PC | 73.6 | not tested there | 4.4 | 29.8 min | 0 of 91 | llama.cpp b12611 |
+| Qwen3 8B | Office PC | 45.8 | 69.4 | 2.0 | at least 83 min | 0 of 60 | llama.cpp b12611 |
+
+- Eight of the ten files also ran on the Lucy. Six scored inside the 10.0-point tie line of their Lucy score. Two did not: Qwen3 8B on the office PC and Qwen3.8 27B (3-bit) on the 64 GB Mac mini.
+- Qwen3 8B on the office PC ran out of time. The office PC has no graphics card, and 11 of its 27 runs were stopped because one reply took more than 90 minutes. Those runs keep the marks they had earned by then. `failure_note` in attempt-settings.csv marks them, and `reply_seconds` leaves the stopped replies out, so the wait in the table above adds 90 minutes for each and is a minimum.
+- Qwen3.8 27B (3-bit) scored 79.2 on the 64 GB Mac mini and 90.0 to 92.9 on the four other machines that ran the same file. We ran the whole test again there with the same file, engine version and settings: it scored 81.3, with 20 of 58 replies cut off. The first score stays as the published one. The repeat is not a row in scores.csv or runs.csv; its counts and timings are in `evidence/`. We do not know why both are low.
+- Qwen3.8 27B (2-bit, November 11 file) is the version of UD-IQ2_S that Unsloth put up on November 11, 2026 (SHA-256 starts f213bf4ff7dd). It is a different file from the earlier copy behind our other UD-IQ2_S rows (7897d2c5a5ce), so it has its own row and no Lucy comparison. On the 16 GB Mac mini the earlier copy scored 78.4. The two scores are inside the tie line.
+- Qwen4 35B A3B (2-bit, IQ2_XXS) on the gaming laptop is the December 7 version, which Unsloth replaced on December 28. It failed all three video cuts (0, 2 and 0 of 15 checks). It is a 23.4 GB file on a laptop with an 8 GB card, and ran with `--load-mode mmap --lazy-mode on`.
+- Nemotron 3.5 Bolt E4B (December 4 file) on the office PC is the same file as in the 64 GB Mac mini row (77.9). The Lucy's Nemotron row is a different file.
+- One of Gemma 4 26B A4B's budget trackers on the 32 GB Mac mini opened as a blank page, because the model closed its style block with the wrong tag. It passed 1 of 47 checks.
+- The 28 animated title pages from these tests were marked again under the corrected checks and lost no marks. The other two title runs, both by Qwen3 8B on the office PC, ran out of time and have no page. Page files were not kept, so we rebuilt each page from the model's saved reply.
+- The tie line and groups come from the Lucy rows only, so they do not change.
+
+Eleven folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup and of the repeat, the speed of every finished reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-30-r1
 
 ## December 30 update (r1): six more home-machine results

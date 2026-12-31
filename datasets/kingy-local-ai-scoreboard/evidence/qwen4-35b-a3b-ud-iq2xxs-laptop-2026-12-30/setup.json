@@ -1,0 +1,23 @@
+{
+ "machine": "Gaming laptop (RTX 5070 Laptop, v0.3 files)",
+ "model_file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+ "model_file_sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
+ "hugging_face_repo": "unsloth/Qwen4-35B-A3B-GGUF",
+ "hugging_face_revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0 --load-mode mmap --lazy-mode on",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 0.0,
+  "repetition_penalty": 1.0
+ },
+ "cpu_threads": 24,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-29T22:16:20+00:00",
+ "finished_utc": "2026-12-30T01:25:27+00:00"
+}
