@@ -6,7 +6,10 @@ Licence: **CC BY 4.0**.
 
 Cite as: "Kingy AI GPU Rental Price Tracker, https://kingy.ai/gpu-prices/" with a link.
 
-**Target schedule: daily.** There are no snapshots for December 23–28, 2026. The next check was December 29.
+**Target schedule: daily.** In December 2026 the archive has no snapshots for the 17th, 19th, 23rd through 28th or 30th. An absent date does not imply that prices stayed the same.
+
+Method 0.6 reads Lambda’s eight-GPU table, checks Azure East US 2 consumption rates for B200 and B300 names and clarifies missing quotes. For Lambda’s eight-GPU instances and Together AI cluster nodes, multiply the per-GPU quote by eight for the cost of one node-hour.
+The December 16, 18, 20, 21, 22 and 29 captures listed Lambda B300 SXM6 at $9.50 per GPU-hour. Those snapshots omitted the rate. Including it changes the B300 on-demand median from $10.745 to $10.00 for those six checks. We kept the original files. The discrepancy came from the collector.
 `observations.csv` keeps the full history since 2026-11-28.
 
 ## What it measures
@@ -36,14 +39,14 @@ With fewer than 3 hosts the row is `held`. Supply is thin (often 3–8 hosts for
 day; that is the market, not an error. (Method 0.5, from 2026-12-08. Rows before that, method 0.4, used the median of all
 offers and held the row with fewer than 3 offers.) Hyperbolic
 is also `marketplace`: its row is the "starting from" price on its marketplace page, which Hyperbolic says is the best
-supplier rate, refreshed weekly. Vultr counts only when its plans API marks the plan `deploy_ondemand` with at least one
-location; on 2026-11-28 its H100 and B200 plans were preemptible-only, so they are `not-offered-on-demand`. Marketplace and RunPod `community` rows are not in the summary medians.
+supplier rate, refreshed weekly. For Vultr, we check `vcg-` plans for the GPU in question and exclude IDs ending in `-roce`.
+An on-demand rate requires `deploy_ondemand` and at least one listed location. Marketplace and RunPod `community` rows are not in the summary medians.
 
 ## Spot and preemptible prices
 Rows with `pricing_type = spot` hold the interruptible price the provider shows at `checked_at`: AWS (us-east-1 website spot
 feed, Linux), Azure (Linux Spot meter in the Retail Prices API), Google Cloud ("Current Spot pricing" column), CoreWeave
-(Spot Price on each card), DigitalOcean (Spot Plans), Together AI (Preemptible column) and Vultr (preemptible plan price,
-counted when `deploy_preemptible` is true). Spot prices change often, sometimes several times a day; each row is a snapshot.
+(Spot Price on each card), DigitalOcean (Spot Plans), Together AI (Preemptible column) and Vultr (an eligible plan with
+`deploy_preemptible` set to true and a listed preemptible rate). Spot prices change often, sometimes several times a day; each row is a snapshot.
 They have their own per-GPU summary (`summary_spot` in `latest.json`) and never enter the on-demand medians. Not included:
 Nebius (public page shows only a "from" floor; live spot prices are in its console), RunPod (API returns no spot price),
 Oracle (preemptible is a fixed discount with no separate published price), Crusoe and Lambda (no public spot prices), and
@@ -53,8 +56,8 @@ its pay-as-you-go price, and AWS p5 spot in us-east-1 was above on-demand; both 
 ## Status values (a price counts as today's price only when status = current)
 - `current`: parsed from the source on `checked_at` and passed the checks.
 - `contact-sales`: the provider lists the SKU but publishes no on-demand price.
-- `not-offered-on-demand`: listed, but only with a commitment or a scheduler, such as GCP B200 under DWS.
-- `not-listed`: the provider has no such SKU on this source.
+- `not-offered-on-demand`: no qualifying standard on-demand quote, including plans without a listed location.
+- `not-listed`: no matching entry in this source, table or regional query. Other configurations or regions may differ.
 - `not-found`: the SKU was expected but not seen, because the page changed or the fetch failed. It may still exist.
 - `announced`: a future price the provider has published, with its start date in `effective_from`. It is
   described but never counted as current or in any median until the provider's page shows it as the price.
