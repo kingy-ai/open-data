@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:50:42.119Z",
+  "generated_at": "2026-12-31T18:17:25.648Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/data/",
   "sections": {
@@ -256,7 +256,7 @@
           "unit": "records"
         },
         "deadlines_tracked": {
-          "value": 493,
+          "value": 495,
           "as_of": "2026-12-31",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
@@ -270,7 +270,7 @@
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 214,
+          "value": 216,
           "as_of": "2026-12-31",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
@@ -329,7 +329,7 @@
           "value": {
             "OpenAI": 39,
             "Anthropic": 23,
-            "Google": 16,
+            "Google": 18,
             "xAI": 9,
             "Mistral": 50,
             "DeepSeek": 5,
