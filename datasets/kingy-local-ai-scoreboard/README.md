@@ -1,8 +1,31 @@
 # Kingy Local AI Scoreboard
 
-[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-29-r2` · CC BY 4.0
+[Live results and methods](https://kingy.ai/local-ai-scoreboard/) · Scoreboard v2 · Job set 0.3 · Edition `v2-js0.3-2026-12-30-r1` · CC BY 4.0
 
-## December 29 update (r2): runs with a cut-off reply
+## December 30 update (r1): six more home-machine results
+
+This edition adds six setups (162 runs), tested from December 24 to 30, 2026 UTC. Each test ran every job three times, and the machine that ran the model also ran the checks. No earlier score, group or timing changed.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Glimmer 1.5 30B (3-bit) | Mac mini (32 GB) | 99.3 | 99.8 | 13.1 | 14.6 min | 0 of 42 | llama.cpp b13633 |
+| Inkling 2 Mini | Mac mini (32 GB) | 98.8 | 98.7 | 12.7 | 28.6 min | 5 of 47 | llama.cpp b12611 |
+| LFM2.5 24B A2B | Mac mini (32 GB) | 76.6 | 75.6 | 73.5 | 3.7 min | 9 of 62 | llama.cpp build 11538 |
+| Qwen3.6 35B A3B (Unsloth) | Mac mini (64 GB) | 90.7 | not tested there | 70.6 | 3.0 min | 0 of 52 | llama.cpp b13633 |
+| Ternary Bonsai 2.5 27B | Mac mini (64 GB) | 90.2 | 86.7 | 24.7 | 20.5 min | 11 of 54 | llama.cpp b12611 |
+| Gemma 4 31B (Unsloth) | Gaming laptop | 93.8 | not tested there | 4.1 | 7.4 min | 0 of 114 | llama.cpp b12199 |
+
+- The four files that also ran on the Lucy scored inside the 10.0-point tie line of their Lucy score.
+- Gemma 4 31B (Unsloth) is Unsloth's 18.3 GB Q4_K_M file (SHA-256 starts 38bd64c852c4), with thinking off. It is not the 18.7 GB LM Studio file behind the other two Gemma 4 31B rows, so its score has no Lucy comparison. It is bigger than the laptop's 8 GB card, so part of it ran from system RAM. The laptop's free memory fell as low as 162 MB during the test, so its speed may be lower than on a PC with more memory.
+- Qwen3.6 35B A3B (Unsloth) is the same file as in the gaming laptop row (92.3). The Lucy's Qwen3.6 row is a different file.
+- Two runs gave no answer and scored 0 of 15: the third video cut for LFM2.5 24B A2B and for Ternary Bonsai 2.5 27B. All three tries in each hit the reply limit. Two of LFM2.5's Bean Catch games were cut off part-way through the file and passed 4 of 28 checks each. In Ternary Bonsai 2.5 27B's first budget tracker the checks stopped after 30 of 47; the ones not reached count as not passed.
+- The 18 animated title pages from these tests were marked again under the corrected checks and lost no marks. Page files were not kept, so we rebuilt each page from the model's saved reply.
+- The 32 GB Mac mini's own checker was still the version before the December 23 budget tracker correction. It gave Glimmer 1.5 30B (3-bit)'s second tracker 44 of 47, failing the three checks for a correct price shown with the date straight after it. Under the corrected checks, read from the notes it saved, that run counts 47 of 47, which moves the overall score from 99.1 to 99.3.
+- The tie line and groups come from the Lucy rows only, so they do not change.
+
+Six folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+## Earlier December 29 update (r2): runs with a cut-off reply
 
 This edition adds columns that show how many runs had a reply cut off at the length limit. No score, group, timing or other existing value changed, and there were no new model runs.
 
@@ -375,7 +398,7 @@ The tie rule is unchanged, but it is calculated from every Lucy file. With 19 fi
 
 ## Context and reproducibility
 
-[Settings](settings.csv) covers all 94 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,384 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
+[Settings](settings.csv) covers all 100 local and rented setups. [Evidence by attempt](attempt-settings.csv) distinguishes 2,546 server-log matches from 154 dated launch records. The window and reply cap are different settings. See the [data dictionary](SETTINGS.md) for reasoning, sampling, seeds, runtime flags and missing information. Both tables are in settings.json and scoreboard.json. All earlier timings are unchanged.
 
 ## MacBook Pro reply counts
 
@@ -383,7 +406,7 @@ On the M4 Pro MacBook Pro, Kingy recorded 107 gpt-oss-20b requests. One failed b
 
 The original `replies` field retains 107 for compatibility. For this row, divide `replies_cut_off` by `completed_replies`. The four new fields in `scores.csv` and `scoreboard.json` are `requests`, `completed_replies`, `timed_replies` and `failed_requests`. A completed reply includes a response that reached the token limit. Blank CSV cells and JSON nulls mean we have not verified that breakdown for the row. They do not mean zero.
 
-Kingy measured these results from November 14 to December 29, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
+Kingy measured these results from November 14 to December 30, 2026 UTC. The rows from before December 23 use the December 14 Scoreboard snapshot. Cite Kingy AI, Kingy Local AI Scoreboard, the edition and the source link.
 
 ## December 22 run times
 
@@ -425,7 +448,7 @@ Compared with December 7, 70 of 73 previously listed scores changed at one decim
 
 | Grading edition | Scope | Scores | Runs |
 |---|---|---:|---:|
-| 2026-12-27 | Lucy, four rented cards, four Mac minis, twelve gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 92 | 2,484 |
+| 2026-12-27 | Lucy, four rented cards, four Mac minis, thirteen gaming laptop configurations, two MacBook Pro configurations and one office PC configuration | 98 | 2,646 |
 | 2026-12-27 | Cloud models | 26 | 702 |
 | 2026-12-04 | [Qwen4 vs MiniCPM5 on the gaming laptop](https://kingy.ai/blog/minicpm5-vs-qwen4-8gb-vram/) | 2 | 54 |
 
@@ -474,7 +497,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 
 | File | Contents |
 |---|---|
-| scores.csv and runs.csv | 94 local and rented configurations and 2,538 runs |
+| scores.csv and runs.csv | 100 local and rented configurations and 2,700 runs |
 | cloud.csv and cloud_runs.csv | 26 cloud configurations and 702 runs, with total costs in the summary |
 | cloud_providers.csv | Which companies answered the cloud requests, one row per model and company |
 | jobs.csv | Nine job descriptions and both sets of check counts |
@@ -482,7 +505,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 | schema.json | Field definitions and grading editions |
 | eval.yaml | Task definitions for community evaluations on Lucy |
 | job-set-0.2/ and blender.csv | Earlier data, preserved unchanged |
-| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26, the three Qwen3.8 27B repeats, the gaming laptop's two Qwen3.8 27B tests and the December 28 Qwen4 2-bit file |
+| evidence/ | Per-run counts and timings for the Flint repeat, the two RTX 4090 tests, the five home-machine tests added on December 24, Hy4.1 Flash, the eleven tests added on December 26, the three Qwen3.8 27B repeats, the gaming laptop's two Qwen3.8 27B tests, the December 28 Qwen4 2-bit file and the six tests added on December 30 |
 | MANIFEST.sha256 | SHA-256 of each other file in this edition |
 
 ## Method and limits
@@ -499,7 +522,7 @@ Join local results by machine_id and model_id. Join cloud results by openrouter_
 - No single winner. The top thirteen are tied by the rule above, and their order could change on a re-run.
 - Three runs per model per job: enough to see big gaps, not small ones.
 - Marked by code only. Nothing here judges looks or taste.
-- On the Lucy, Inkling 2 Mini ran on llama.cpp release b12611 and Flint on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB Mac mini, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy and the 64 GB Mac mini; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the other five main gaming laptop launch scripts specify b12199, the office PC used b12611 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
+- On the Lucy and the 32 GB Mac mini, Inkling 2 Mini ran on llama.cpp release b12611 and on the Lucy Flint ran on release b13633 (build 12458 on the 64 GB Mac mini); Ternary Bonsai 2.5 27B ran on release b12611 on the Lucy and the 16 GB and 64 GB Mac minis, and on release b13633 on the gaming laptop; Qwen4 35B A3B ran on llama.cpp commit 74e7f44 (December 3, 2026) on the Lucy and, built for NVIDIA, on the rented RTX 4090 and RTX 5090, and on release b13633 on the 64 GB Mac mini, and its 2-bit IQ2_XXS file on release b13633 on the Lucy and the 24 GB Mac mini; Glimmer 1.5 30B ran on release b13633 on the Lucy, all four Mac minis, the gaming laptop and the rented RTX 4090; Mistral 5 Nano ran on release b13633 on the Lucy and the 64 GB Mac mini; Hy4.1 Flash ran on release b13681 on the Lucy; Flint v1.1 ran on release b13633 on the Lucy, the 64 GB Mac mini and the gaming laptop; Inkling 2 Mini and LFM2.5 24B A2B ran on release b13633 on the gaming laptop; the Unsloth file of Qwen3.6 35B A3B ran on release b13633 on the gaming laptop and the 64 GB Mac mini; Inkling 2 Mini on the rented RTX 4090 and RTX 5090, and gpt-oss-20b and Qwen3.8 27B's 4-bit file on the RTX 4090, ran on b12823; the MacBook Pro used 12359, the gaming laptop used b12199 for the Unsloth file of Gemma 4 31B, its other five main launch scripts specify b12199, the office PC used b12611 and the separate December 4 pair used b12973. Remaining configurations used 11538. Compare speeds across builds with care.
 - Qwen4 35B A3B's speed (45.4 tokens a second) was measured while the laptop test was being scored on the Lucy's processor, as the source page notes.
 - Qwen4 35B A3B's three rented files (6-bit on the RTX 5090, 2-bit and 4-bit IQ4_XS on the RTX 4090) are other file sizes of the Lucy's model; all seven main-board Qwen4 scores are within the tie line, so the file sizes are not ranked. On the rented cards one part of each file (its per-layer token embeddings: 11.5 GB, or 21.8 GB in the 6-bit file) stayed in the machine's main memory, so it needs that much free system RAM besides the card. Each rented file had 9 replies cut off at the length limit, against 3 for the Lucy's 4-bit file (the Lucy's 2-bit IQ2_XXS file had 8), and the rented speeds (a build for NVIDIA with 8 processor threads) are not comparable with the Lucy's.
 - The rented RTX 5080 and RTX 4070 Ti ran on RunPod's community cloud, the RTX 4090 and RTX 5090 on its secure cloud. gpt-oss-20b did not fit on the 12 GB RTX 4070 Ti or the 16 GB Mac mini, and Qwen3.8 27B's 4-bit file and Gemma 4 26B A4B did not fit on the 24 GB Mac mini (`did_not_fit` in scoreboard.json).

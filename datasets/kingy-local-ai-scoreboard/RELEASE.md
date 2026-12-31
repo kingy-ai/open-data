@@ -1,3 +1,30 @@
+# v2-js0.3-2026-12-30-r1
+
+## December 30 update (r1): six more home-machine results
+
+This edition adds six setups (162 runs), tested from December 24 to 30, 2026 UTC. Each test ran every job three times, and the machine that ran the model also ran the checks. No earlier score, group or timing changed.
+
+| Model | Machine | Score | Same file on the Lucy | Tokens a second | Average wait per job | Replies cut off | Engine version |
+|---|---|---:|---:|---:|---:|---:|---|
+| Glimmer 1.5 30B (3-bit) | Mac mini (32 GB) | 99.3 | 99.8 | 13.1 | 14.6 min | 0 of 42 | llama.cpp b13633 |
+| Inkling 2 Mini | Mac mini (32 GB) | 98.8 | 98.7 | 12.7 | 28.6 min | 5 of 47 | llama.cpp b12611 |
+| LFM2.5 24B A2B | Mac mini (32 GB) | 76.6 | 75.6 | 73.5 | 3.7 min | 9 of 62 | llama.cpp build 11538 |
+| Qwen3.6 35B A3B (Unsloth) | Mac mini (64 GB) | 90.7 | not tested there | 70.6 | 3.0 min | 0 of 52 | llama.cpp b13633 |
+| Ternary Bonsai 2.5 27B | Mac mini (64 GB) | 90.2 | 86.7 | 24.7 | 20.5 min | 11 of 54 | llama.cpp b12611 |
+| Gemma 4 31B (Unsloth) | Gaming laptop | 93.8 | not tested there | 4.1 | 7.4 min | 0 of 114 | llama.cpp b12199 |
+
+- The four files that also ran on the Lucy scored inside the 10.0-point tie line of their Lucy score.
+- Gemma 4 31B (Unsloth) is Unsloth's 18.3 GB Q4_K_M file (SHA-256 starts 38bd64c852c4), with thinking off. It is not the 18.7 GB LM Studio file behind the other two Gemma 4 31B rows, so its score has no Lucy comparison. It is bigger than the laptop's 8 GB card, so part of it ran from system RAM. The laptop's free memory fell as low as 162 MB during the test, so its speed may be lower than on a PC with more memory.
+- Qwen3.6 35B A3B (Unsloth) is the same file as in the gaming laptop row (92.3). The Lucy's Qwen3.6 row is a different file.
+- Two runs gave no answer and scored 0 of 15: the third video cut for LFM2.5 24B A2B and for Ternary Bonsai 2.5 27B. All three tries in each hit the reply limit. Two of LFM2.5's Bean Catch games were cut off part-way through the file and passed 4 of 28 checks each. In Ternary Bonsai 2.5 27B's first budget tracker the checks stopped after 30 of 47; the ones not reached count as not passed.
+- The 18 animated title pages from these tests were marked again under the corrected checks and lost no marks. Page files were not kept, so we rebuilt each page from the model's saved reply.
+- The 32 GB Mac mini's own checker was still the version before the December 23 budget tracker correction. It gave Glimmer 1.5 30B (3-bit)'s second tracker 44 of 47, failing the three checks for a correct price shown with the date straight after it. Under the corrected checks, read from the notes it saved, that run counts 47 of 47, which moves the overall score from 99.1 to 99.3.
+- The tie line and groups come from the Lucy rows only, so they do not change.
+
+Six folders in `evidence/` have the count of checks passed and the timing for all 27 runs of each new setup, the speed of every reply, the memory samples and the setup. As with the rest of this dataset, they leave out the checks and the models' answers.
+
+Previous edition
+
 # v2-js0.3-2026-12-29-r2
 
 ## December 29 update (r2): runs with a cut-off reply

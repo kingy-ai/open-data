@@ -1,0 +1,24 @@
+{
+ "machine": "Gaming laptop (RTX 5070 Laptop, v0.3 files)",
+ "model_file": "gemma-4-31B-it-Q4_K_M.gguf",
+ "model_file_sha256": "38bd64c852c4b460434cc7162fa9bdcf242faf86502581a754cb72956bb17f84",
+ "hugging_face_repo": "unsloth/gemma-4-31B-it-GGUF",
+ "hugging_face_revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+ "llama_cpp": "release b12199",
+ "server_options": "--jinja -np 1 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 16384,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "cpu_threads": 24,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-24T12:59:45+00:00",
+ "finished_utc": "2026-12-24T16:24:03+00:00"
+}

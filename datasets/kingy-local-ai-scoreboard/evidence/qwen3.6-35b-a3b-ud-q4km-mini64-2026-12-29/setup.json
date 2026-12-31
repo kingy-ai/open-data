@@ -1,0 +1,22 @@
+{
+ "machine": "Mac mini (64 GB)",
+ "model_file": "Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+ "model_file_sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
+ "hugging_face_repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+ "hugging_face_revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+ "llama_cpp": "release b13633",
+ "server_options": "--jinja -np 1 -ngl 999 -fa on --cache-ram 0",
+ "context_tokens": 49152,
+ "reply_limit_tokens": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0,
+  "presence_penalty": 1.5
+ },
+ "cpu_threads": 6,
+ "checks_ran_on": "the same machine",
+ "started_utc": "2026-12-29T22:17:28+00:00",
+ "finished_utc": "2026-12-29T23:45:30+00:00"
+}
