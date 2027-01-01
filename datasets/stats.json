@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:45:57.905Z",
+  "generated_at": "2027-01-01T04:08:12.265Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/data/",
   "sections": {
@@ -257,41 +257,34 @@
         },
         "deadlines_tracked": {
           "value": 495,
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
-          "value": 237,
-          "as_of": "2026-12-31",
+          "value": 236,
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
-          "value": 216,
-          "as_of": "2026-12-31",
+          "value": 217,
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 42,
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
         },
         "next_deadlines": {
           "value": [
-            {
-              "date": "2026-12-31",
-              "name": "Codestral",
-              "provider": "Mistral",
-              "route": "Mistral Serverless API",
-              "url": "https://docs.mistral.ai/models#deprecated"
-            },
             {
               "date": "2027-01-05",
               "name": "FLUX-1.1-pro (version 1)",
@@ -319,9 +312,16 @@
               "provider": "Amazon Bedrock",
               "route": "Amazon Bedrock, regions: us-east-1, us-east-2, us-west-2",
               "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+            },
+            {
+              "date": "2027-01-11",
+              "name": "GPT-5.2, GPT-5.4 and GPT-5.4 mini: fast and priority processing with EU data residency",
+              "provider": "OpenAI",
+              "route": "OpenAI direct API",
+              "url": "https://developers.openai.com/api/docs/deprecations"
             }
           ],
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 79,
             "Google Vertex AI": 66
           },
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
