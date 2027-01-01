@@ -729,6 +729,16 @@
             "edition": "2026-11",
             "label": "November 2026",
             "url": "https://kingy.ai/ai-price-index/data/2026-11.json"
+        },
+        {
+            "edition": "2026-12",
+            "label": "December 2026",
+            "url": "https://kingy.ai/ai-price-index/data/2026-12.json"
+        },
+        {
+            "edition": "2027-01",
+            "label": "January 2027",
+            "url": "https://kingy.ai/ai-price-index/data/2027-01.json"
         }
     ]
 }
