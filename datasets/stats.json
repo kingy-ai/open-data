@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:35:32.488Z",
+  "generated_at": "2027-01-02T01:37:29.887Z",
   "licence": "CC BY 4.0",
   "cite": "Kingy AI, https://kingy.ai/data/",
   "sections": {
@@ -257,28 +257,28 @@
         },
         "deadlines_tracked": {
           "value": 495,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Records in the AI Deadlines catalog.",
           "unit": "records"
         },
         "deadlines_upcoming": {
           "value": 236,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated today or later.",
           "unit": "records"
         },
         "deadlines_past": {
           "value": 217,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records dated before today (historical, kept for the record).",
           "unit": "records"
         },
         "deadlines_undated": {
           "value": 42,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records without a scheduled day, including minimum-lifetime and withdrawn notices.",
           "unit": "records"
@@ -321,7 +321,7 @@
               "url": "https://developers.openai.com/api/docs/deprecations"
             }
           ],
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Next five eligible dated records, excluding source-review holds; routes remain explicit."
         },
@@ -338,7 +338,7 @@
             "Amazon Bedrock": 79,
             "Google Vertex AI": 66
           },
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "source_url": "https://kingy.ai/wp-json/kingy-deadlines/v1/catalog",
           "how": "Catalog records per provider.",
           "unit": "records"
